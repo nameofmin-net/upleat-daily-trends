@@ -1,0 +1,218 @@
+{
+  "intl": {
+    "date": "2026-12-01",
+    "dateLabel": "2026년 12월 1일 화요일",
+    "region": "해외",
+    "takeawayHtml": "<b>앤트로픽이 자사 모델 출시를 늦추면서도 AI 개발 속도를 늦추는 법안을 정부에 제안해, 안전과 경쟁 사이의 간극에 대한 논쟁을 다시 불러일으켰다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "앤트로픽, 차세대 모델 출시 늦추며 AI 안전 법안 제안",
+            "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-01",
+            "image": null,
+            "insight": "앤트로픽 CEO 다리오 아모데이는 11월 30일 공개한 에세이에서 차세대 모델의 사전학습을 11월에서 1월로 최소 6주 연기한다고 밝히며, 이를 모델 가중치 보안과 정렬 품질을 높이기 위한 조치라고 설명했다. 이 과정에서 100명 이상의 기술 인력을 보안·정렬 프로젝트로 재배치했고, <b>아모데이는 임계 능력을 넘는 모델의 학습과 배포를 차단하는 법안과 60~90일의 대기 기간을 정부에 제안했다.</b> 다만 비평가들은 앤트로픽이 실제 로비 활동과 유출된 법안 초안에서는 이와 다른 입장을 취하고 있다고 지적한다."
+          },
+          {
+            "title": "구글, 검색 기록 AI 학습 활용 정책 철회",
+            "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-01",
+            "image": null,
+            "insight": "구글은 11월 30일 사용자가 검색 기록을 완전히 끄지 않아도 Search·Maps·Shopping 등의 이용 기록이 AI 모델 학습에 쓰이도록 했던 정책을 철회한다고 밝혔다. <b>이제는 검색 기록 저장과 AI 학습 허용 여부가 분리돼, 이용자가 향후 활동이 생성형 AI 학습에 쓰이지 않도록 별도로 설정할 수 있게 되며 이 옵션은 몇 달에 걸쳐 전 세계에 적용된다.</b> 구글은 방향 전환의 이유를 공식적으로 밝히지 않았지만, 이 정책은 전자프런티어재단(EFF)과 소비자연맹의 비판을 받았고 로펌 미글리아치오앤라도드가 관련 조사를 진행한 바 있다."
+          },
+          {
+            "title": "아마존, AI 네이티브 오피스 앱으로 MS·구글에 도전",
+            "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+            "source": "TechCrunch",
+            "pubDate": "2026-11-30",
+            "image": null,
+            "insight": "AWS는 11월 30일 에이전틱 AI 워크스페이스 'AWS Quick'을 업데이트하며 워드·스프레드시트·프레젠테이션을 대체하는 AI 네이티브 앱 Quick Docs, Quick Sheets, Quick Slides를 공개했다. <b>내장된 AI 에이전트가 문서 내용을 직접 수정하고 댓글을 작성하거나 변경 사항을 추적하며 자체 커서로 작업 위치를 표시한다.</b> Quick Docs는 12월 프리뷰로 먼저 공개되고 Sheets와 Slides는 2027년 1월 출시되며 요금은 사용자당 월 20달러부터로, 마이크로소프트와 구글의 오피스 시장 지배에 도전하는 움직임으로 해석된다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "NN/g, UX 리서치의 4가지 정성적 방법론 정리",
+            "url": "https://www.nngroup.com/articles/qual-research-methods/",
+            "source": "NN/g",
+            "pubDate": "2026-11-21",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Qualitative_User_Research_Card.png",
+            "insight": "NN/g는 UX 리서치에서 자주 쓰이는 4가지 정성적 방법을 소개했다. 정성적 사용성 테스트는 사용자가 실제 과제를 수행하는 모습을 관찰해 문제와 원인을 찾는 방법으로 그룹당 약 5명씩 여러 차례 반복하는 것이 권장되며, 사용자 인터뷰는 경험과 동기를 파악하는 데 적합하지만 응답자의 기억에 의존하는 한계가 있다. <b>현장 연구는 집이나 사무실 같은 실제 환경에서 행동을 관찰하고, 다이어리 연구는 며칠에서 몇 주에 걸쳐 사용자가 활동을 기록하게 해 시간에 따른 변화를 살핀다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "BYD, 양산차에 접이식 스티어링 휠 탑재",
+            "url": "https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/",
+            "source": "Dezeen",
+            "pubDate": "2026-11-30",
+            "image": "https://static-2026.dezeen.com/uploads/2026/11/byd-fang-cheng-bao-tai-9_dezeen_2364_col_1.jpg",
+            "insight": "BYD의 팡청바오 브랜드는 하이브리드 SUV 'Tai 9'에 접이식 스티어링 휠을 적용했다. <b>버튼을 누르면 약 10초 만에 휠 림이 반으로 접혀 안쪽으로 말리며 대시보드의 숨은 공간으로 들어가고, 중앙 에어백만 남는다.</b> 기계식 조향축 대신 전자식으로 바퀴를 제어하는 steer-by-wire 기술과 BYD가 휴머노이드 로봇용으로 개발한 모터 계열이 이 기구에 쓰였으며, 완전 자율주행용은 아니어서 주차 중에만 휠이 사라지고 그 자리에 항공기식 테이블이 펼쳐진다."
+          },
+          {
+            "title": "'AI 슬롭'이라 불리는 하이퍼바로크, 예술이 될 수 있을까",
+            "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+            "source": "Creative Bloq",
+            "pubDate": "2026-11-30",
+            "image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+            "insight": "크리에이티브 블로크는 'AI 슬롭'이라는 부정적 평가를 받던 트렌드 '하이퍼바로크(Hyperbaroque)'가 실제로 하나의 예술 사조가 될 수 있는지를 다뤘다. <b>기사는 X의 한 계정이 올린 '백룸(Backrooms)'을 주제로 한 AI 생성 포스터를 구체적 예시로 들며, AI가 차세대 주요 예술 사조를 만들어낼 수 있는지 묻는다.</b>"
+          },
+          {
+            "title": "맥라렌, GMA 슈퍼카가 자사 디자인 베꼈다 주장",
+            "url": "https://www.creativebloq.com/news/mclaren-has-accused-gma-of-stealing-its-supercar-design-and-the-whole-dispute-is-a-mess",
+            "source": "Creative Bloq",
+            "pubDate": "2026-11-30",
+            "image": "https://cdn.mos.cms.futurecdn.net/UcmRVv5rX87Rny9JEzKDsJ-1200-80.jpg",
+            "insight": "맥라렌은 고든 머레이 오토모티브(GMA)의 슈퍼카 'S1'이 자사 디자인을 베꼈다고 주장하고 있다. <b>두 차는 외관상 여러 면에서 닮았을 뿐 아니라, 과거 맥라렌 F1을 설계했던 고든 머레이가 S1 디자인에도 참여했다는 공통점이 있어 분쟁이 복잡한 양상을 보인다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "엔비디아, 신규 보직 신설하고 GPU 추적 소프트웨어 의무화",
+            "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-01",
+            "image": null,
+            "insight": "엔비디아는 젠슨 황의 CEO 복귀 이후 최고준법책임자와 최고보안책임자 등 C-suite 직책을 새로 만들고, 비미국 네오클라우드 고객에게 GPU 활동을 추적하는 오픈소스 모니터링 소프트웨어 'Fleet Intelligence' 사용을 의무화했다. <b>이 소프트웨어는 GPU 위치를 검증할 수 있는 무결성·인증 데이터를 제공해 미 산업안보국 같은 규제 당국이 밀수와 전용을 쉽게 적발하도록 돕는다.</b> 이번 조치는 수출 금지된 블랙웰 GPU가 중국 데이터센터에서 발견된 사건 이후 나왔으며, 젠슨 황은 이번 주 미 하원과 상원 위원회에 출석할 예정이다."
+          },
+          {
+            "title": "영국 정부, 복지부 해킹 'AI가 가능케 한 공격'",
+            "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-01",
+            "image": null,
+            "insight": "영국 앤디 버넘 총리는 의회 위원회에서 복지·연금 담당 부처(DWP)에 대한 사이버공격이 '심각한 사건'이었으며 공격의 속도와 성격으로 볼 때 AI 도구로 가능해진 공격으로 보인다고 밝혔다. <b>DWP는 공격을 탐지한 뒤 다수의 공개 온라인 시스템을 중단했고, 정기 급여는 계속 지급되지만 신규 신청 처리에는 여전히 차질이 빚어지고 있다.</b> 버넘 총리는 개인정보가 유출됐다는 증거는 없다고 말했으며, 영국은 내년 G20 의장국으로서 AI 보안을 핵심 의제로 다루겠다고 밝혔다."
+          },
+          {
+            "title": "애플 출신 엔지니어들의 CPU 스타트업, 기업가치 2.2조원 돌파",
+            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+            "source": "TechCrunch",
+            "pubDate": "2026-11-30",
+            "image": null,
+            "insight": "애플 출신 엔지니어들이 8개월 전 설립한 칩 스타트업 뉴바코어(Nuvacore)가 코튜 주도의 시리즈A에서 2억 달러 이상을 조달해 기업가치 22억 달러 이상을 인정받았다. 창업자 제라드 윌리엄스 등은 이전 회사 뉴비아를 2021년 퀄컴에 14억 달러에 매각한 바 있으며, <b>윌리엄스 CEO는 AI 에이전트 확산으로 범용 CPU 수요가 GPU 수요를 능가할 수 있다며 \"CPU가 다시 주목받을 것\"이라고 말했다.</b> 시드 라운드는 세쿼이아캐피털이 이끌었고 Arm도 전략적 투자자로 참여했으며, 현재 4개 지사에 약 140명이 근무하고 있다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-01",
+    "dateLabel": "2026년 12월 1일 화요일",
+    "region": "국내",
+    "takeawayHtml": "<b>현대차·기아 로봇이 방사성폐기물 현장에 투입되는 사이, AI 에이전트의 위임 범위를 어떻게 설계하고 통제할지가 국내 산업계와 국회 모두의 화두로 떠올랐다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "현대차·기아, 모바일 로봇 '모베드' 양산 1호 방사성폐기물 시설에 투입",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=217952",
+            "source": "AI타임스",
+            "pubDate": "2026-12-01",
+            "image": "https://cdn.aitimes.com/news/photo/202611/217952_222360_1848.jpg",
+            "insight": "현대차·기아는 모바일 로봇 플랫폼 '모베드(MobED)' 양산 1호기를 경북 경주의 한국원자력환경공단에 인도했다. <b>이 로봇은 방사성폐기물 관리 시설에 투입돼 자율주행으로 벽면 균열과 유해가스를 점검하고, 열화상 카메라와 공기 분석 센서로 화재와 대기오염 위험을 감시한다.</b> 너비 74cm, 길이 115cm의 차체에 용도별 톱 모듈을 바꿔 달 수 있으며, 고훈건 현대차·기아 모바일로봇솔루션개발실장은 이번 인도가 \"그간 진행한 기술 검증과 품질 확보 노력의 결과\"라고 말했다."
+          },
+          {
+            "title": "국회서 'AI 서비스 이용자 보호' 정책토론회 열려",
+            "url": "https://zdnet.co.kr/view/?no=20261130190011",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-11-30",
+            "image": "https://image.zdnet.co.kr/2026/11/30/b53732d7d19deef8cb5617369597ba7c.jpg",
+            "insight": "11월 30일 서울 여의도에서 이주희 더불어민주당 의원 주최, 정보통신정책연구원(KISDI) 주관으로 'AI 서비스에서의 이용자 보호를 위한 정책토론회'가 열렸다. 토론회에서는 AI 서비스 특성을 반영한 별도의 이용자 보호법과 정부·산업계가 함께 규제 기준을 세우는 공동규제 체계가 제안됐다. <b>관계형 AI는 정서적 의존을 유발하는 설계를 제한하고, AI 에이전트는 이용자가 위임 범위를 설정·변경하며 주요 대리행위를 사전 확인·기록할 수 있어야 한다는 방안이 논의됐다.</b>"
+          },
+          {
+            "title": "KOSA 회장 \"K-AI 풀스택 수출, 내년 상반기 성과 낼 것\"",
+            "url": "https://zdnet.co.kr/view/?no=20261130181036",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-11-30",
+            "image": "https://image.zdnet.co.kr/2026/11/30/df87c07b0f247303a29fd494027170d7.png",
+            "insight": "조준희 한국인공지능·소프트웨어산업협회(KOSA) 회장은 '제27회 소프트웨어 산업인의 날' 기념식에서 민관합동 AI 풀스택 수출단을 중심으로 중동·동남아시아·남미 시장을 공략해 내년 상반기 해외 진출 성과를 내겠다고 밝혔다. <b>그는 미국과 중국 기술 의존을 경계하는 중동 국가들이 많아 한국에 기회가 될 수 있다고 보고, AI 파운데이션 모델부터 NPU·온디바이스 AI 반도체·HBM까지 결합하는 피지컬 AI 전략을 핵심으로 제시했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "뱅크샐러드 '저금리 대출 대리조회', 혁신금융서비스 지정",
+            "url": "https://corp.banksalad.com/blog/news/bs1501/",
+            "source": "뱅크샐러드",
+            "pubDate": "2026-11-06",
+            "image": "https://corp.banksalad.com/blog/assets/bs1501/thumbnail_3x2-4dy8.png",
+            "insight": "뱅크샐러드의 마이데이터 기반 '저금리 대출 대리조회' 서비스가 금융위원회 정례회의에서 혁신금융서비스로 신규 지정됐다. 이 서비스는 고객의 신용거래능력이 바뀌면 고객을 대신해 대출 가심사를 신청하고 결과를 안내하며, 고객은 한 번의 위임으로 이용하고 언제든 철회할 수 있다. <b>뱅크샐러드 관계자는 \"고객이 바쁜 일상 속에서 대출 조건의 변화를 일일이 확인하기 어려운 만큼\" 먼저 금리 부담을 낮추는 서비스를 기획했다고 밝혔다.</b>"
+          },
+          {
+            "title": "잡코리아, 30년 채용 데이터로 'AI 이력서 에이전트' 출시",
+            "url": "https://www.venturesquare.net/1132611/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-11-30",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/11/AI-3-1.jpg",
+            "insight": "잡코리아(운영법인 웍스피어)는 30년간 쌓은 자체 채용 데이터를 바탕으로 'AI 이력서 에이전트'를 출시했다. 'AI 이력서 빌드', '이력서 코칭', '재작성 및 검토' 세 기능으로 구성되며 PDF·워드·이미지 파일이나 링크를 연결하면 잡코리아 양식에 맞춰 정보를 자동 정리한다. <b>AI는 기존 이력서와 이용자가 요청한 범위 안에서만 문장을 수정하도록 설계됐으며, 개인회원은 무료로 이용할 수 있다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "아모레퍼시픽, 2026 레드닷 디자인 어워드 2관왕",
+            "url": "https://design.co.kr/article/183639/",
+            "source": "월간 디자인",
+            "pubDate": "2026-11-30",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/30155138/20261130065132-20261130_065132-832x624.jpg",
+            "insight": "아모레퍼시픽은 2026 레드닷 디자인 어워드에서 설화수 진설 인퓨전 트리트먼트와 롱테이크 오 드 퍼퓸이 각각 본상인 위너에 선정되며 2관왕을 차지했다. 설화수 제품은 4주 피부 재생 주기에 맞춰 네 가지 처방을 주차별 세럼 카트리지로 교체하는 모듈형 구조로, 카트리지에 숫자를 새겨 사용 순서를 직관적으로 알린다. <b>롱테이크 향수는 병을 새로 만들기보다 디자인 시스템을 재정립해, 20ml 유리병에 향별 컬러를 입히고 스크루 타입 펌프를 적용해 패키지 부피를 약 68% 줄였다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "보안 전문가들이 꼽은 2027년 과제, 'AI발 대해킹' 대응",
+            "url": "https://byline.network/2026/11/30-632/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-11-30",
+            "image": null,
+            "insight": "한국인터넷진흥원(KISA)이 11월 27일 발간한 인사이트에서 전문가 5명이 2027년 주요 보안 과제로 AI 공격 대응 상시 점검과 AI 에이전트 권한 관리를 꼽았다. 김호원 한국정보보호학회 회장은 \"몇 번의 정기 점검만 할 게 아니라 자산을 파악하고 취약점을 찾아 수정한 뒤 결과를 재검증해야 한다\"고 강조했다. <b>오형근 국가보안기술연구소 부소장은 AI 에이전트가 사람 계정을 공유하지 말고 \"에이전트마다 별도의 신원을 부여해야 한다\"고 제안했다.</b>"
+          },
+          {
+            "title": "네이버클라우드, 내년부터 신규 데이터센터에 직접액체냉각 기본 적용",
+            "url": "https://byline.network/2026/11/1127-9/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-11-30",
+            "image": null,
+            "insight": "네이버클라우드는 내년부터 새로 짓는 모든 데이터센터 서버실에 직접액체냉각(DLC)을 기본 적용한다. GPU 랙 한 대의 전력이 200kW를 넘어 공랭식으로는 감당하기 어렵기 때문이다. <b>DLC를 쓰면 GPU 1008장을 수용하는 서버실 면적이 기존 공랭식 약 260평에서 약 45평으로 줄어든다.</b> AI 팩토리 용량은 내년 상반기 55MW에서 2030년 기가와트급까지 단계적으로 늘릴 계획이다."
+          },
+          {
+            "title": "윈도우11, AI 에이전트 감독하는 '하이브리드 인텔리전스' OS로",
+            "url": "https://byline.network/2026/11/27-713/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-11-27",
+            "image": null,
+            "insight": "마이크로소프트는 이그나이트 2026에서 윈도우11을 AI 에이전트의 활동을 감독하는 '하이브리드 인텔리전스' 운영체제로 제시했다. <b>에이전트는 위험도에 따라 프로세스 컨테이너, 세션 컨테이너, WSL, VM, '윈도우365 포 에이전트' 순으로 격리 강도가 높아지는 마이크로소프트 실행 컨테이너(MXC)로 격리된다.</b> 2024년 크라우드스트라이크 장애를 계기로 보안 기능을 커널에서 사용자 모드로 옮긴 '윈도우 엔드포인트 보안 플랫폼'도 정식 출시됐다."
+          }
+        ]
+      }
+    ]
+  }
+}
