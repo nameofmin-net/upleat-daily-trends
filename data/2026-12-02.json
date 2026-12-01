@@ -1,0 +1,202 @@
+{
+  "intl": {
+    "date": "2026-12-02",
+    "dateLabel": "2026년 12월 2일 수요일",
+    "region": "해외",
+    "takeawayHtml": "<b>아마존과 OpenAI가 AWS를 거점으로 기업용 AI 인프라 경쟁을 가속화하는 사이, 법정에서는 AI에 대한 과신이, 뉴스 생태계에서는 AI 검색이 만든 트래픽 공백이 동시에 드러났다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "아마존, 프롬프트 유출 막는 첫 자체 오픈웨이트 모델 '어고' 공개",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "아마존이 처음으로 자체 개발한 오픈웨이트 모델 '어고(Ergo)'를 공개했다. 1.1조 파라미터 규모로 장기 과제 수행에 최적화됐고, 자사 칩 트레이니움3 위에서 초당 400토큰, '터보 모드'에서는 초당 2,200토큰까지 속도를 낸다. <b>AWS 칩 부문 부사장 론 다이어먼트는 고객이 \"누구도 자신의 프롬프트를 보지 않는다\"는 확신을 원한다며, 외부 모델 제공사에 데이터가 노출되는 '컨텍스트 유출'을 막는 것이 핵심 목표라고 밝혔다.</b> 앤트로픽 클로드와 OpenAI GPT도 같은 AWS 위에서 서비스되는 가운데, 아마존은 비용과 프라이버시를 동시에 내세우며 자체 모델 노선을 굳히고 있다."
+          },
+          {
+            "title": "OpenAI-AWS, 사이버보안까지 파트너십 확장…JP모건·로빈후드 도입",
+            "url": "https://openai.com/index/openai-aws-reinvent-2026",
+            "source": "OpenAI",
+            "pubDate": "2026-12-02",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+            "insight": "OpenAI와 AWS가 re:Invent에서 파트너십을 사이버 방어 영역까지 넓혔다. Bedrock에 사이버 특화 모델 'GPT-6 Cyber'를 얹고, AWS의 취약점 탐지 서비스 '컨티뉴엄'이 찾은 결함과 증거를 Codex로 가져와 패치를 검증하는 구조를 만들었다. <b>로빈후드 최고정보보안책임자 에반 맥헨리는 \"엄격함을 희생하지 않고도 복구 작업을 확장할 수 있게 됐다\"고 평가했고, JP모건체이스는 레드팀·침투테스트에 이 모델을 쓰고 있다고 밝혔다.</b> OpenAI는 최대 2500만 달러 규모의 AWS 크레딧을 지원하며, 두 회사는 클라우드·AI 기업 최초로 고객사 내부에 공동 파견 엔지니어 조직을 두기로 했다."
+          },
+          {
+            "title": "법정서 AI에 의존해 답변한 변호사, 美 판사가 공개 질책",
+            "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "미국 일리노이 남부지방법원의 낸시 로젠스텐겔 판사가 심리 내내 휴대폰의 AI 응답을 그대로 읽은 변호사 톰 애플화이트를 공개 질책했다. <b>판사는 \"원고 측 변호인이 심리가 끝날 때까지 AI를 이용해 질문에 답하는 모습이 놀라웠다\"며, AI가 변호사에게 요구되는 \"체화된 인간의 지식과 경험\"을 대신할 수 없다고 적시했다.</b> 애플화이트는 수년치 사건 기록으로 학습된 오프라인 시스템이라고 해명했지만, 판사는 이번 사건을 계기로 구두변론 중 AI 사용을 금지하는 규정을 새로 만들었다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "자동차 대화형 AI에 대한 집착, 운전을 더 위험하게 만들 수 있다",
+            "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051",
+            "source": "UX Collective",
+            "pubDate": "2026-12-01",
+            "image": null,
+            "insight": "UX Collective는 자동차 업계가 대화형 AI 비서 탑재에 몰두하는 흐름이 오히려 운전의 안전성을 해칠 수 있다고 지적했다. <b>운전자가 음성 AI와 대화를 주고받는 동안 도로에 쏟아야 할 주의가 분산되는 것이 핵심 우려로 꼽힌다.</b> 글은 차량 UX에서 '더 많은 대화'가 곧 '더 나은 경험'이라는 업계의 전제에 의문을 던진다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "팬톤 2027년 올해의 컬러, 청록빛 '아쿠아 스플래시'",
+            "url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-01",
+            "image": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg",
+            "insight": "팬톤이 2027년 올해의 컬러로 물빛 청록색 '아쿠아 스플래시'(14-4812)를 선정했다. <b>팬톤 컬러 인스티튜트는 스크린 중심 문화와 AI가 사람들의 감정적 균형을 흔들고 있다고 보고, \"경계 없는\" 물의 이미지로 명료함과 회복감을 주는 색을 골랐다고 설명했다.</b> 이는 마음챙김을 유도해 온 최근 선정작들, 2026년 클라우드 댄서와 2025년 모카 무스의 흐름을 잇는다."
+          },
+          {
+            "title": "피그마, 호주 시장서 AI 생산량 급증과 '수정 부담' 동시 확인",
+            "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+            "source": "Figma",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마가 유고브와 함께 호주 지식노동자 1,012명과 의사결정자 200명을 조사한 결과, 리더의 78%가 AI 도입 이후 결과물이 늘었다고 답했지만 59%는 AI 결과물을 고치는 일이 업무에서 가장 시간을 많이 쓰는 부분이 됐다고 답했다. <b>응답자의 27%, 의사결정자의 28%는 문서화된 인간의 승인 없이 작업이 공개되는 경우가 있다고 인정했다.</b> 피그마 플랫폼 데이터에서도 호주 사용자의 MCP 서버 도입률이 전 세계 평균보다 16% 앞섰는데, 호주 법인장 알렉스 트레인은 \"방향 없는 속도는 소음일 뿐\"이라며 사람의 판단과 책임이 시장의 승자를 가를 것이라고 말했다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "구글, 검색 트래픽 급감에 퍼블리셔 지원 도구 확대",
+            "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "구글이 선호 매체 지정 기능 '페이버릿'을 검색·AI 모드·디스커버 전반으로 확대하고, 서치 콘솔에 AI 검색 노출·클릭률 데이터를 새로 추가했다. <b>그러나 올해 구글 검색 트래픽이 매체사 대상 최대 40.2%까지 줄었다는 조사 결과가 나온 가운데, 퍼블리셔의 73%가 지난 1년간 트래픽 감소를 겪었다고 답해 구글의 대응이 실제 체감으로 이어지지 않고 있다는 평가가 나온다.</b> 구글은 페이버릿 이용이 올해 7배 넘게 늘었다고 주장하지만, 매체들은 \"혜택을 보지 못했다\"는 입장이다."
+          },
+          {
+            "title": "젠슨 황, 美 의회에 대중 반도체 전략 방어…'국가안보가 선 그어야'",
+            "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "엔비디아 CEO 젠슨 황이 비공개 의회 청문회를 앞두고 제출한 5쪽 분량의 진술서에서, 제한적인 대중 반도체 판매가 미국의 AI 인프라 주도권 유지에 유리하다고 주장했다. <b>그는 \"미국 공급업체를 제한하면 화웨이 같은 기업에 보호된 내수 시장을 내주는 셈\"이라면서도 \"국가안보가 선을 그어야 한다\"고 밝혔다.</b> 청문회에서는 메가스피드의 반도체 대중국 유출 의혹과, 중국 정보요원으로 의심되는 전직 메가스피드 임원과 황의 관계도 함께 다뤄졌다."
+          },
+          {
+            "title": "디즈니+·훌루, 하나의 앱으로 완전 통합",
+            "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "디즈니가 12월 1일부터 디즈니+와 훌루를 하나의 앱 경험으로 통합하기 시작했다. 훌루+라이브TV 가입자는 디즈니+ 안에서 100개 이상의 실시간 채널과 강화된 DVR·채널 가이드를 바로 이용할 수 있다. <b>전 CEO 밥 아이거는 두 플랫폼을 합치면 운영비를 줄이고 광고 패키징의 선택지도 늘어난다고 언급했는데, 디즈니는 이미 번들·단독 요금제 가격을 올린 데 이어 디즈니랜드·크루즈 앱까지 묶는 '슈퍼앱' 구상도 검토 중인 것으로 전해진다.</b>"
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-02",
+    "dateLabel": "2026년 12월 2일 수요일",
+    "region": "국내",
+    "takeawayHtml": "<b>크래프톤이 5,270억원을 자체 AI 인프라에 쏟고 LG전자가 휴머노이드로 삼성과 맞붙는 사이, 자율주행 실증 현장에서는 보행자 영상을 원본 그대로 학습에 쓰는 데이터 정책이 시험대에 올랐다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "크래프톤, AI 인프라에 5270억원…GPU 확보·데이터센터 자회사 설립",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+            "source": "AI타임스",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.aitimes.com/news/photo/202612/217998_222423_5029.png",
+            "insight": "크래프톤이 이사회에서 AI 신사업에 총 5,270억원을 투입하기로 확정했다. GPU 확보에 2,770억원, 지분 100%를 보유한 AI 데이터센터 전담 자회사 '크래프톤 그리드' 설립에 2,500억원을 배정했는데, 이는 지난해 말 연결 자산총액의 5.59%에 해당하는 규모다. <b>김창한 대표는 \"단기적으로는 GPU 확보로 AI 연구·개발 속도를 높이고, 중장기적으로는 자체 데이터센터로 AI 경쟁력의 토대를 다지겠다\"고 밝혔다.</b> 지난 10월 300억 파라미터 규모 LLM '라온-1 미니'를 선보인 데 이어, 더 큰 모델 '라온-1'을 자체 인프라 위에서 개발하겠다는 포석이다."
+          },
+          {
+            "title": "LG전자, 첫 이족보행 휴머노이드 '클로이드' 공개…CES 2027서 발표",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=217992",
+            "source": "AI타임스",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.aitimes.com/news/photo/202612/217992_222413_5046.jpeg",
+            "insight": "LG전자가 로봇사업 진출 이후 처음으로 두 발로 걷는 휴머노이드 로봇 'LG 클로이드'를 선보였다. CES 2026에서 바퀴형 하체의 홈 로봇으로 공개됐던 것과 달리, 이번에는 양팔과 다섯 손가락으로 아침식사를 차리고 빨래를 개는 등 가사 작업을 시연하는 두 다리 로봇으로 바뀌었다. <b>행사 주제도 지난해의 '제로 레이버 홈'에서 '피지컬 AI'로 바뀌었는데, CES 2027에서는 삼성전자도 휴머노이드를 공개할 것으로 알려져 국내 가전 양사의 피지컬 AI 경쟁이 본격화할 전망이다.</b>"
+          },
+          {
+            "title": "광주 자율주행 실증 시작…보행자 원본 영상, AI 학습 쓰고 5년 뒤 파기",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218000",
+            "source": "AI타임스",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218000_222420_4410.jpg",
+            "insight": "국토교통부와 광주시가 11월 30일 자율주행 실증도시의 1호 차량을 도로에 투입하며 연말까지 120대를 늘려갈 계획을 밝혔다. 6월 시행된 개정 자율주행자동차법에 따라 사업자는 보행자가 담긴 원본 영상을 익명·가명처리 없이 수집해 AI 학습에 쓸 수 있는데, <b>국토부는 보행자의 시선·표정·연령 정보까지 행동 예측에 활용할 수 있다고 밝혔고, 수집된 영상은 5년이 지나면 지체 없이 파기해야 한다는 의무도 함께 적용된다.</b> 목적 외 이용 시 5년 이하 징역 또는 5000만원 이하 벌금이, 파기 의무 위반 시 최대 2400만원의 과태료가 부과된다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "if(kakao)26 네트워킹 스크린, 참가자의 순간 소감을 담는 장치로",
+            "url": "https://tech.kakao.com/posts/850",
+            "source": "카카오 테크",
+            "pubDate": "2026-11-26",
+            "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F1645311101a200001.jpg",
+            "insight": "카카오 테크 블로그는 개발자 컨퍼런스 'if(kakao)26'의 네트워킹 경험을 기획하며 참가자들이 떠오른 생각이나 소감을 부담 없이 남기고 다른 참가자와 나눌 방법을 고민한 과정을 소개했다. <b>행사장에서 생기는 감상은 금방 흩어져 다른 참가자와 공유할 기회가 많지 않다는 문제의식에서, 이를 쉽고 재미있게 표현할 수 있는 네트워킹 스크린을 설계했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "현대해상, 사회공헌 프로그램을 하나의 브랜드 '아이마음'으로 묶다",
+            "url": "https://design.co.kr/article/183416/",
+            "source": "월간 디자인",
+            "pubDate": "2026-11-30",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/27171029/20261127081028-20261127_081028.jpg",
+            "insight": "현대해상이 전사 리브랜딩의 일환으로, 운영 스타일이 제각각이던 사회공헌 프로그램들을 '아이마음'이라는 하나의 브랜드 축으로 재편했다. <b>'H' 심볼의 직선과 곡선이 만나는 지점에서 신뢰와 포용, 연결의 의미를 끌어와 로고타입·마스코트·심볼의 공통 조형 원리로 삼았고, 아동 프로그램 7개는 같은 얼굴 비례에 머리장식만 다르게 디자인했다.</b> 검토 단계에서 나왔던 조형적 실험 콘셉트는 신뢰감이 CSR 정체성에 더 중요하다는 논의 끝에 최종안에서 제외됐다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "노타, 코스닥 상장 1년 만에 SK네트웍스 등서 334억 전략투자",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+            "source": "AI타임스",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218003_222424_5343.jpg",
+            "insight": "AI 추론 효율화 기업 노타가 상장 1년여 만에 SBVA·SK네트웍스·인터레이스자산운용으로부터 334억원 규모의 전환사채 투자를 유치했다. 기존 투자자인 SBVA·인터레이스는 투자금을 회수한 뒤 재투자했고, AI 전환을 추진 중인 SK네트웍스가 신규로 참여했다. <b>채명수 대표는 \"AI 산업이 모델 개발 중심에서 실제 서비스 운영과 경제성 확보 단계로 빠르게 확장되고 있다\"며, 데이터센터·피지컬 AI·기업용 AI로 기술 공급을 넓히겠다고 밝혔다.</b>"
+          },
+          {
+            "title": "네이버가 접은 실검, 토스가 AI로 다시 꺼내다",
+            "url": "https://byline.network/2026/12/01_2912873/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-01",
+            "image": null,
+            "insight": "2021년 여론 왜곡 논란으로 네이버가 폐지한 실시간 검색어를, 토스가 10월부터 'AI 실시간 이슈'라는 이름으로 시범 운영하고 있다. 단순 검색어 순위가 아니라 AI가 언론 7곳·커뮤니티 3곳의 글을 사건 단위로 묶어 요약·여론·투표를 만들고, 정치 성향이나 토스에 대한 비판도 같은 기준으로 다룬다. <b>한 업계 관계자는 \"특정 커뮤니티 자체가 편향된 성향을 보일 수 있는\" 만큼 일부 반응만 반영하면 여론이 치우칠 수 있다고 지적했는데, 토스는 토스증권 커뮤니티를 3년 만에 월간 활성 이용자 400만 명으로 키운 인물에게 운영을 맡겼다.</b>"
+          },
+          {
+            "title": "메가존클라우드, AWS 글로벌 AI 컨설팅 파트너 선정…한국 기업 최초",
+            "url": "https://www.venturesquare.net/1133168/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-01",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image-2026-12-01T205855.360.png",
+            "insight": "메가존클라우드가 'AWS 리인벤트 2026' 파트너 어워드에서 전 세계 13만여 AWS 파트너 중 유일하게 글로벌 부문 '올해의 AI 컨설팅 파트너'로 선정됐다. <b>하나투어의 생성형 AI 여행 일정 설계 시스템, GC녹십자의 보고서 작성 자동화로 작성 시간을 67% 이상 줄인 사례 등이 평가의 바탕이 됐다.</b> 2012년 국내 최초로 AWS 파트너가 된 뒤 14년 만에, 한국 기업으로서 처음 이 부문 글로벌 상을 받았다."
+          }
+        ]
+      }
+    ]
+  }
+}
