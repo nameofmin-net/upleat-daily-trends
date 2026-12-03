@@ -30,6 +30,12 @@ FEEDS = [
  ("해외","ai","TechCrunch","https://techcrunch.com/category/artificial-intelligence/feed/"),
  ("해외","biz","TechCrunch","https://techcrunch.com/feed/"),
  ("해외","biz","The Verge","https://www.theverge.com/rss/index.xml"),
+ ("해외","fin","Finextra","https://www.finextra.com/rss/headlines.aspx"),
+ ("해외","fin","Tearsheet","https://tearsheet.co/feed/"),
+ ("해외","fin","Banking Dive","https://www.bankingdive.com/feeds/news/"),
+ ("해외","fin","Payments Dive","https://www.paymentsdive.com/feeds/news/"),
+ ("해외","fin","Fintech Business Weekly","https://fintechbusinessweekly.substack.com/feed"),
+ ("해외","fin","TechCrunch","https://techcrunch.com/category/fintech/feed/"),
  ("국내","ux","토스 테크","https://toss.tech/rss.xml"),
  ("국내","ux","카카오 테크","https://tech.kakao.com/feed/"),
  ("국내","ux","당근","https://medium.com/feed/daangn"),
@@ -48,6 +54,11 @@ FEEDS = [
  ("국내","biz","플래텀","https://platum.kr/feed"),
  ("국내","biz","벤처스퀘어","https://www.venturesquare.net/feed"),
  ("국내","biz","아웃스탠딩","https://outstanding.kr/feed"),
+ ("국내","fin","대한금융신문","https://www.kbanker.co.kr/rss/allArticle.xml"),
+ ("국내","fin","DI Today","https://ditoday.com/feed/"),
+ ("국내","fin","파이낸셜뉴스","https://www.fnnews.com/rss/r20/fn_realnews_finance.xml"),
+ ("국내","fin","조선비즈","https://biz.chosun.com/arc/outboundfeeds/rss/category/stock/?outputType=xml"),
+ ("국내","fin","매일경제","https://www.mk.co.kr/rss/30100041/"),
 ]
 def txt(s):
     s = re.sub(r'<!\[CDATA\[(.*?)\]\]>', r'\1', s or '', flags=re.S)

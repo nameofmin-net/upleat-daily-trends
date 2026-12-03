@@ -332,7 +332,7 @@ body{background:var(--bg);color:var(--ink);letter-spacing:-.02em;}
 /* 페이지 타이틀 — Journal 헤더 구성 */
 .page-hero{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:32px;padding:72px 0 56px;}
 .page-title{font-family:var(--display);font-weight:300;font-size:clamp(56px, 8vw, 96px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin:0;}
-.page-desc{font-size:16px;line-height:1.6;letter-spacing:-.03em;color:var(--ink);margin:0 0 10px;}
+.page-desc{font-size:16px;line-height:1.6;letter-spacing:-.03em;color:var(--ink);margin:0 0 10px;word-break:keep-all;}
 @media (max-width:760px){.page-hero{grid-template-columns:1fr;gap:18px;padding:40px 0 32px;}}
 header.site{margin-bottom:0;}
 .header-row{border-top:1px solid var(--line);padding:18px 0;}
@@ -426,7 +426,7 @@ header.site{margin-bottom:0;}
 </header>
 <nav class="nl-nav" aria-label="카테고리">
   <div class="nl-nav-bar wrap">
-    <div class="nl-tabs"><a class="pill-btn" data-cat="all" href="index.html">전체</a><a class="pill-btn" data-cat="ai" href="index.html?cat=ai">AI</a><a class="pill-btn" data-cat="ux" href="index.html?cat=ux">UX</a><a class="pill-btn" data-cat="design" href="index.html?cat=design">DESIGN</a><a class="pill-btn" data-cat="biz" href="index.html?cat=biz">TECH & BIZ</a></div>
+    <div class="nl-tabs"><a class="pill-btn" data-cat="all" href="index.html">전체</a><a class="pill-btn" data-cat="ai" href="index.html?cat=ai">AI</a><a class="pill-btn" data-cat="ux" href="index.html?cat=ux">UX</a><a class="pill-btn" data-cat="design" href="index.html?cat=design">DESIGN</a><a class="pill-btn" data-cat="fin" href="index.html?cat=fin">FINANCE</a><a class="pill-btn" data-cat="biz" href="index.html?cat=biz">TECH & BIZ</a></div>
     <div class="nl-nav-right">
       <span class="nl-date">2026년 12월 3일 목요일</span>
       <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="다크 모드로 전환">
@@ -441,7 +441,7 @@ header.site{margin-bottom:0;}
 <header class="site">
 <div class="page-hero">
   <h1 class="page-title">Daily Trend</h1>
-  <p class="page-desc">AI · UX · 디자인 · 테크 소식을 매일 아침 정리합니다.<br>기사마다 원문과 핵심 인사이트를 함께 남깁니다.</p>
+  <p class="page-desc">AI · UX · 디자인 · 금융 · 테크 소식을 매일 아침 정리합니다.<br>기사마다 원문과 핵심 인사이트를 함께 남깁니다.</p>
 </div>
 <div class="header-row">
   <span class="feed-count">ARCHIVE — 642</span>
@@ -451,37 +451,37 @@ header.site{margin-bottom:0;}
     <button class="region-tab-btn" data-region="intl">해외</button>
   </div>
 </div>
-<button type="button" class="notice-bar" id="noticeBar" data-notice="2026-11-23-criteria" aria-haspopup="dialog">
+<button type="button" class="notice-bar" id="noticeBar" data-notice="2026-12-03-finance" aria-haspopup="dialog">
   <span class="notice-tag">공지</span>
-  <span class="notice-text">11월 24일부터 트렌드 수집 기준이 바뀝니다 — 최근 30일 기사만, 같은 소식은 한 번만</span>
+  <span class="notice-text">12월 4일부터 FINANCE 카테고리가 생깁니다 — 디지털 금융·핀테크 소식을 따로 모아 봅니다</span>
   <span class="notice-new" aria-hidden="true"></span>
   <span class="notice-more">자세히 보기 ›</span>
 </button>
 <dialog class="notice-modal" id="noticeModal" aria-labelledby="noticeTitle">
   <div class="notice-head">
     <div class="notice-head-txt">
-      <div class="notice-date">2026.11.23 · 공지</div>
-      <h2 class="notice-title" id="noticeTitle">트렌드 수집 기준이 바뀝니다</h2>
+      <div class="notice-date">2026.12.03 · 공지</div>
+      <h2 class="notice-title" id="noticeTitle">FINANCE 카테고리가 생깁니다</h2>
     </div>
     <button type="button" class="notice-close" id="noticeClose" aria-label="닫기">×</button>
   </div>
   <div class="notice-body" data-lenis-prevent>
-    <h3>왜 바꾸나요</h3>
-    <div class="notice-why">지금까지는 '올해 발행된 기사'면 모두 통과했어요. 그래서 7~8월에 나온 강남언니 리브랜딩 기사가 매체만 바뀐 채 10~11월에 <b>네 번</b> 올라왔습니다. 그동안 실린 기사의 <b>43%가 발행된 지 30일이 넘은 기사</b>였어요.</div>
+    <h3>왜 나누나요</h3>
+    <div class="notice-why">지금까지 금융 소식은 TECH &amp; BIZ에 섞여 있었고, 금융연구소 리포트도 그쪽으로 들어갔어요. 은행·카드·증권 앱과 결제 서비스가 어떻게 바뀌는지 <b>한곳에서 따로 볼 수 있게</b> 카테고리를 나눕니다.</div>
 
-    <h3>무엇이 바뀌나요</h3>
+    <h3>무엇을 다루나요</h3>
     <ol class="notice-list">
-      <li><span class="notice-num">1</span><div><strong>최근 30일 이내 기사만 싣습니다</strong><span>30일이 지났거나 발행일을 확인할 수 없는 기사는 뺍니다. 기관 리포트도 같은 기준입니다.</span></div></li>
-      <li><span class="notice-num">2</span><div><strong>같은 소식은 한 번만 싣습니다</strong><span>최근 60일 동안 실린 기사와 비교해, 같은 회사의 같은 사건이면 매체가 달라도 뺍니다. 새로운 사실이 있는 후속 소식은 싣습니다.</span></div></li>
-      <li><span class="notice-num">3</span><div><strong>고정 매체 36곳을 먼저 확인합니다</strong><span>검색 결과에만 기대지 않고, 아래 매체의 RSS에서 최근 글을 먼저 모읍니다. 발행일이 정확하고 UX·DESIGN 기사를 꾸준히 확보할 수 있어요. 빅테크 발표나 기관 리포트는 지금처럼 검색으로 보완합니다.</span></div></li>
-      <li><span class="notice-num">4</span><div><strong>국내 UX 범위를 넓힙니다</strong><span>국내 기업의 UX 리서치 뉴스에 더해 서비스 개편 사례, 기업 블로그의 디자인·리서치 글, 국내 소비자·사용성 조사, 접근성 정책까지 포함합니다.</span></div></li>
+      <li><span class="notice-num">1</span><div><strong>디지털 금융 중심으로 싣습니다</strong><span>은행·카드·보험·증권 앱과 서비스 개편, 결제, 핀테크, AI 금융(에이전트 결제, AI 대출 심사), 디지털 금융 규제를 다룹니다.</span></div></li>
+      <li><span class="notice-num">2</span><div><strong>디지털 경험과 상관없는 기사는 뺍니다</strong><span>금융사 인사, 실적, 주가·시황, 정부 예산 같은 기사는 싣지 않습니다.</span></div></li>
+      <li><span class="notice-num">3</span><div><strong>금융연구소 리포트는 FINANCE로 옮깁니다</strong><span>하나·KB·신한 금융연구소, 자본시장연구원, 한국금융연구원 리포트 중 금융 주제는 이제 FINANCE에 실립니다.</span></div></li>
+      <li><span class="notice-num">4</span><div><strong>수집 기준은 그대로입니다</strong><span>최근 30일 이내 기사만, 같은 소식은 60일 안에 한 번만 싣고, 해외·국내 각각 최대 3개까지입니다.</span></div></li>
     </ol>
 
-    <h3>고정 매체 목록</h3>
-    <div class="src-group"><div class="src-label">해외 · UX</div><div class="src-chips"><span class="src-chip">NN/g</span><span class="src-chip">Baymard</span><span class="src-chip">MeasuringU</span><span class="src-chip">Smashing Magazine</span><span class="src-chip">UX Collective</span><span class="src-chip">UX Planet</span></div></div><div class="src-group"><div class="src-label">해외 · DESIGN</div><div class="src-chips"><span class="src-chip">Figma</span><span class="src-chip">Apple Developer</span><span class="src-chip">Fast Company Design</span><span class="src-chip">Dezeen</span><span class="src-chip">Creative Bloq</span><span class="src-chip">Sidebar</span><span class="src-chip">Muzli</span></div></div><div class="src-group"><div class="src-label">해외 · AI</div><div class="src-chips"><span class="src-chip">OpenAI</span><span class="src-chip">Google AI</span><span class="src-chip">MIT Technology Review</span><span class="src-chip">The Verge</span><span class="src-chip">TechCrunch</span></div></div><div class="src-group"><div class="src-label">해외 · TECH & BIZ</div><div class="src-chips"><span class="src-chip">TechCrunch</span><span class="src-chip">The Verge</span></div></div><div class="src-group"><div class="src-label">국내 · UX</div><div class="src-chips"><span class="src-chip">토스 테크</span><span class="src-chip">카카오 테크</span><span class="src-chip">당근</span><span class="src-chip">LY(라인)</span><span class="src-chip">뱅크샐러드</span><span class="src-chip">무신사</span><span class="src-chip">오픈서베이</span><span class="src-chip">요즘IT</span></div></div><div class="src-group"><div class="src-label">국내 · DESIGN</div><div class="src-chips"><span class="src-chip">디자인프레스</span><span class="src-chip">월간 디자인</span><span class="src-chip">디자인컴파스</span></div></div><div class="src-group"><div class="src-label">국내 · AI</div><div class="src-chips"><span class="src-chip">AI타임스</span><span class="src-chip">전자신문</span><span class="src-chip">ZDNet Korea</span></div></div><div class="src-group"><div class="src-label">국내 · TECH & BIZ</div><div class="src-chips"><span class="src-chip">바이라인네트워크</span><span class="src-chip">플래텀</span><span class="src-chip">벤처스퀘어</span><span class="src-chip">아웃스탠딩</span></div></div>
+    <h3>고정 매체 목록 (47곳)</h3>
+    <div class="src-group"><div class="src-label">해외 · UX</div><div class="src-chips"><span class="src-chip">NN/g</span><span class="src-chip">Baymard</span><span class="src-chip">MeasuringU</span><span class="src-chip">Smashing Magazine</span><span class="src-chip">UX Collective</span><span class="src-chip">UX Planet</span></div></div><div class="src-group"><div class="src-label">해외 · DESIGN</div><div class="src-chips"><span class="src-chip">Figma</span><span class="src-chip">Apple Developer</span><span class="src-chip">Fast Company Design</span><span class="src-chip">Dezeen</span><span class="src-chip">Creative Bloq</span><span class="src-chip">Sidebar</span><span class="src-chip">Muzli</span></div></div><div class="src-group"><div class="src-label">해외 · AI</div><div class="src-chips"><span class="src-chip">OpenAI</span><span class="src-chip">Google AI</span><span class="src-chip">MIT Technology Review</span><span class="src-chip">The Verge</span><span class="src-chip">TechCrunch</span></div></div><div class="src-group"><div class="src-label">해외 · TECH & BIZ</div><div class="src-chips"><span class="src-chip">TechCrunch</span><span class="src-chip">The Verge</span></div></div><div class="src-group"><div class="src-label">해외 · FINANCE</div><div class="src-chips"><span class="src-chip">Finextra</span><span class="src-chip">Tearsheet</span><span class="src-chip">Banking Dive</span><span class="src-chip">Payments Dive</span><span class="src-chip">Fintech Business Weekly</span><span class="src-chip">TechCrunch Fintech</span></div></div><div class="src-group"><div class="src-label">국내 · UX</div><div class="src-chips"><span class="src-chip">토스 테크</span><span class="src-chip">카카오 테크</span><span class="src-chip">당근</span><span class="src-chip">LY(라인)</span><span class="src-chip">뱅크샐러드</span><span class="src-chip">무신사</span><span class="src-chip">오픈서베이</span><span class="src-chip">요즘IT</span></div></div><div class="src-group"><div class="src-label">국내 · DESIGN</div><div class="src-chips"><span class="src-chip">디자인프레스</span><span class="src-chip">월간 디자인</span><span class="src-chip">디자인컴파스</span></div></div><div class="src-group"><div class="src-label">국내 · AI</div><div class="src-chips"><span class="src-chip">AI타임스</span><span class="src-chip">전자신문</span><span class="src-chip">ZDNet Korea</span></div></div><div class="src-group"><div class="src-label">국내 · TECH & BIZ</div><div class="src-chips"><span class="src-chip">바이라인네트워크</span><span class="src-chip">플래텀</span><span class="src-chip">벤처스퀘어</span><span class="src-chip">아웃스탠딩</span></div></div><div class="src-group"><div class="src-label">국내 · FINANCE</div><div class="src-chips"><span class="src-chip">대한금융신문</span><span class="src-chip">DI Today</span><span class="src-chip">파이낸셜뉴스</span><span class="src-chip">조선비즈</span><span class="src-chip">매일경제</span></div></div>
 
-    <h3>참고해 주세요</h3>
-    <p>기준이 엄격해져서 하루 기사 수가 줄거나 일부 카테고리가 비는 날이 생길 수 있습니다. 오래된 기사나 같은 소식으로 채우지 않기 위한 선택입니다.</p>
+    <h3>지난 공지 · 11월 23일</h3>
+    <p>11월 24일부터 최근 30일 이내 기사만 싣고, 같은 회사의 같은 소식은 매체가 달라도 한 번만 싣습니다. 위 고정 매체의 RSS를 먼저 확인하고, 국내 UX는 서비스 개편 사례와 기업 블로그의 디자인·리서치 글까지 넓혔습니다.</p>
   </div>
 </dialog>
 </header>

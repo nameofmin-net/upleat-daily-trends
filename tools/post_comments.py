@@ -18,7 +18,7 @@ import urllib.request
 API = "https://upleat-trend-comments.dkdldb3144.workers.dev/api/comments"
 ORIGIN = "https://nameofmin-net.github.io"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
-PERSONA = {"ai": "AI 리서처", "ux": "UX 리서처", "design": "디자인 디렉터", "biz": "테크 애널리스트"}
+PERSONA = {"ai": "AI 리서처", "ux": "UX 리서처", "design": "디자인 디렉터", "biz": "테크 애널리스트", "fin": "디지털금융 전략가"}
 LABEL = "Claude"
 MAX_LEN = 60
 

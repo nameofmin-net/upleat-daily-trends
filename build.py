@@ -31,24 +31,27 @@ ASSETS_DIR = os.path.join(ROOT, "assets", "thumbs")
 THUMB_EXTS = (".jpg", ".jpeg", ".png", ".webp")
 COMMENTS_WORKER_URL = "https://upleat-trend-comments.dkdldb3144.workers.dev"
 
-CATEGORY_ORDER = ["ai", "ux", "design", "biz"]
+CATEGORY_ORDER = ["ai", "ux", "design", "fin", "biz"]
 CATEGORY_LABEL = {
     "ai": "AI",
     "ux": "UX",
     "design": "DESIGN",
     "biz": "TECH & BIZ",
+    "fin": "FINANCE",
 }
 CATEGORY_COLOR = {
     "ai": "#8F8CF5",
     "ux": "#F2A93B",
     "design": "#F2767A",
     "biz": "#2BC9AE",
+    "fin": "#5B8DEF",
 }
 CATEGORY_EMOJI = {
     "ai": "🧠",
     "ux": "🧭",
     "design": "🎨",
     "biz": "📈",
+    "fin": "💳",
 }
 
 STYLE = """
@@ -374,7 +377,7 @@ body{background:var(--bg);color:var(--ink);letter-spacing:-.02em;}
 /* 페이지 타이틀 — Journal 헤더 구성 */
 .page-hero{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:32px;padding:72px 0 56px;}
 .page-title{font-family:var(--display);font-weight:300;font-size:clamp(56px, 8vw, 96px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin:0;}
-.page-desc{font-size:16px;line-height:1.6;letter-spacing:-.03em;color:var(--ink);margin:0 0 10px;}
+.page-desc{font-size:16px;line-height:1.6;letter-spacing:-.03em;color:var(--ink);margin:0 0 10px;word-break:keep-all;}
 @media (max-width:760px){.page-hero{grid-template-columns:1fr;gap:18px;padding:40px 0 32px;}}
 header.site{margin-bottom:0;}
 .header-row{border-top:1px solid var(--line);padding:18px 0;}
@@ -1158,12 +1161,14 @@ NOTICE_SOURCES = [
     ("해외 · DESIGN", ["Figma", "Apple Developer", "Fast Company Design", "Dezeen", "Creative Bloq", "Sidebar", "Muzli"]),
     ("해외 · AI", ["OpenAI", "Google AI", "MIT Technology Review", "The Verge", "TechCrunch"]),
     ("해외 · TECH & BIZ", ["TechCrunch", "The Verge"]),
+    ("해외 · FINANCE", ["Finextra", "Tearsheet", "Banking Dive", "Payments Dive", "Fintech Business Weekly", "TechCrunch Fintech"]),
     ("국내 · UX", ["토스 테크", "카카오 테크", "당근", "LY(라인)", "뱅크샐러드", "무신사", "오픈서베이", "요즘IT"]),
     ("국내 · DESIGN", ["디자인프레스", "월간 디자인", "디자인컴파스"]),
     ("국내 · AI", ["AI타임스", "전자신문", "ZDNet Korea"]),
     ("국내 · TECH & BIZ", ["바이라인네트워크", "플래텀", "벤처스퀘어", "아웃스탠딩"]),
+    ("국내 · FINANCE", ["대한금융신문", "DI Today", "파이낸셜뉴스", "조선비즈", "매일경제"]),
 ]
-NOTICE_ID = "2026-11-23-criteria"
+NOTICE_ID = "2026-12-03-finance"
 
 
 def render_notice():
@@ -1175,35 +1180,35 @@ def render_notice():
     total = len({n for _, names in NOTICE_SOURCES for n in names})
     return f"""<button type="button" class="notice-bar" id="noticeBar" data-notice="{NOTICE_ID}" aria-haspopup="dialog">
   <span class="notice-tag">공지</span>
-  <span class="notice-text">11월 24일부터 트렌드 수집 기준이 바뀝니다 — 최근 30일 기사만, 같은 소식은 한 번만</span>
+  <span class="notice-text">12월 4일부터 FINANCE 카테고리가 생깁니다 — 디지털 금융·핀테크 소식을 따로 모아 봅니다</span>
   <span class="notice-new" aria-hidden="true"></span>
   <span class="notice-more">자세히 보기 ›</span>
 </button>
 <dialog class="notice-modal" id="noticeModal" aria-labelledby="noticeTitle">
   <div class="notice-head">
     <div class="notice-head-txt">
-      <div class="notice-date">2026.11.23 · 공지</div>
-      <h2 class="notice-title" id="noticeTitle">트렌드 수집 기준이 바뀝니다</h2>
+      <div class="notice-date">2026.12.03 · 공지</div>
+      <h2 class="notice-title" id="noticeTitle">FINANCE 카테고리가 생깁니다</h2>
     </div>
     <button type="button" class="notice-close" id="noticeClose" aria-label="닫기">×</button>
   </div>
   <div class="notice-body" data-lenis-prevent>
-    <h3>왜 바꾸나요</h3>
-    <div class="notice-why">지금까지는 '올해 발행된 기사'면 모두 통과했어요. 그래서 7~8월에 나온 강남언니 리브랜딩 기사가 매체만 바뀐 채 10~11월에 <b>네 번</b> 올라왔습니다. 그동안 실린 기사의 <b>43%가 발행된 지 30일이 넘은 기사</b>였어요.</div>
+    <h3>왜 나누나요</h3>
+    <div class="notice-why">지금까지 금융 소식은 TECH &amp; BIZ에 섞여 있었고, 금융연구소 리포트도 그쪽으로 들어갔어요. 은행·카드·증권 앱과 결제 서비스가 어떻게 바뀌는지 <b>한곳에서 따로 볼 수 있게</b> 카테고리를 나눕니다.</div>
 
-    <h3>무엇이 바뀌나요</h3>
+    <h3>무엇을 다루나요</h3>
     <ol class="notice-list">
-      <li><span class="notice-num">1</span><div><strong>최근 30일 이내 기사만 싣습니다</strong><span>30일이 지났거나 발행일을 확인할 수 없는 기사는 뺍니다. 기관 리포트도 같은 기준입니다.</span></div></li>
-      <li><span class="notice-num">2</span><div><strong>같은 소식은 한 번만 싣습니다</strong><span>최근 60일 동안 실린 기사와 비교해, 같은 회사의 같은 사건이면 매체가 달라도 뺍니다. 새로운 사실이 있는 후속 소식은 싣습니다.</span></div></li>
-      <li><span class="notice-num">3</span><div><strong>고정 매체 {total}곳을 먼저 확인합니다</strong><span>검색 결과에만 기대지 않고, 아래 매체의 RSS에서 최근 글을 먼저 모읍니다. 발행일이 정확하고 UX·DESIGN 기사를 꾸준히 확보할 수 있어요. 빅테크 발표나 기관 리포트는 지금처럼 검색으로 보완합니다.</span></div></li>
-      <li><span class="notice-num">4</span><div><strong>국내 UX 범위를 넓힙니다</strong><span>국내 기업의 UX 리서치 뉴스에 더해 서비스 개편 사례, 기업 블로그의 디자인·리서치 글, 국내 소비자·사용성 조사, 접근성 정책까지 포함합니다.</span></div></li>
+      <li><span class="notice-num">1</span><div><strong>디지털 금융 중심으로 싣습니다</strong><span>은행·카드·보험·증권 앱과 서비스 개편, 결제, 핀테크, AI 금융(에이전트 결제, AI 대출 심사), 디지털 금융 규제를 다룹니다.</span></div></li>
+      <li><span class="notice-num">2</span><div><strong>디지털 경험과 상관없는 기사는 뺍니다</strong><span>금융사 인사, 실적, 주가·시황, 정부 예산 같은 기사는 싣지 않습니다.</span></div></li>
+      <li><span class="notice-num">3</span><div><strong>금융연구소 리포트는 FINANCE로 옮깁니다</strong><span>하나·KB·신한 금융연구소, 자본시장연구원, 한국금융연구원 리포트 중 금융 주제는 이제 FINANCE에 실립니다.</span></div></li>
+      <li><span class="notice-num">4</span><div><strong>수집 기준은 그대로입니다</strong><span>최근 30일 이내 기사만, 같은 소식은 60일 안에 한 번만 싣고, 해외·국내 각각 최대 3개까지입니다.</span></div></li>
     </ol>
 
-    <h3>고정 매체 목록</h3>
+    <h3>고정 매체 목록 ({total}곳)</h3>
     {groups}
 
-    <h3>참고해 주세요</h3>
-    <p>기준이 엄격해져서 하루 기사 수가 줄거나 일부 카테고리가 비는 날이 생길 수 있습니다. 오래된 기사나 같은 소식으로 채우지 않기 위한 선택입니다.</p>
+    <h3>지난 공지 · 11월 23일</h3>
+    <p>11월 24일부터 최근 30일 이내 기사만 싣고, 같은 회사의 같은 소식은 매체가 달라도 한 번만 싣습니다. 위 고정 매체의 RSS를 먼저 확인하고, 국내 UX는 서비스 개편 사례와 기업 블로그의 디자인·리서치 글까지 넓혔습니다.</p>
   </div>
 </dialog>"""
 
@@ -1279,7 +1284,7 @@ def build():
 <header class="site">
 <div class="page-hero">
   <h1 class="page-title">Daily Trend</h1>
-  <p class="page-desc">AI · UX · 디자인 · 테크 소식을 매일 아침 정리합니다.<br>기사마다 원문과 핵심 인사이트를 함께 남깁니다.</p>
+  <p class="page-desc">AI · UX · 디자인 · 금융 · 테크 소식을 매일 아침 정리합니다.<br>기사마다 원문과 핵심 인사이트를 함께 남깁니다.</p>
 </div>
 <div class="header-row">
   <span class="feed-count">ARCHIVE — {len(articles)}</span>
