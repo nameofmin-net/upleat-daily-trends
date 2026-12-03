@@ -1,0 +1,226 @@
+{
+  "intl": {
+    "date": "2026-12-03",
+    "dateLabel": "2026년 12월 3일 목요일",
+    "region": "해외",
+    "takeawayHtml": "AI가 음성·엔터프라이즈 인프라부터 로보택시·마이크로모빌리티 시장까지 더 깊숙이 파고드는 사이, <b>에이전트 플랫폼의 보안 설계와 AI 콘텐츠에 붙은 '슬롭퍼갠더'라는 이름이 동시에 화두로 떠올랐다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "구글, 더 빨라지고 먼저 말할 수 있는 새 Gemini 4 음성 모델 공개",
+            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+            "source": "The Verge",
+            "pubDate": "2026-12-03",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+            "insight": "구글이 이전 세대보다 <b>3배 빠르게 응답하는</b> 음성 AI 모델 'Gemini 4 Live'를 출시했다. 관련 신기능도 이번 업데이트와 함께 순차적으로 배포되고 있다."
+          },
+          {
+            "title": "인스타그램, '라벨 없는 실사형 AI 콘텐츠' 추천 노출 차단",
+            "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+            "source": "The Verge",
+            "pubDate": "2026-12-03",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "insight": "메타가 인스타그램·페이스북 피드에서 라벨이 붙지 않은 실사형 AI 가짜 이미지가 추천에 노출되지 않도록 새 정책을 도입했다. <b>AI 라벨 탐지 기능을 확대해 라벨 없는 사실적 AI 생성 콘텐츠를 걸러내는 쪽으로 방향을 잡았다.</b>"
+          },
+          {
+            "title": "AWS, 앤트로픽 Claude 온프레미스 제공 첫 개시",
+            "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "AWS가 re:Invent에서 기업이 자체 데이터센터에서 Claude를 구동할 수 있는 'AI Factories'와 Amazon Bedrock용 'Claude Managed Agents'를 공개했다. 신형 Nitro v7 하드웨어로 작업을 격리해 프롬프트와 출력물에 AWS나 앤트로픽조차 접근하지 못하도록 설계했으며, <b>이 격리 구조가 앤트로픽이 온프레미스 배포에 동의한 핵심 이유로 꼽힌다.</b> 규제가 엄격한 보안 민감 조직도 폐쇄형 모델을 자체 인프라에서 쓸 수 있게 됐다는 점에서 엔터프라이즈 AI 도입의 새 선택지로 주목받는다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "사용자는 글을 읽지 않는다: 훑어보는 사람을 위한 디자인법",
+            "url": "https://medium.muz.li/users-dont-read-here-s-how-i-design-for-people-who-only-scan-7f9026c3e554",
+            "source": "Muzli",
+            "pubDate": "2026-11-27",
+            "image": null,
+            "insight": "사용자는 화면의 글을 전부 읽지 않고 <b>전체 텍스트의 약 4분의 1 정도만 훑어본다</b>는 전제에서 출발해, 그 '보이는 4분의 1'을 기준으로 화면을 설계해야 한다고 제안하는 글이다."
+          },
+          {
+            "title": "소리 내어 말하기: 디자인의 가장 큰 숙제에 대한 답",
+            "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb",
+            "source": "UX Collective",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "자동화의 역설이 디자인 작업 방식을 어떻게 바꾸고 있는지를 짚고 이를 풀어낼 방법을 제안한다. <b>AI가 반복 작업을 대신할수록 디자이너의 판단과 소통 방식 자체가 새로운 과제로 떠오른다</b>는 문제의식을 담고 있다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "피그마, 멀티플레이어 에이전트 플랫폼의 보안 구조 공개",
+            "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+            "source": "Figma",
+            "pubDate": "2026-12-03",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마는 Make와 에이전트가 공유 멀티플레이어 파일에서 신뢰할 수 없는 코드를 실행하는 위험을 막기 위해, 프롬프트마다 파일·권한 범위가 새겨진 서명 토큰(FigJWT)을 발급하고 네트워크 요청은 신뢰된 egress 프록시 바깥에서 강제하는 다층 방어를 구축했다. 일부 사용자가 평문 토큰을 복사해 다른 샌드박스에서 재사용하는 악용이 발견되자, <b>토큰을 암호화해 하나의 샌드박스에만 묶는 방식으로 전환한 뒤 해당 악용이 완전히 사라졌다</b>고 밝혔다. 수만 개의 샌드박스를 운영해야 하는 규모에서 나온 이 설계는 AI 에이전트형 협업 도구가 보안을 어떻게 재설계해야 하는지를 보여준다."
+          },
+          {
+            "title": "'문제를 푸는 것만으로는 부족하다': 디자이너 Liliana Becerra가 말하는 디자인 역할의 변화",
+            "url": "https://www.fastcompany.com/91650606/designer-liliana-becerra-on-the-changing-role-of-design",
+            "source": "Fast Company",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "큐레이터이자 베스트셀러 저자인 Liliana Becerra는 문화적 의미와 무형의 가치를 다감각 경험으로 바꾸는 작업에 주목하며, 헬스케어·웰빙 등 여러 영역을 가로지르는 디자이너의 역할을 이야기한다. <b>문제 해결을 넘어 경험 전체를 설계하는 쪽으로 디자이너의 역할이 넓어지고 있다</b>는 관점을 담고 있다."
+          },
+          {
+            "title": "슬롭퍼갠더란 무엇인가: 옥스퍼드 올해의 단어가 짚은 2026년 AI 슬롭 문제",
+            "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.mos.cms.futurecdn.net/JTaQUjdTmyd248qzNVnHEB-1920-80.jpg",
+            "insight": "옥스퍼드가 2026년 올해의 단어로 AI가 만든 저품질 광고 콘텐츠를 가리키는 '슬롭퍼갠더(Slopaganda)'를 선정했다. <b>AI 광고 범람 현상에 공식 이름이 붙은 만큼, 브랜드들도 이를 더는 가볍게 넘기기 어려워졌다</b>는 점을 시사한다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "제프 딘의 새 스타트업 Discovery Loop, 12억 달러 시드 투자 유치",
+            "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "구글 수석과학자였던 제프 딘이 올해 8월 퇴사해 공익기업(PBC) 형태로 설립한 Discovery Loop가 Radical Ventures와 Khosla Ventures 주도로 12억 달러 규모의 시드 투자를 유치했다. 투자자 명단에는 알파벳과 제프리 힌튼, 얀 르쿤 등 200명이 넘는 AI 연구자·창업자가 이름을 올렸다. <b>딘은 자체 구축한 코딩 하네스와 인프라를 바탕으로 1인당 생산성이 \"다른 어디서 본 것보다 최소 10배는 높다\"고 밝혔다.</b>"
+          },
+          {
+            "title": "우버 경쟁사 Bolt, 북미 확장 위해 Bird·Spin 자산 인수",
+            "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "에스토니아 모빌리티 기업 Bolt가 파산 후 재기한 전동 스쿠터 업체 Bird와 Spin의 북미 일부 운영권과 라이더 앱을 모회사 Third Lane Mobility로부터 인수하기로 했다. Bird는 12월 1일 기준 댈러스·LA·뉴욕·샌프란시스코 등 수십 개 도시에서 이미 스쿠터를 철수했고 이탈리아·스페인에서는 전면 철수했다. <b>Bird·Spin CEO는 \"Bolt가 다음 장을 함께할 올바른 파트너\"라고 말하며, 이번 인수를 미국 시장이 제한적이던 Bolt의 빠른 확장 기회로 설명했다.</b>"
+          },
+          {
+            "title": "웨이모, 로보택시 서비스 청소년 이용 6개 도시로 확대",
+            "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-03",
+            "image": null,
+            "insight": "웨이모가 13~17세 청소년도 보호자 계정과 연동하면 이용할 수 있는 로보택시 서비스를 댈러스·휴스턴·마이애미·올랜도·샌안토니오·탬파 등 6개 도시에 추가했다. 2025년 여름 피닉스에서 처음 시작해 8개 도시로 늘어난 것으로, <b>웨이모의 유료 탑승 건수는 올해 들어 주당 50만 건을 넘어 2년 전보다 10배 늘었다.</b> 우버도 10세 이상 어린이에게 승차 서비스를 열어둔 상태라, 가족 단위 이용자를 선점하려는 경쟁이 로보택시 시장에서도 본격화하고 있다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-03",
+    "dateLabel": "2026년 12월 3일 목요일",
+    "region": "국내",
+    "takeawayHtml": "정부발 AI 서비스가 KTX 예매 같은 실생활 업무로 들어오고 국산 전력기기가 미국 AI 데이터센터 붐을 타는 사이, <b>자율주행 전환기의 택시업계와 전기차 브랜드 선택까지 국내 산업 전반에 AI의 그림자가 번지고 있다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "전국민 AI 서비스 '모두의 AI' 15일 출시…\"KTX 예매도 이용 가능\"",
+            "url": "https://byline.network/2026/12/2-504/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "과기정통부와 SKT·카카오·KT 3개 컨소시엄이 공동 브랜드 '모두의 AI'를 12월 15일 출시한다고 밝혔다. 코레일이 API를 개방해 \"내일 오전 서울에서 부산 가는 KTX 두 자리 찾아줘\"처럼 말하면 AI가 열차를 찾아 예매·결제까지 진행하는 기능이 처음 포함된다. <b>정부 주도 공공 AI 서비스가 실제 생활 업무인 열차 예매까지 대행하는 단계로 넘어갔다는 점에서, 앞서 나온 '사업자 선정' 발표와는 다른 구체적 진전이다.</b>"
+          },
+          {
+            "title": "'i'에 담은 AI 승부수…삼성, CES 2027서 DX 비전 띄운다",
+            "url": "https://www.etnews.com/20261203000008",
+            "source": "전자신문",
+            "pubDate": "2026-12-03",
+            "image": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.74e33b9aaf3f4faeb247e911abaabcb6_P1.jpg",
+            "insight": "삼성전자가 CES 2027 개막 이틀 전인 1월 4일 라스베이거스에서 'The First Look' 프레스 컨퍼런스를 열고 DX부문의 새 비전을 공개한다. 초청장에 쓰인 'i'와 빛이 퍼지는 이미지는 AI 혁신으로 삶의 가능성을 넓힌다는 의미로 해석되며, <b>TV를 AI 경험의 중심 기기로 내세워 중국 업체의 추격 속에서 하드웨어 사양 대신 AI 사용 경험으로 차별화하려는 전략으로 분석된다.</b>"
+          },
+          {
+            "title": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218026",
+            "source": "AI타임스",
+            "pubDate": "2026-12-03",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218026_222451_2251.png",
+            "insight": "LS일렉트릭·효성중공업·HD현대일렉트릭 등 국내 전력기기 업체들이 북미 AI 데이터센터向 수주를 초고압 변압기에서 배전반·케이블·전력 안정화 부품까지 전 구간으로 넓히고 있다. LS일렉트릭은 블룸에너지向 누적 수주가 5억 달러를 넘었고, HD현대일렉트릭은 2028년까지 최대 1조 1,212억원 규모 기본계약을 맺었다. <b>업계 관계자는 \"북미 AIDC 증설과 전력망 현대화 수요에 힘입은 공급부족으로 높은 가격 협상력과 수주잔고의 성장이 나타나고 있다\"고 말했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "가격보다 브랜드? 테슬라·아이오닉·BYD로 본 2026 전기차 브랜드 선호도",
+            "url": "https://blog.opensurvey.co.kr/article/electric-vehicle-2026-2/",
+            "source": "오픈서베이",
+            "pubDate": "2026-11-30",
+            "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_article_22.png",
+            "insight": "오픈서베이가 동일 사양 전기차 3대를 브랜드를 가린 채 보여주자 가격이 가장 싼 BYD를 77.3%가 선택했지만, 브랜드를 공개하자 테슬라(47.0%)와 현대 아이오닉(41.6%)으로 선택이 옮겨가며 BYD는 11.5%로 떨어졌다. <b>스펙과 가격이 같아도 브랜드 정보 하나가 선택을 뒤집을 만큼, 전기차 구매 결정에서 브랜드 인식이 차지하는 비중이 크다는 점을 보여준다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "일상의 안전과 편의를 설계하다, 용인특례시 '공공공간 활성화 디자인'",
+            "url": "https://design.co.kr/article/183526/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-02",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/30102445/20261130012444-20261130_012444.jpg",
+            "insight": "용인특례시가 범용디자인과 범죄예방환경설계(CPTED)를 결합해 반려동물 동반 의자, 보행유도형 볼라드 조명 등 시설물 11종을 개발해 역북소공원에 시범 설치했다. 현장조사와 시민디자인단 의견을 반영해 그늘·좌석 부족, 야간 불안감, 보행 약자 접근성을 핵심 과제로 짚었다. <b>시는 표준 가이드라인을 마련해 다른 공공공간에도 같은 기준을 확산 적용할 계획이라고 밝혔다.</b>"
+          },
+          {
+            "title": "[2026 KDA Finalist] 그래픽 부문",
+            "url": "https://design.co.kr/article/183780/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-03",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/01151150/20261201061145-20261201_061145-832x555.jpg",
+            "insight": "2026 코리아디자인어워드 그래픽 부문 파이널리스트로 한글 로고를 모은 아카이브북 〈한글로고 Vol. 1〉, 인쇄소의 15년치 서적 2,446종을 데이터베이스화한 〈인타임 도서관〉, 현대자동차 울산공장 반세기를 기록한 〈건축 헤리티지 아카이빙〉이 선정됐다. <b>올해 심사에서는 생성형 도구가 작업 방식을 크게 바꾼 가운데서도, 무엇을 취하고 버릴지 가리는 안목은 여전히 디자이너의 몫이라는 점이 강조됐다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "[스타트업 DB 11월 IPO 리포트] 10조 대어 구다이글로벌, 6년 만에 재도전 패스트파이브.. 주목할 IPO 19곳",
+            "url": "https://outstanding.kr/11ipo20261202/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-02",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/12/2026-12-01-18-43-05.png",
+            "insight": "조선미녀로 이름을 알린 뒤 티르티르·크레이버 등 화장품 기업을 잇달아 인수해 2025년 매출 1조원을 넘긴 구다이글로벌이 <b>10조원대 몸값을 걸고 상장에 재도전</b>한다. 같은 달 주목할 IPO 기업 명단에 패스트파이브도 이름을 올렸다."
+          },
+          {
+            "title": "자율주행택시 시대, 택시회사와 기사는 어떻게 생존하나",
+            "url": "https://byline.network/2026/12/02_38271623/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-02",
+            "image": null,
+            "insight": "전국택시운송사업조합연합회가 9개월간 연구해 웨이모형(기술기업 주도)·포니AI형(기술기업-운송업체 협력)·일본형(택시회사 중심) 중 법인택시에 가장 이상적인 방향으로 일본 모델을 제시했다. 조합 측 이양덕 전무는 \"기술력과 막대한 자본은 저희도 사실 감당하기 힘든 상황\"이라며 운영은 택시회사가, 기술·관제는 외부 기업과 협력하는 모델을 구상한다고 밝혔다. <b>택시기사 단체는 충전·차량 회수 같은 운영 업무부터 맡아 점차 역할을 넓히고, 위탁료 대신 성과급을 더하는 수익 구조를 대안으로 제시했다.</b>"
+          },
+          {
+            "title": "AI음악이 멜론 1위를 찍고, AI드라마가 수백만 조회수를 기록하고 있습니다",
+            "url": "https://outstanding.kr/aicontentsera20261130/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-11-30",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/11/1-4-1080x608.jpg",
+            "insight": "AI가 만든 노래가 흥행 차트에 오르는 등, <b>AI 콘텐츠가 단순 실험을 넘어 멜론 1위·수백만 조회수 같은 성과로 하나의 장르로 자리잡고 있다</b>는 분석이다."
+          }
+        ]
+      }
+    ]
+  }
+}
