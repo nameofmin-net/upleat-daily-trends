@@ -163,26 +163,7 @@
       {
         "key": "ux",
         "label": "UX",
-        "items": [
-          {
-            "title": "\"내 카드 언제와?\" 한마디면, 토스뱅크 AI가 30초 만에 답한다",
-            "url": "https://www.fnnews.com/news/202610071024425706",
-            "source": "파이낸셜뉴스",
-            "pubDate": "2026-10-07",
-            "image": null,
-            "insight": "토스뱅크가 생성형 AI 채팅 에이전트를 전 고객으로 확대해 상담 대기시간을 90% 줄이며, <b>AI 기반 고객 경험 재설계</b>가 금융권 UX의 표준으로 자리잡고 있음을 보여준다.",
-            "duplicate": false
-          },
-          {
-            "title": "\"모든 계좌 한눈에\" 카카오뱅크, 홈 화면 개편",
-            "url": "https://www.fnnews.com/news/202609071642085649",
-            "source": "파이낸셜뉴스",
-            "pubDate": "2026-09-07",
-            "image": null,
-            "insight": "카카오뱅크가 계좌를 유형별로 묶고 화면 구성을 직접 편집할 수 있게 홈 화면을 개편하며, <b>개인화된 정보 구조 설계</b>가 핵심 UX 경쟁력으로 떠오르고 있다.",
-            "duplicate": false
-          }
-        ]
+        "items": []
       },
       {
         "key": "design",
@@ -214,6 +195,30 @@
             "image": null,
             "insight": "14년 연속 시공능력평가 1위 국보디자인이 'Where Experience Begins'를 앞세워 리브랜딩에 나서며, <b>전통 시공업에서 공간 경험 기업</b>으로 업의 재정의를 시도했다.",
             "duplicate": true
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "\"내 카드 언제와?\" 한마디면, 토스뱅크 AI가 30초 만에 답한다",
+            "url": "https://www.fnnews.com/news/202610071024425706",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-10-07",
+            "image": null,
+            "insight": "토스뱅크가 생성형 AI 채팅 에이전트를 전 고객으로 확대해 상담 대기시간을 90% 줄이며, <b>AI 기반 고객 경험 재설계</b>가 금융권 UX의 표준으로 자리잡고 있음을 보여준다.",
+            "duplicate": false
+          },
+          {
+            "title": "\"모든 계좌 한눈에\" 카카오뱅크, 홈 화면 개편",
+            "url": "https://www.fnnews.com/news/202609071642085649",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-09-07",
+            "image": null,
+            "insight": "카카오뱅크가 계좌를 유형별로 묶고 화면 구성을 직접 편집할 수 있게 홈 화면을 개편하며, <b>개인화된 정보 구조 설계</b>가 핵심 UX 경쟁력으로 떠오르고 있다.",
+            "duplicate": false
           }
         ]
       },

@@ -50,8 +50,8 @@
         ]
       },
       {
-        "key": "biz",
-        "label": "TECH & BIZ",
+        "key": "fin",
+        "label": "FINANCE",
         "items": [
           {
             "title": "결제 스타트업 Ramp, 18.5억 달러 투자 유치…기업가치 600억 달러",
@@ -61,7 +61,13 @@
             "image": null,
             "insight": "드래고니어 인베스트먼트 그룹이 주도한 이번 라운드는 <b>핀테크 자동화 기업에 대한 투자 열기가 여전히 꺾이지 않았음</b>을 보여준다.",
             "duplicate": false
-          },
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
           {
             "title": "Cloudflare, Node.js 창시자의 런타임 기업 Deno 인수",
             "url": "https://thenewstack.io/cloudflare-acquires-deno-ryan-dahl/",
@@ -86,15 +92,6 @@
         "label": "AI",
         "items": [
           {
-            "title": "카카오뱅크, AI 코칭 적용한 'AI 목표적금' 출시",
-            "url": "https://biz.sbs.co.kr/amp/article/20000339577",
-            "source": "SBS Biz",
-            "pubDate": "2026-10-13",
-            "image": null,
-            "insight": "저축 목표 설정부터 달성까지 AI가 단계별로 조언하는 구조는 <b>금융권 AI 도입이 상담 보조를 넘어 상품 설계 자체에 결합되고 있음</b>을 보여준다.",
-            "duplicate": false
-          },
-          {
             "title": "삼성·LG, 'KES 2026'서 일상·산업 바꿀 AI 신기술 맞대결",
             "url": "https://www.mt.co.kr/industry/2026/10/13/2026101309075687443",
             "source": "머니투데이",
@@ -108,17 +105,7 @@
       {
         "key": "ux",
         "label": "UX",
-        "items": [
-          {
-            "title": "단말기를 깐 '토스', 길을 빌린 '카카오페이'…오프라인 결제 UX 전략",
-            "url": "https://www.mobiinside.co.kr/2026/10/12/offline-payment-ux-infrastructure-strategy/",
-            "source": "모비인사이드",
-            "pubDate": "2026-10-12",
-            "image": null,
-            "insight": "토스페이스페이 가맹점이 37만 곳을 넘어선 가운데 결제 과정의 동작 자체를 줄이는 데 집중한 설계는, <b>오프라인 결제 UX 경쟁의 핵심이 인프라 확보 방식의 차이로 옮겨가고 있음</b>을 보여준다.",
-            "duplicate": false
-          }
-        ]
+        "items": []
       },
       {
         "key": "design",
@@ -131,6 +118,30 @@
             "pubDate": "2026-10-13",
             "image": null,
             "insight": "영문 로고를 곡선으로 다듬고 'Where Life Grows'를 새 슬로건으로 내세운 것은, <b>주거 브랜드가 분양 상품을 넘어 거주자의 생활 변화까지 아우르는 디자인 체계로 확장</b>하고 있음을 보여준다.",
+            "duplicate": false
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "카카오뱅크, AI 코칭 적용한 'AI 목표적금' 출시",
+            "url": "https://biz.sbs.co.kr/amp/article/20000339577",
+            "source": "SBS Biz",
+            "pubDate": "2026-10-13",
+            "image": null,
+            "insight": "저축 목표 설정부터 달성까지 AI가 단계별로 조언하는 구조는 <b>금융권 AI 도입이 상담 보조를 넘어 상품 설계 자체에 결합되고 있음</b>을 보여준다.",
+            "duplicate": false
+          },
+          {
+            "title": "단말기를 깐 '토스', 길을 빌린 '카카오페이'…오프라인 결제 UX 전략",
+            "url": "https://www.mobiinside.co.kr/2026/10/12/offline-payment-ux-infrastructure-strategy/",
+            "source": "모비인사이드",
+            "pubDate": "2026-10-12",
+            "image": null,
+            "insight": "토스페이스페이 가맹점이 37만 곳을 넘어선 가운데 결제 과정의 동작 자체를 줄이는 데 집중한 설계는, <b>오프라인 결제 UX 경쟁의 핵심이 인프라 확보 방식의 차이로 옮겨가고 있음</b>을 보여준다.",
             "duplicate": false
           }
         ]

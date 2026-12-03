@@ -122,14 +122,6 @@
         "label": "AI",
         "items": [
           {
-            "title": "삼성증권, AI로 고객·영업·업무 전반 혁신…내년 전사 확산 본격화",
-            "url": "https://byline.network/2026/11/1127-6/",
-            "source": "바이라인네트워크",
-            "pubDate": "2026-11-27",
-            "image": "https://cdn.byline.network/wp-content/uploads/2026/11/1127.jpg",
-            "insight": "삼성증권이 임직원의 문서 작성·정보 탐색 같은 일상 업무에 AI를 적용하고, AI 에이전트를 활용한 업무 자동화 과제도 발굴하고 있다. <b>고객 서비스·영업·데이터 활용 영역까지 AI 적용 범위를 넓히는 한편, 금융사에 필요한 보안·내부통제 체계도 함께 구축</b>하고 있어 내년 전사 확산을 준비하는 단계다."
-          },
-          {
             "title": "AI 기반 해킹 확산에 올해 개인정보유출 신고 전년 전체의 2배 넘어",
             "url": "https://www.aitimes.com/news/articleView.html?idxno=217882",
             "source": "AI타임스",
@@ -180,6 +172,20 @@
             "pubDate": "2026-11-27",
             "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/21134734/20261121044733-01_humanity_culinary_p_9679_0421_01.jpg",
             "insight": "삼성전자가 올해 코리아디자인어워드(KDA) 기업가치혁신상을 수상했다. <b>'Design is an Act of Love'를 디자인 철학으로 내세워 다양한 프로젝트를 전개</b>해온 점이 평가받았으며, 디자인을 통한 기업가치 제고 사례로 꼽혔다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "삼성증권, AI로 고객·영업·업무 전반 혁신…내년 전사 확산 본격화",
+            "url": "https://byline.network/2026/11/1127-6/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-11-27",
+            "image": "https://cdn.byline.network/wp-content/uploads/2026/11/1127.jpg",
+            "insight": "삼성증권이 임직원의 문서 작성·정보 탐색 같은 일상 업무에 AI를 적용하고, AI 에이전트를 활용한 업무 자동화 과제도 발굴하고 있다. <b>고객 서비스·영업·데이터 활용 영역까지 AI 적용 범위를 넓히는 한편, 금융사에 필요한 보안·내부통제 체계도 함께 구축</b>하고 있어 내년 전사 확산을 준비하는 단계다."
           }
         ]
       },

@@ -19,15 +19,6 @@
             "duplicate": false
           },
           {
-            "title": "Barclays, Claude를 전사 운영 인프라로 확대 적용",
-            "url": "https://www.anthropic.com/news/barclays-scales-claude",
-            "source": "Anthropic",
-            "pubDate": "2026-10-01",
-            "image": null,
-            "insight": "하루 12만 건의 이메일 분류까지 AI에 맡기는 사례는 <b>금융권 AI 도입이 실험 단계를 지나 핵심 업무 영역으로 들어섰음</b>을 보여준다.",
-            "duplicate": false
-          },
-          {
             "title": "Anthropic, 핵심 인프라 보안을 위한 'Cyber Mission' 출범",
             "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
             "source": "Anthropic",
@@ -54,6 +45,21 @@
             "pubDate": "2026-06-24",
             "image": null,
             "insight": "디자인 레이어를 코드로 즉시 전환하는 기능은 <b>디자인 툴이 코드를 '또 하나의 디자인 재료'로 흡수</b>하는 흐름을 상징적으로 보여준다.",
+            "duplicate": false
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "Barclays, Claude를 전사 운영 인프라로 확대 적용",
+            "url": "https://www.anthropic.com/news/barclays-scales-claude",
+            "source": "Anthropic",
+            "pubDate": "2026-10-01",
+            "image": null,
+            "insight": "하루 12만 건의 이메일 분류까지 AI에 맡기는 사례는 <b>금융권 AI 도입이 실험 단계를 지나 핵심 업무 영역으로 들어섰음</b>을 보여준다.",
             "duplicate": false
           }
         ]
