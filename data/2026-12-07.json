@@ -1,0 +1,294 @@
+{
+  "intl": {
+    "date": "2026-12-07",
+    "dateLabel": "2026년 12월 7일 월요일",
+    "region": "해외",
+    "takeawayHtml": "오픈AI와 앤트로픽이 인터넷 암호화의 숨은 수학적 약점을 함께 찾아 공개했듯, <b>빅테크들이 경쟁자와 손잡고 AI 리스크에 공동 대응하는 움직임이 커지고 있다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "오픈AI·앤트로픽, 인터넷 암호화 체계의 숨은 취약점 공동 발표…\"즉각적 위협 아니다\"",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+            "source": "OpenAI",
+            "pubDate": "2026-12-05",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+            "insight": "오픈AI와 앤트로픽 연구진이 각각 독립적으로 신규 모델을 테스트하던 중 인터넷 암호화를 뒷받침하는 수학적 기반의 약점을 발견해 공동성명을 냈다. 두 회사는 이 약점이 새로 생긴 것이 아니라 원래부터 존재했던 것이며, NIST의 후양자 암호 표준에는 영향이 없어 <b>일반 대중에 대한 즉각적 위협은 아니라고 선을 그었다</b>. 다만 발견 즉시 미국 정부에 보고했고, 자사 시스템의 후양자 암호 전환 시점을 2027년 상반기로 앞당기기로 했다."
+          },
+          {
+            "title": "오픈AI, 캘리포니아 공공부문에 AI 접근성 확대",
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "source": "OpenAI",
+            "pubDate": "2026-12-05",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+            "insight": "오픈AI가 캘리포니아주와 파트너십을 맺고 주·지방정부 공무원들이 챗GPT 엔터프라이즈를 좌석당 플랫폼 요금 없이 쓸 수 있도록 지원한다. <b>미네소타주에서는 번역 초안 작업이 몇 주에서 48시간 이내로 줄어든 사례</b>를 들며, 행정 업무 시간을 줄이고 주민 서비스에 더 쓰게 하는 것이 목표라고 밝혔다."
+          },
+          {
+            "title": "MIT 테크놀로지리뷰, \"AI 거버넌스는 나중에 덧붙이는 장치가 아니라 설계 기반이어야\"",
+            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+            "source": "MIT Technology Review",
+            "pubDate": "2026-12-03",
+            "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600",
+            "insight": "MIT 테크놀로지리뷰는 AI 거버넌스를 출시 후 덧붙이는 임시 장치가 아니라 설계 단계부터 내재화해야 한다고 제안했다. 7개 산업 기업 리더 250명을 설문한 결과를 근거로, <b>내재적 AI 거버넌스는 아직 산업 전반에 보편화되지 않았다</b>고 짚으며 마스터카드 사례를 통해 구조적 사고와 이해관계자 협상 능력이 함께 필요하다고 강조했다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "닐슨노먼그룹, UX 리서치 방법 선택 가이드 \"고정된 공식 대신 상황에 맞게 고르라\"",
+            "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-12-05",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/UX_Methods_Across_the_Product__Development_Cycle.png",
+            "insight": "닐슨노먼그룹은 UX 리서치 방법을 고정된 공식이 아니라 일정, 제품 성숙도, 가장 큰 미해결 질문, 실행 가능성에 따라 골라야 한다고 제안했다. 제품 개발 주기를 Discover-Explore-Test-Listen 네 단계로 나누고 단계별 적합한 방법을 매핑했으며, <b>해결책을 확정하기 전 문제 이해에 먼저 투자해야 리서치의 영향력이 가장 크다</b>고 강조했다."
+          },
+          {
+            "title": "\"디자인 시스템을 지탱하는 건 도구가 아니라 '글루 피플'이다\"",
+            "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111",
+            "source": "UX Collective",
+            "pubDate": "2026-12-04",
+            "image": null,
+            "insight": "UX Collective는 디자인 시스템이 꾸준히 운영되는 이유가 도구나 문서가 아니라, 여러 팀 사이를 오가며 조율하는 '글루 피플(glue people)'의 보이지 않는 노력 때문이라고 짚었다. <b>이들의 역할은 공식 조직도에 드러나지 않아 과소평가되기 쉽다</b>는 점을 문제로 제기했다."
+          },
+          {
+            "title": "일본의 '걸으면서 먹지 말기' 캠페인이 보여주는 디자인의 유효기간",
+            "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe",
+            "source": "UX Collective",
+            "pubDate": "2026-12-03",
+            "image": null,
+            "insight": "UX Collective는 일본에서 '걸으면서 먹지 말라'는 요청이 확산되는 현상을 '디자인에도 유효기간이 있다'는 틀로 짚었다. <b>한때 자연스러웠던 공공 공간의 행동 규범도 시간이 지나면 다시 디자인돼야 한다</b>는 관점을 제시했다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "AI 콘텐츠 홍수 속, 손글씨 폰트가 다시 뜨는 이유",
+            "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-05",
+            "image": "https://cdn.mos.cms.futurecdn.net/Kzc2yqekhCFicV5pkhd7p5-1920-80.jpg",
+            "insight": "AI로 만든 콘텐츠가 넘쳐나면서 손글씨 느낌의 폰트가 다시 인기를 얻고 있다고 크리에이티브블록이 짚었다. 폰트 회사 모노타입의 조던 벨은 이를 <b>인간다운 불완전함에 대한 수요가 커지고 있다는 신호</b>로 해석했다."
+          },
+          {
+            "title": "프라다 그룹, 창립 112년 만에 사명을 '1913 그룹'으로 변경",
+            "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-02",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/prada-group-1913-group-name-_dezeen_2364_col_sq.jpg",
+            "insight": "이탈리아 패션기업 프라다 그룹이 사명을 '1913 그룹'으로 바꿨다. 새 이름은 창업자 마리오 프라다가 밀라노에 첫 매장을 연 해를 가리키며, <b>베르사체 인수 이후 넓어진 포트폴리오와 그룹의 발전을 반영하면서도 가문의 유산을 기리기 위한 결정</b>이라고 설명했다."
+          },
+          {
+            "title": "패스트컴퍼니, \"2027년 최대 디자인 트렌드는 '함께 어울리기'\"",
+            "url": "https://www.fastcompany.com/91652596/hanging-out-could-be-the-biggest-design-trend-in-2027",
+            "source": "Fast Company",
+            "pubDate": "2026-12-04",
+            "image": null,
+            "insight": "패스트컴퍼니는 분열과 고립감이 커지는 시대적 배경 속에서, <b>'함께 어울리는 것' 자체를 지향하는 공간과 제품 디자인이 2027년 가장 큰 디자인 트렌드로 떠오를 것</b>이라고 전망했다. 연결에 대한 전 세계적 갈망이 커지고 있다는 점을 근거로 들었다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "블록의 BNPL 자회사 애프터페이, 상환능력 심사 부실로 캘리포니아와 동의명령",
+            "url": "https://fintechbusinessweekly.substack.com/p/blocks-bnpl-unit-afterpay-enters",
+            "source": "Fintech Business Weekly",
+            "pubDate": "2026-12-06",
+            "image": "https://substackcdn.com/image/fetch/$s_!ADwq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa415a709-c25b-4f63-9fe7-ddea4c9fe663_1726x960.jpeg",
+            "insight": "블록의 BNPL 자회사 애프터페이가 캘리포니아 금융보호혁신국(DFPI)과 동의명령에 합의하고 벌금 268만여 달러를 내기로 했다. 2020년 1월부터 2022년 3월까지 <b>거래 이력이 없는 신규 차입자에게 캘리포니아 금융법이 요구하는 상환능력 평가 없이 4회 무이자 분할결제 상품을 제공한 것이 문제</b>가 됐으며, 이후 애프터페이는 지출 한도 조정과 소프트 신용조회 등을 도입했다."
+          },
+          {
+            "title": "\"은행의 망가진 현관문\"…콘센트릭스가 짚은 금융 CX의 근본 문제",
+            "url": "https://tearsheet.co/podcasts/bankings-broken-front-door-concentrixs-anurag-bhatia-on-fixing-financial-cx/",
+            "source": "Tearsheet",
+            "pubDate": "2026-11-30",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/11/Tearsheet-Bluevine-2.png",
+            "insight": "Tearsheet와의 인터뷰에서 콘센트릭스의 아누락 바티아는 은행이 사기 신고 같은 상황에서 본인 인증을 반복시키고 부서를 떠넘기는 '망가진 현관문' 문제를 겪는 근본 원인이 레거시 코어뱅킹 시스템이라고 짚었다. 그는 <b>향후 3~7년에 걸쳐 개인 단위 맞춤화가 가능한 새 플랫폼으로 전환해야 한다</b>고 제안하며, 직원 역할도 매 단계 개입에서 전체를 감독하는 역할로 바뀌어야 한다고 덧붙였다."
+          },
+          {
+            "title": "투자은행 업무 자동화하는 AI 스타트업 Model ML, 2억 5천만 달러 투자 유치",
+            "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+            "source": "TechCrunch",
+            "pubDate": "2026-11-18",
+            "image": null,
+            "insight": "투자은행 업무를 자동화하는 AI 에이전트 스타트업 Model ML이 시리즈B로 2억 5천만 달러를 조달해 기업가치 15억 달러를 인정받았다. 이 에이전트는 Excel·파워포인트와 연동해 <b>딜의 맥락을 파악하고 새로운 변수가 생기면 재무 모델과 피치덱을 자동으로 업데이트</b>하며, 오픈소스 모델 기반으로 상용 최상위 모델 대비 비용이 약 2% 수준이라고 밝혔다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "TSMC, 애리조나 공장에 1000억 달러 추가 투자…누적 2650억 달러로",
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-05",
+            "image": null,
+            "insight": "TSMC가 애리조나 칩 생산단지에 1,000억 달러를 추가 투자한다고 발표했다. 이미 공장 5곳이 가동 중인 이 단지에 대한 누적 투자 규모는 2020년 120억 달러에서 <b>2,650억 달러로 늘었으며</b>, AI發 고급 칩 수요에 대응해 미국 내 가장 진보된 반도체 생태계를 구축하겠다는 목표다."
+          },
+          {
+            "title": "\"한마디도 안 믿는다\"…젠슨 황, 상원 청문회서 신뢰도 추락",
+            "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-04",
+            "image": null,
+            "insight": "엔비디아 CEO 젠슨 황이 상원 청문회에서 3시간 가까이 질의를 받으며 신뢰도에 타격을 입었다. 중국向 칩 밀수를 부인해오다 뒤늦게 인정한 점, 보안 인가 수준 등 핵심 질문에 \"기억나지 않는다\"고 반복 답변한 점이 지적됐고, 한 상원의원은 <b>\"당신이 하는 말을 한마디도 믿지 않는다\"</b>고 말했다."
+          },
+          {
+            "title": "스포티파이 랩드 따라하기 경쟁…아마존뮤직부터 틴더, 웨이모까지",
+            "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "스포티파이 랩드가 오디오 트윈 매칭과 타임머신 기능을 더하며 진화하자, 아마존뮤직·애플뮤직·디저·듀오링고·틴더·웨이모까지 비슷한 연말 결산 기능을 잇따라 내놓고 있다. <b>여행·교육·데이팅 서비스까지 '올해의 결산' 포맷이 퍼지면서</b> 성향을 유형화해 공유를 유도하는 게이미피케이션이 공통 트렌드로 자리잡고 있다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-07",
+    "dateLabel": "2026년 12월 7일 월요일",
+    "region": "국내",
+    "takeawayHtml": "KT의 임원 25% 감축과 신한금융의 '부장 노하우' AI 전수 사례처럼, <b>국내 대기업들은 AI 전환을 조직 개편과 인력 구조 자체를 바꾸는 작업으로 받아들이고 있다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "KT, 임원 25% 줄이고 AX 조직 재편…B2C엔 AX디지털혁신본부 신설",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218151",
+            "source": "AI타임스",
+            "pubDate": "2026-12-06",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218151_222618_4057.jpg",
+            "insight": "KT가 2027년 조직개편에서 경영 임원과 상무보 규모를 전년 대비 약 25% 줄이고 신규 상무보 승진도 시행하지 않았다. 동시에 AX사업본부를 AX플랫폼사업본부와 AX솔루션사업본부로 확대하고, <b>B2C 커스터머 부문에는 AX디지털혁신본부를 신설해 디지털 채널에 AI 서비스를 도입</b>하기로 했다."
+          },
+          {
+            "title": "카카오, 음성까지 이해하는 옴니 언어모델 'Kanana-2-audio-encoder' 개발기 공개",
+            "url": "https://tech.kakao.com/posts/851",
+            "source": "카카오 테크",
+            "pubDate": "2026-12-04",
+            "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F39ab906701a200001.png",
+            "insight": "카카오 멀티모달 모델 트레이닝팀이 텍스트뿐 아니라 이미지와 음성을 함께 이해하고 음성으로도 답하는 옴니 언어모델 'Kanana-o'의 오디오 인코더·디코더 개발 과정을 공개했다. <b>비전 인코더부터 오디오 인코더·디코더, 언어모델까지 Kanana-o의 전체 구성 요소를 자체 기술로 쌓아가고 있다</b>는 점을 강조했다."
+          },
+          {
+            "title": "바로AI, 수냉식 GPU 서버 특허로 'AI 인프라 풀스택' 전략 확장",
+            "url": "https://www.etnews.com/20261203000373",
+            "source": "전자신문",
+            "pubDate": "2026-12-06",
+            "image": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.c7ad8000f9374a5f88c4f6bf6acfa567_P1.jpg",
+            "insight": "국내 스타트업 바로AI가 GPU 서버 냉각 특허를 바탕으로 'AI 인프라 풀스택' 전략을 펴고 있다. 자체 개발한 수냉각 GPU 서버 '포세이돈'은 <b>공랭식보다 전력 소모가 30~35% 적어 별도 서버실 없이 둘 수 있으며 500여 곳이 쓰고 있다</b>. 여기에 구독형 GPU 클라우드와 모듈형 AI 컴퓨팅센터까지 사업을 넓히고 있다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "카카오맵, 내년 1분기 서울서 10cm 단위 '초정밀 버스' 도입…구글 지도 진출 맞대응",
+            "url": "https://www.etnews.com/20261204000275",
+            "source": "전자신문",
+            "pubDate": "2026-12-06",
+            "image": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.41659f91a09342838966aed5132f6257_P1.png",
+            "insight": "카카오맵이 내년 1분기 서울에서 위성항법 보정(RTK) 기술로 버스 위치를 10cm 단위까지 정밀하게 표시하는 '초정밀 버스' 서비스를 정식 도입한다. 기존 GPS 기반 버스정보시스템의 오차가 10~15m에 달했던 것과 비교해, <b>도착 시간 예측 오차를 줄여 이용자의 불필요한 대기 시간을 줄이겠다</b>는 목표다. 구글이 연말 티맵 데이터를 가져가 내년 국내 길찾기 서비스에 나설 것으로 알려지면서 카카오는 이를 차별화 요소로 내세우고 있다."
+          },
+          {
+            "title": "쿠팡이츠, '도착보장' 전국 확대…1분 늦으면 1000원, 15분 넘으면 5000원 보상",
+            "url": "https://zdnet.co.kr/view/?no=20261206231913",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-06",
+            "image": "https://image.zdnet.co.kr/2026/12/06/b052fc3e38e82d748a827ff30428ad92.png",
+            "insight": "쿠팡이츠가 와우회원 대상 시범 운영 중인 '도착보장' 프로그램을 전국 주요 지역으로 확대한다. 안내된 도착 시간보다 <b>1분이라도 늦으면 1,000원, 15분을 초과하면 5,000원 쿠폰을 쿠팡이츠가 직접 보상</b>하며, 입점 매장과 배달파트너에는 추가 비용이나 책임을 묻지 않는다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "오롤리데이·완두·밑미, 서울숲에 '기분좋은빌딩' 열어 세 브랜드 경험을 한 곳에",
+            "url": "https://blog.naver.com/designpress2016/224506551825?fromRss=true&trackingCode=rss",
+            "source": "디자인프레스",
+            "pubDate": "2026-12-06",
+            "image": null,
+            "insight": "서울숲 골목의 한 건물에 라이프스타일 브랜드 오롤리데이, 디저트숍 완두, 리추얼 공간 밑미가 함께 입주해 '기분좋은빌딩'이라는 복합 브랜드 공간을 열었다. <b>층마다 다른 세 브랜드가 쇼핑, 디저트, 자기돌봄이라는 서로 다른 경험을 한 건물 안에서 연결</b>하도록 구성했다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "신한금융, '부장 페르소나 에이전트' 그룹 전반 확산…올해 1700여개 AI 에이전트 개발",
+            "url": "https://www.fnnews.com/news/202612061227491153",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-06",
+            "image": "https://image.fnnews.com/resource/media/image/2026/12/06/202612060921252334_e.jpg",
+            "insight": "신한금융그룹이 부서장의 업무 노하우를 학습한 '부장 페르소나 에이전트'를 올해 4개 그룹사 11개 부서에서 시범 운영한 뒤, 내년부터 그룹 전반으로 확대한다. 신한은행 퇴직연금솔루션부는 <b>회의록과 업무 지시를 바탕으로 의사결정 기준을 약 180개 지식 항목으로 정리</b>했으며, 그룹 전체로는 올해 1700여 개의 AI 에이전트가 개발됐다."
+          },
+          {
+            "title": "퇴직연금 유치전, 광화문 점심시간 팝업으로…키움·한국투자증권 맞대결",
+            "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226610",
+            "source": "대한금융신문",
+            "pubDate": "2026-12-04",
+            "image": "https://cdn.kbanker.co.kr/news/thumbnail/202612/226610_73407_4233_v150.jpg",
+            "insight": "키움증권과 한국투자증권이 퇴직연금 유치 경쟁 속에 광화문 등 직장인 밀집 지역에서 점심시간 상담 팝업을 운영하고 있다. 키움증권은 <b>연말정산 계산기와 체험 콘텐츠로 IRP 계좌 개설을 유도</b>하고, 한국투자증권은 이동형 부스로 여의도·구로·강남 등을 순회하며 AR 테스트와 상담 예약을 연결한다."
+          },
+          {
+            "title": "카카오페이, 마이데이터 2400만명 기반 AI 신용평가 확대…기존 비1등급 80%가 재평가서 1등급",
+            "url": "https://www.news1.kr/it-science/internet-platform/6362691",
+            "source": "뉴스1",
+            "pubDate": "2026-11-23",
+            "image": null,
+            "insight": "카카오페이가 '2026 카카오페이 페이톡'에서 마이데이터 가입자 2400만 명을 기반으로 한 금융 AI 전략을 공개했다. 송금·결제 데이터를 반영한 대안신용평가 '카카오페이 스코어'에서 <b>기존 신용평가 1등급이 아니었던 고객의 약 80%가 새 점수로는 1등급 판정</b>을 받았으며, AI 코치는 출시 두 달 만에 45만 구독자를 넘었다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "K-콘텐츠는 뜨고 방송사는 흔들리고…2026년 미디어산업 10대 키워드",
+            "url": "https://www.venturesquare.net/1134320/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-06",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-10-522x522.png",
+            "insight": "미디어잡이 2026년 1~11월 보도와 발표를 분석해 미디어산업 10대 키워드를 선정했다. 방송·미디어 사업자의 88%가 생성형 AI를 써봤지만 실제 활용률은 31%에 그쳤고, <b>JTBC가 8월 회생절차에 들어가 11월 공개매각 절차를 밟는 등 K-콘텐츠의 글로벌 흥행과 전통 방송사의 경영위기가 동시에 나타났다</b>."
+          },
+          {
+            "title": "유니콘이 많으면 좋은 스타트업 생태계일까…'Beyond유니콘' 정책에 던지는 질문",
+            "url": "https://outstanding.kr/unicorn20261204/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-04",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2020/11/601-1.png",
+            "insight": "중소벤처기업부가 지난 11월 11일 국가인공지능전략위원회와 공동으로 'AI 스타트업 Beyond유니콘 육성 전략'을 발표하며 2030년까지 유니콘 기업을 늘리겠다는 목표를 내놓은 가운데, 아웃스탠딩은 <b>유니콘 숫자 자체가 좋은 스타트업 생태계의 지표가 될 수 있는지</b>를 외부 필자 기고로 짚었다."
+          },
+          {
+            "title": "인크로스 '디지털 마케팅 트렌드 2027'…AI 오퍼레이터부터 크리에이터 체크슈머까지 4대 키워드",
+            "url": "https://platum.kr/archives/300238",
+            "source": "플래텀",
+            "pubDate": "2026-12-04",
+            "image": null,
+            "insight": "디지털 광고기업 인크로스가 '디지털 마케팅 트렌드 2027' 보고서에서 내년 디지털 마케팅의 4대 키워드로 AI 오퍼레이터, 콘텐츠 오리지널리티, 크리에이터 체크슈머, 온오프라인 크로스오버를 제시했다. <b>AI가 마케팅 실무와 소비자의 상품 탐색에 깊이 들어올수록 사람의 실제 경험이 콘텐츠와 구매 판단을 가르는 요소가 될 것</b>이라는 전망이다."
+          }
+        ]
+      }
+    ]
+  }
+}
