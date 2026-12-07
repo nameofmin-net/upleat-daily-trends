@@ -1,0 +1,278 @@
+{
+  "intl": {
+    "date": "2026-12-08",
+    "dateLabel": "2026년 12월 8일 화요일",
+    "region": "해외",
+    "takeawayHtml": "AI 속도 경쟁에 과학자들이 '제동'을 요구하는 사이, 금융권은 에이전트에게 얼마나 권한을 줄지를 두고 — <b>승인은 사람이 쥐고, 책임은 고객에게 넘기는 상반된 답을 내놓고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "OpenAI 수석과학자 \"제동 지점을 세워야 한다\"",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+            "source": "MIT Technology Review",
+            "pubDate": "2026-12-07",
+            "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+            "insight": "OpenAI 수석과학자 야쿱 파초키는 AI 기업들의 속도 경쟁이 가장 우려된다며, 모델이 도달할 수 있는 능력치에 상한선을 둬야 한다고 말했다. 그는 벤치마크보다 사전학습 단계의 '다음 토큰 예측력(perplexity)'을 기업 간 공개 비교 기준으로 제안했고, 앤트로픽도 자사 perplexity 점수를 공개했다. 하지만 앤트로픽 공동창업자 재러드 카플란은 이 지표가 모델의 전체 역량과 잘 맞지 않고 조작될 수 있다고 반박했다. <b>파초키는 \"통제할 수 없는 것을 훈련하지 않는 것\"이 핵심이며, 정렬 연구가 모델 개발 속도를 따라잡을 것이라 기대해서는 안 된다고 경고했다.</b>"
+          },
+          {
+            "title": "애플, AI 에이전트용 앱스토어 만들 수도 있다",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "source": "The Verge",
+            "pubDate": "2026-12-07",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+            "insight": "애플이 시리를 완전한 에이전트형 AI 챗봇으로 전환하고 서드파티 서비스와 연동하는 작업을 진행 중인 가운데, 이 외부 확장 기능을 수수료를 받는 전용 앱스토어 형태로 운영할 수 있다는 관측이 나왔다. <b>이는 애플이 AI 에이전트 생태계에서도 기존 앱스토어식 수수료 수익 구조를 지키려는 시도로 해석된다.</b>"
+          },
+          {
+            "title": "에이전트가 소프트웨어 엔지니어링을 재편하는 법",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+            "source": "Google AI",
+            "pubDate": "2026-12-01",
+            "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+            "insight": "구글 안티그래비티 책임자 바룬 모한은 AI 에이전트가 소프트웨어 개발을 '한 줄 단위 코딩'에서 '작업 단위 관리'로 바꾸고 있다고 말했다. 안티그래비티는 작업 성격에 맞춰 Carbon·Hydrogen·Neon 등 여러 모델을 전환하는 오케스트레이터와, 격리된 공간에서 여러 에이전트를 동시에 돌리는 '/swarm' 기능을 도입했다. <b>테스트에서 오케스트레이터는 기존 방식과 비슷한 성공률을 유지하면서도 작업을 19% 더 빠르게, 할당량은 24% 적게 썼다.</b> 구글 내부에서는 매일 10만 명 이상이 이 도구를 쓰고 있다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "앤트로픽 \"에이전트 대신 스킬을 만들라\"",
+            "url": "https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8",
+            "source": "UX Planet",
+            "pubDate": "2026-11-30",
+            "image": null,
+            "insight": "앤트로픽 엔지니어 배리 장과 마헤시 무라그는 사용 사례마다 개별 에이전트를 새로 짜는 대신, 절차적 지식을 재사용 가능한 '스킬'로 패키징해 범용 에이전트를 전문화하라고 제안했다. 데이터 연결을 담당하는 MCP와 달리, 스킬은 에이전트에게 그 데이터로 '무엇을 할지'를 가르치는 역할을 한다. <b>여러 에이전트가 같은 전문성을 필요로 할 때는 지식을 각 에이전트에 반복해서 심는 대신 스킬 하나를 공유하는 쪽이 낫다는 것이 핵심 주장이다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "AI 시대에 맞춘 구글의 비주얼 디자인",
+            "url": "https://design.google/library/google-ai-era-visual-identity",
+            "source": "Google Design",
+            "pubDate": "2026-12-07",
+            "image": "https://storage.googleapis.com/gd-prod/images/b389daa7-97f3-43cc-8f24-e9eb4a447456.0db06b6b53a87fb0.png",
+            "insight": "구글은 AI가 듣고 추론하고 응답을 준비하는 상태를 빛과 그라데이션으로 표현하는 '에너지'를 핵심 비주얼 메타포로 삼아 디자인을 개편했다. Gemini처럼 대화가 중심인 제품은 배경을 단순화해 에너지 효과로 모델의 능력을 드러내고, 검색처럼 실용성이 중심인 제품은 AI가 실제 도움이 될 때만 효과를 보여준다. 10년 넘게 그대로였던 워드마크도 새 서체 Google Sans Flex를 기반으로 다듬었다. <b>앱 아이콘 배색을 단순화한 뒤 사용자 테스트에서 Workspace 앱을 알아보는 속도가 20% 빨라졌다.</b>"
+          },
+          {
+            "title": "노먼 포스터 \"AI의 압박이 진짜 창의적인 사람의 가치를 높인다\"",
+            "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-07",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_3.jpg",
+            "insight": "건축가 노먼 포스터는 Dezeen Awards 2026 기조연설에서 AI가 생산을 효율화할수록 디자인이 균일하고 지루해질 위험이 있다고 경고했다. 그는 홍콩 HSBC 빌딩과 스탠스테드 공항처럼 관행을 뒤집는 도약이 진정한 혁신인데, AI가 이런 도약을 해낼 수 있을지 의문이라고 말했다. <b>그는 AI가 순응을 강요할수록 \"진짜로 창의적인 사람의 가치는 오히려 높아진다\"고 강조했다.</b> 도구는 제도판에서 CAD로 바뀌어도 창의성이라는 본질은 변하지 않는다고도 덧붙였다."
+          },
+          {
+            "title": "이리스 반 헤르펜, 플랑크톤에서 영감받은 조각 공개",
+            "url": "https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-04",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/hero_1.jpg",
+            "insight": "패션 디자이너 이리스 반 헤르펜은 샴페인 브랜드 메종 페리에주에와 협업해 바다 플랑크톤의 대규모 번성을 모티브로 한 공중 조각 〈Inscendence〉를 디자인 마이애미에서 공개했다. 채색 유리와 실크, 비치는 망사 원단을 레이저컷 격자에 엮고 손으로 꿰매 구름 같은 형태를 만들었다. <b>이 작업에는 약 800시간의 수작업이 들어갔다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "금융에서 AI 에이전트의 권한, 누가 정하나",
+            "url": "https://tearsheet.co/10-q/who-gets-to-decide-to-what-extent-ai-agents-can-operate-in-finance/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-07",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/05/NEWSLETTER.png",
+            "insight": "BNY와 마이크로소프트는 양사를 대표하는 AI 에이전트가 미국 국채 거래를 사전에 정해진 한도 안에서 제안·역제안하도록 하는 파일럿을 진행했는데, 최종 실행 전에는 사람 트레이더가 조건을 승인한다. 반면 웰스파고는 약관을 바꿔 고객이 AI 에이전트를 쓸 경우 그 위험을 고객이 떠안는다고 명시했다. <b>\"당신의 AI 에이전트 사용은 당신 책임입니다\"라는 웰스파고의 문구는 두 접근법의 차이를 보여준다.</b>"
+          },
+          {
+            "title": "미국 무은행 가구 비율 4.1%로 하락",
+            "url": "https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-08",
+            "image": "https://imgproxy.divecdn.com/qzQ0pQeh8wIGzXILBbi6-uA5vYMLo-VTPFKdG9Nysi4/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9GRElDLmpwZw==.webp",
+            "insight": "FDIC 조사에 따르면 2025년 미국의 무은행 가구 비율은 4.1%로 2023년보다 0.1%p 낮아졌고, 2011년 8.2%에서 절반 가까이 줄었다. 반면 선불카드나 핀테크 앱 등 전통 계좌 외 수단을 쓰는 가구는 60%를 넘어 2023년 50%에서 늘었다. <b>계좌를 만들지 않는 가장 큰 이유는 \"유지할 돈이 충분하지 않다\"(40.2%)와 \"은행을 신뢰하지 않는다\"(39.1%)였다.</b>"
+          },
+          {
+            "title": "뱅크오브아메리카, 기업 재무팀 위한 CashPro 강화",
+            "url": "https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-08",
+            "image": "https://imgproxy.divecdn.com/D__fCfqjHJ6BG6lZTX79Hck9f5MBIFEWaXOrNpuU8nE/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwMjIyNTI0LmpwZw==.webp",
+            "insight": "뱅크오브아메리카는 적은 인력으로 더 많은 일을 해야 하는 기업 재무팀의 부담을 줄이려 CashPro에 계좌 계층 구조 관리, 서명자 권한 관리, 디지털 예금 계좌 개설 기능을 추가했다. 약 3만 5000개 기업이 쓰는 이 서비스는 올해 1~3분기 결제 건수가 전년 대비 9% 늘어 약 3억 건에 달했다. <b>서명자 관리 요청은 기업 구조 변화와 이직률 증가로 전년 대비 38% 늘었다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "테슬라-스페이스X 합병, 기업가치 이견으로 결렬",
+            "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "테슬라는 규제 공시를 통해 스페이스X와의 합병 논의가 기업가치에 대한 이견으로 무산됐다고 밝혔다. 양사 특별위원회는 조건을 협상했지만 합의에 이르지 못했고, 테슬라 특별위원회는 해산됐다. <b>합병이 성사됐다면 머스크의 AI·로봇·자율주행·에너지 사업을 하나로 묶는 수조 달러 규모 거래가 될 뻔했다.</b>"
+          },
+          {
+            "title": "뉴욕타임스, 영화 소셜 플랫폼 '레터박스드' 3억3000만달러에 인수",
+            "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "뉴욕타임스는 영화 평점·리뷰 소셜 플랫폼 레터박스드를 3억3000만달러에 전액 현금으로 인수한다고 밝혔다. 2011년 설립된 레터박스드는 회원이 3500만 명을 넘었고 절반 이상이 35세 미만이다. <b>뉴욕타임스 CEO 메러디스 코핏 레비엔은 이를 \"포트폴리오 내 새로운 라이프스타일 축\"이라고 설명했다.</b> 거래 후에도 뉴질랜드 오클랜드의 독립 운영 체제와 경영진은 유지된다."
+          },
+          {
+            "title": "도어대시, 2억7300만명 정보 유출",
+            "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "보안 연구자 트로이 헌트가 운영하는 유출 알림 서비스 집계에 따르면, 도어대시 해킹으로 2억7300만 명 이상의 이름·이메일·전화번호와 집·직장 주소가 유출됐다. 도어대시는 해커가 'AI 도구를 사용해' 알려지지 않은 취약점을 악용해 접근했다고 밝혔다. <b>이는 2019년 490만 건 유출에 이어 도어대시가 겪은 두 번째 대형 사고다.</b>"
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-08",
+    "dateLabel": "2026년 12월 8일 화요일",
+    "region": "국내",
+    "takeawayHtml": "대출이 막힌 인터넷은행이 기업대출에서 돌파구를 찾는 사이, 보험업계는 <b>1600쪽짜리 약관을 190쪽으로 줄이며 '읽히는 금융'을 시도하고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "LGU+, AWS서 '익시 심플로우' 공개…AI 개발~배포 60% 단축",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218186",
+            "source": "AI타임스",
+            "pubDate": "2026-12-08",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218186_222660_112.jpg",
+            "insight": "LG유플러스는 AWS 리인벤트 2026에서 학습 데이터 준비부터 모델 학습, 서비스 배포까지 하나로 묶고 배포 작업을 자동화한 '익시 심플로우'를 공개했다. 기존에는 AI 개발 환경과 운영 환경이 분리돼 있어 개발 후에도 별도 배포 작업이 필요했다. <b>정성권 LG유플러스 CTO는 이 시스템으로 개발부터 배포까지 걸리는 시간을 60% 이상 줄였다고 밝혔다.</b>"
+          },
+          {
+            "title": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218192",
+            "source": "AI타임스",
+            "pubDate": "2026-12-08",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218192_222669_4515.png",
+            "insight": "KISA는 국토안전관리원, 서울시와 업무협약을 맺고 건설 현장에 특화한 지능형 CCTV 성능평가 기준을 새로 만들기로 했다. 현장마다 작업 환경이 수시로 바뀌어 기존 평가 체계로는 성능 검증이 어렵다는 점이 배경이다. <b>세 기관은 건설 안전사고 데이터를 바탕으로 필수 탐지 항목을 정하고, 앞으로 CCTV 도입 시 KISA 성능시험을 통과한 제품을 우선 사용하기로 했다.</b>"
+          },
+          {
+            "title": "노타, 아마존 초거대 AI '에르고' 구동 GPU 절반으로 최적화",
+            "url": "https://platum.kr/archives/300261",
+            "source": "플래텀",
+            "pubDate": "2026-12-04",
+            "image": null,
+            "insight": "AI 추론 효율화 기업 노타는 아마존이 12월 1일 공개한 매개변수 1조1000억 개 규모 모델 '에르고'를 자체 최적화해, 엔비디아 B200 GPU 8장이 필요했던 환경을 4장으로 줄였다고 밝혔다. <b>아마존 모델 공개 사흘 만에 낸 결과로, GPU 비용을 절반으로 낮춘 셈이다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "GLP-1 트렌드 리포트 2026",
+            "url": "https://blog.opensurvey.co.kr/trendreport/glp-1-2026/",
+            "source": "오픈서베이",
+            "pubDate": "2026-12-07",
+            "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/26_thumbnail_trendreport_23.png",
+            "insight": "오픈서베이가 전국 20~59세 2000명을 대상으로 11월 조사한 결과, GLP-1 비만치료제 이용 경험률은 9월 10.2%에서 11월 14.0%로 두 달 사이 올랐다. 현재 이용자는 식비가 36.9%p 줄고 여가비는 15.4%p 늘었으며, 식사 대용 음료를 선택하는 비율도 40.2%로 미경험자(28.3%)보다 높았다. <b>이용을 중단한 사람도 간식·야식 섭취는 계속 줄이고 운동·여가 활동은 늘리는 경향을 보였다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "핀란드 라플란드에서 서촌으로 옮겨온 집",
+            "url": "https://blog.naver.com/designpress2016/224507580609",
+            "source": "디자인프레스",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "스튜디오 오유경과 아트하우스 '한사람'이 협업한 전시 〈Home〉이 서촌에서 열린다. 핀란드 북부 라플란드 포시오 마을의 레지던시 한사람을 이끄는 도예가 박석우가 핀란드와 아시아를 잇는 예술 교류의 하나로 기획했다. <b>끝없이 펼쳐진 숲과 호수를 품은 핀란드의 아트하우스를 서울 한복판으로 옮겨온 전시라는 점이 특징이다.</b>"
+          },
+          {
+            "title": "덴마크 건축사무소 BIG, 국내 첫 전시 〈MATERIALISM〉",
+            "url": "https://design.co.kr/article/183958/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-07",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/02115149/20261202025147-03.jpg",
+            "insight": "덴마크 건축사무소 BIG의 국내 첫 기획전 〈MATERIALISM〉이 서울도시건축전시관에서 열린다. 돌·흙·목재부터 유리·콘크리트·재활용 재료까지 10가지 재료를 중심으로, 추상적 설계 개념이 실제 건축물이 되는 과정에서 재료가 하는 역할을 보여준다. <b>BIG은 플라스틱이나 콘크리트 같은 재료가 환경 문제를 낳는 원인은 재료 자체가 아니라 인간의 무분별한 사용 방식에 있다고 본다.</b> 전시는 11월 7일 개막해 내년 2월 28일까지 이어진다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "읽기 벅찬 보험약관, 1600면서 190면으로",
+            "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226622",
+            "source": "대한금융신문",
+            "pubDate": "2026-12-08",
+            "image": "https://www.kbanker.co.kr/image/logo/snslogo_20250304020515.jpg",
+            "insight": "금융감독원은 생명·손해보험협회와 함께 보험약관을 가입한 특약만 담는 맞춤형으로 바꾸고, 어려운 의학·법률 용어를 쉽게 풀어 쓰기로 했다. 보장 조항은 파란색, 면책사유와 계약자 의무는 붉은색·굵은 글씨로 표시해 보험사마다 달랐던 방식을 통일한다. <b>이 개편으로 생보사 주력상품의 평균 약관 분량이 1611면에서 약 190면으로 줄어든다.</b> 개선 사항은 내년부터 순차 적용된다."
+          },
+          {
+            "title": "토스 \"마이데이터 계열사 간 공유 막혀…핀테크 수익화 한계\"",
+            "url": "https://byline.network/2026/12/1207-4/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "토스인사이트 노유철 리더는 국회 토론회에서 마이데이터 사업자 라이선스를 가진 계열사가 수집한 정보를 다른 계열사가 활용하는 데 제도적 제약이 있어 수익화에 한계가 있다고 말했다. 투자 성향뿐 아니라 다른 금융기관의 자산까지 알아야 실질적인 투자 제안이 가능한데, 지금은 계좌 정보를 한 번에 조회하는 수준에 머물러 있다는 것이다. <b>토스의 마이데이터 누적 연결은 2000만 명이며, 금융위원회는 계열사·제휴사 간 개인신용정보 공동활용 제도 도입을 추진하고 있다.</b>"
+          },
+          {
+            "title": "가계대출 막히자 사장님 잡았다…인뱅 기업대출 9조원 넘었다",
+            "url": "https://www.fnnews.com/news/202612060950084063",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-07",
+            "image": "https://image.fnnews.com/resource/media/image/2026/11/28/202611280802081998_e.jpg",
+            "insight": "가계대출 총량 관리로 대출이 막힌 인터넷은행 3사가 개인사업자 대출을 중심으로 기업대출에서 돌파구를 찾고 있다. 9월 말 기준 인뱅 3사의 기업여신 잔액은 9조123억원으로 1년 전보다 48.0% 늘었는데, 같은 기간 가계여신 증가율(5.0%)을 크게 웃돈다. <b>케이뱅크는 기업여신이 88.6% 늘었고, 카카오뱅크는 내년 법인뱅킹 출시를 준비하고 있다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "설립 14년 만에 상장 도전하는 뱅크샐러드",
+            "url": "https://outstanding.kr/banksalad20261207/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-07",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/12/IMAGE-1200x625.jpg",
+            "insight": "핀테크 스타트업 뱅크샐러드가 2026년 10월 코스닥 상장예비심사를 청구했다. 2012년 '레이니스트'라는 이름으로 설립돼 카드 추천 서비스로 시작한 뒤 대출 등으로 서비스를 넓혀왔다. <b>설립 14년 만의 상장 도전으로, 성장 둔화를 넘어설 수 있을지가 관심사로 떠올랐다.</b>"
+          },
+          {
+            "title": "물류회사 한진이 '글로컬 커머스'를 말하는 이유",
+            "url": "https://byline.network/2026/12/07_29182773-4/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "한진은 해외에서 주문이 늘어도 통관이나 현지 재고가 없으면 판매로 이어지지 못한다고 보고, 시장 선정 단계부터 관여해 국제특송·현지 풀필먼트 수요를 선점하려 한다. 미국과 유럽 자사 물류센터에 재고를 보관하다 판매량에 맞춰 아마존 규격으로 옮기는 방식으로 입고 비용 부담을 줄이고, 네덜란드·영국·캐나다에는 새 풀필먼트 거점을 가동했다. <b>화장품이 통관에 두 달 묶여 판매에 차질을 빚은 사례처럼, 물류 인프라가 브랜드의 해외 진출 성패를 가른다는 것이 한진의 진단이다.</b>"
+          },
+          {
+            "title": "크래프톤, NeurIPS 2026 논문 9편 채택…AI 연구를 소형 언어모델 경쟁력으로",
+            "url": "https://www.venturesquare.net/1134831/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-07",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/CRA-3-789x444.jpg",
+            "insight": "크래프톤은 AI 학회 NeurIPS 2026 메인 트랙에 논문 9편이 채택됐다고 밝혔다. 전체 제출 3만709편 중 구두 발표는 112편(0.36%)뿐인데, 크래프톤은 이 구두 발표를 포함해 역대 최다 채택을 기록했다. 구두 발표 논문의 대형 모델 압축·증류 기법은 지난 11월 공개된 스마트폰 구동용 소형 모델 '라온-1 나노'에 실제 적용됐다. <b>초기 학습 구간에서 처음부터 학습하는 방식보다 연산량을 약 40% 줄이면서 같은 품질에 도달했다.</b>"
+          }
+        ]
+      }
+    ]
+  }
+}
