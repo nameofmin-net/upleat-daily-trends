@@ -1,0 +1,278 @@
+{
+  "intl": {
+    "date": "2026-12-09",
+    "dateLabel": "2026년 12월 9일 수요일",
+    "region": "해외",
+    "takeawayHtml": "오픈AI·엔비디아·마이크로소프트가 AI 에이전트를 플랫폼 간에 서로 연결하는 동시에, <b>금융당국과 결제업계는 에이전트가 대신 결제할 때 책임을 누가 지는지를 놓고 신뢰 기준을 다시 짜고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "엔비디아·마이크로소프트·오픈AI, AI 에이전트 연결 위해 손잡았다",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "source": "The Verge",
+            "pubDate": "2026-12-08",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "insight": "오픈AI, 엔비디아, 마이크로소프트, 노션이 플랫폼마다 따로 작동하던 AI 에이전트를 서로 연결하는 새 이니셔티브를 지원한다고 발표했다. <b>서로 다른 회사의 에이전트가 경계 없이 협업할 수 있는 공통 기반을 마련하려는 시도다.</b>"
+          },
+          {
+            "title": "포켓몬고 제작사, 현실을 비추는 AI 모델을 만들다",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "source": "MIT Technology Review",
+            "pubDate": "2026-12-08",
+            "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+            "insight": "나이언틱 스페이셜이 사진과 센서 데이터를 정확한 3D 지도로 빠르게 바꾸는 AI 모델 '베가(Vega)'를 공개했다. <b>360도 영상 1분 분량을 기존 시스템보다 약 25배 빠르게 재구성하고, 촬영 위치를 평균 17cm 오차 이내로 추정한다.</b> 텍스트로 공간 속 사물을 검색하거나 GPS 없이 로봇을 이동시키는 데에도 쓰일 전망이며, 현재 얼리 액세스 고객에게 API로 제공되고 있다."
+          },
+          {
+            "title": "엔비디아의 베이징 비밀 거래, 중국 AI 랩의 추격을 도왔다",
+            "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-07",
+            "image": null,
+            "insight": "엔비디아가 2019년 69억 달러 규모의 멜라녹스 인수를 중국 반독점 당국에서 승인받기 위해, 중국 기업의 기술 접근을 보장하는 비공개 조항에 동의했던 사실이 드러났다. <b>딥시크는 이 조항이 적용되는 인피니밴드 네트워킹 기술을 활용해 수출 규제 대상인 H800 칩의 낮은 GPU 간 대역폭을 보완하며 2024년 V3 모델을 훈련했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "디자인 시스템 문서를 AI가 읽기 좋게 만드는 방법",
+            "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+            "source": "Smashing Magazine",
+            "pubDate": "2026-12-08",
+            "image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "insight": "약 1,000번의 에이전트 실행을 테스트한 결과, AI 에이전트는 디자인 시스템 문서를 사람과 다르게 읽는다는 사실이 드러났다. 테스트한 디자인 시스템 4곳 중 3곳이 속성(props) 질문에 답하지 못했고, <b>같은 문서에 같은 질문을 던져도 답변 간 단어 일치율이 28~61%에 그쳤다.</b> 저자는 구조 개선보다 먼저 문서에 빠진 답을 명시적으로 채우는 작업이 우선이라고 제안한다."
+          },
+          {
+            "title": "조직이 사고하는 방식, 디자인의 다음 프런티어일까",
+            "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7",
+            "source": "UX Collective",
+            "pubDate": "2026-12-08",
+            "image": null,
+            "insight": "AI가 조직의 사고 과정 자체에 참여하는 존재가 되어가면서, <b>디자이너가 다룰 가장 흥미로운 기회는 제품이나 서비스를 넘어 조직이 생각하는 방식 자체에 있을 수 있다는 관점이 제기됐다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "어도비, 포토샵 등 크리에이티브 클라우드를 외부 AI 에이전트에 개방",
+            "url": "https://medium.muz.li/adobe-opened-photoshops-layers-to-other-companies-agents-and-added-agents-that-work-while-you-are-15d8d880e97f",
+            "source": "Muzli",
+            "pubDate": "2026-12-06",
+            "image": null,
+            "insight": "어도비가 맥스(MAX) 행사에서 챗GPT·클로드 같은 외부 AI 에이전트가 모델 컨텍스트 프로토콜(MCP)을 통해 포토샵·일러스트레이터·프리미어·애프터이펙트 파일을 직접 편집할 수 있도록 개방한다고 밝혔다. <b>비공개 베타는 2027년 초 시작되며, 에이전트가 수정한 내용의 출처(provenance) 표시 방식은 아직 정해지지 않았다.</b>"
+          },
+          {
+            "title": "디자인 마이애미 2026, 혁신적인 디자인 12선",
+            "url": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-09",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/design-miami-selects-2026_dezeen_2364_col_111.jpg",
+            "insight": "22회를 맞은 디자인 마이애미 2026은 큐레이터 샬린 프렘페가 '베일 벗기기(Unveiling)'를 주제로 꾸렸다. <b>균사체로 만든 서핑보드, 두부 단백질과 옻칠을 결합한 벤치, 양파 껍질로 만든 조명 갓처럼 소재를 실험한 작품이 두드러졌다.</b> 플라스틱 의자에 바퀴를 달거나 역사적 디자인을 재조명하는 흐름도 눈에 띄었다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "AI 에이전트 결제, 어떻게 신뢰를 얻을 것인가",
+            "url": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-09",
+            "image": "https://imgproxy.divecdn.com/ec4QAQIWfXzF2O0UK5L4eDULcwKG3w3O9zAvp8y2tGU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQwMzE0NDA5LmpwZw==.webp",
+            "insight": "AI 에이전트 결제는 아직 온라인 소매에서 극히 일부에 그치지만 성장이 예상된다. 신뢰 구축의 최대 걸림돌은 거래가 에이전트에서 시작됐는지 구분하기 어려워 책임 소재가 불분명하다는 점이며, <b>메타와 아메리칸 익스프레스는 각각 거래 보증·보장 제도로 임시방편을 마련했다.</b> 메타 CEO 저커버그는 AI 비서 '뮤즈' 활성 사용자의 구매액이 200~250달러 수준이라고 언급했다."
+          },
+          {
+            "title": "뉴욕주 금융감독청, 금융권 AI 에이전트 활용 관련 정보 요청",
+            "url": "https://www.bankingdive.com/news/nydfs-ai-agent-benefits-risk-rfi-information-data/876702/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-09",
+            "image": "https://imgproxy.divecdn.com/SbdfgOXtTmzZtK7qXbajQAEcpQw9jzVd173NAODSJAw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNjE4LTAxX1NtYXJ0X0NpdGllc19JbWFnZV9SZXNpemUtMDIuanBn.webp",
+            "insight": "뉴욕주 금융감독청(NYDFS)이 금융 서비스 제공자·AI 개발사·핀테크 기업을 대상으로 소비자 대상 에이전틱 AI 활용 현황에 대한 정보요청(RFI)을 발표했다. <b>AI 에이전트가 거래를 스스로 실행할 때 책임 소재가 어디에 있는지, 승인되지 않은 행위를 어떻게 막는지를 특히 주목하고 있다.</b> 의견 제출 마감은 2027년 2월 16일이다."
+          },
+          {
+            "title": "임베디드 어카운팅: 은행업과 회계의 경계가 흐려진다",
+            "url": "https://tearsheet.co/banking/embedded-accounting-blurring-the-line-between-banking-and-accounting/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-07",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/05/pexels-googledeepmind-17484975-1-1-scaled.jpg",
+            "insight": "블루바인이 은행 거래 과정 안에 회계 기능을 심은 '임베디드 어카운팅'으로 은행업과 회계의 경계를 허물고 있다. 설문에서 소상공인의 36%는 매달 4~7시간을 지출 분류에, 30%는 여러 금융 시스템 간 정보 대조에 같은 시간을 쓴다고 답했다. <b>Xero와 연동해 거래 발생 시 카테고리를 자동 제안하고 과거 선택을 학습해, 사업주가 현금흐름과 손익을 실시간에 가깝게 파악하도록 돕는다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "캔바, 구조조정과 성장 둔화 속 AI 비서 '코라' 출시",
+            "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-08",
+            "image": null,
+            "insight": "캔바가 성장 둔화와 AI 전환 압박 속에 직원 22%를 감원하며 연간 성장 전망도 낮췄다. 이번 주 공개한 AI 비서 '코라(Cora)'는 자체 이미지 생성·편집 모델로 작동해 포스터, 웹사이트, 스프레드시트, 프레젠테이션, 차트까지 만들어주며, <b>회사는 이 방식으로 AI 비용을 90% 줄였다고 밝혔다.</b>"
+          },
+          {
+            "title": "구글 나노바나나 3, 레이어 지원으로 프로급 이미지 편집에 도전",
+            "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-08",
+            "image": null,
+            "insight": "구글이 전문 이미지 편집 시장을 겨냥한 신규 모델 '나노 바나나 3'을 공개했다. <b>이미지를 레이어로 분리해 객체별로 색상·글꼴을 국소적으로 편집할 수 있고, 투명 배경 생성과 SVG 내보내기, 다회차 연속 편집까지 지원한다.</b> 생성된 모든 이미지에는 SynthID 워터마크가 붙는다."
+          },
+          {
+            "title": "로블록스, AI 게임 제작 도구 'Build' 美 출시",
+            "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-08",
+            "image": null,
+            "insight": "로블록스가 텍스트 프롬프트만으로 게임을 만들 수 있는 AI 도구 'Build'를 미국에 출시했다. 프로그래밍 지식 없이도 사용할 수 있으며, <b>지금까지 130만 명이 넘는 플레이어가 이 도구로 30만 개 이상의 게임을 만들었다.</b> 회사는 내년 전 세계로 출시를 확대할 계획이다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-09",
+    "dateLabel": "2026년 12월 9일 수요일",
+    "region": "국내",
+    "takeawayHtml": "KT·한미약품은 AI를 통신망과 제조 현장 깊숙이 들여오고, <b>카카오뱅크와 올리브영은 소비자가 마주하는 장바구니와 소비 내역 화면부터 다시 설계하고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218230",
+            "source": "AI타임스",
+            "pubDate": "2026-12-09",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218230_222725_1655.jpg",
+            "insight": "KT가 엔비디아와 손잡고 '피지컬 AI' 시대를 겨냥한 AI 기반 6G 핵심 기술을 공동 연구한다. <b>통신 인프라에 GPU 기반 AI 컴퓨팅을 결합해, 산업 현장 인근에서 데이터를 처리하는 '마이크로 AI 엣지', 핵심 정보만 선별 전송하는 '시맨틱 통신', 네트워크 운용과 AI 연산을 한 인프라에서 처리하는 'AI-RAN' 세 분야로 연구를 진행한다.</b>"
+          },
+          {
+            "title": "GIST·서울대, AI에 매회 베팅액 결정 맡기자…모의실험 파산율 5%서 85%로",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218200",
+            "source": "AI타임스",
+            "pubDate": "2026-12-09",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218200_222707_2046.jpg",
+            "insight": "GIST와 서울대 공동 연구진이 AI에게 슬롯머신 베팅액을 매회 새로 정하게 하자 파산율이 치솟았다. <b>베팅액을 처음 한 번만 정했을 때는 파산율이 5%였지만, 매회 새로 결정하게 하자 85%까지 올랐다.</b> 연구진은 큰 베팅 자체보다 손실 뒤 반복된 재베팅이 파산의 주된 원인이라고 분석했다."
+          },
+          {
+            "title": "한미약품, AI 'Q-에이전트' 품질보증 적용…연 500시간↓",
+            "url": "https://www.etnews.com/20261208000321",
+            "source": "전자신문",
+            "pubDate": "2026-12-08",
+            "image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.4d60599dbdc347898c9d6399a3fcc926_Z1.jpg",
+            "insight": "한미약품이 평택제조센터 품질보증 현장에 AI 에이전트 '한미 Q-에이전트'를 시범 적용해 GMP 문서 대조와 가이드라인 개정 영향 분석을 자동화했다. <b>문서 검토 시간이 회당 20분에서 12~15분으로 줄었고, 연간 500시간 이상을 절감할 것으로 예상된다.</b> 11월 중간 테스트에서 정확도 81%, 신뢰성 96.3%를 기록해 목표치 80%를 웃돌았다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "장바구니 따로, 배송법 바꾸면 처음부터 다시…올리브영, 장바구니를 하나로 통합하다",
+            "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/19/0017",
+            "source": "비즈워치",
+            "pubDate": "2026-11-19",
+            "image": "https://cdn.bizwatch.co.kr/news/photo/2025/02/11/0f72f155dae15016baea0a1c5def9e50.jpg",
+            "insight": "올리브영이 첫 테크 콘퍼런스 'define:OMNI'에서 전국 약 1,300개 매장과 월간 활성 이용자 수(MAU) 1,000만 명이 넘는 앱을 아우르는 '유니파이드 커머스' 전략을 발표했다. <b>오늘드림·매장 픽업·일반 배송으로 나뉘어 있던 장바구니를 하나로 통합해, 배송 방식을 바꿀 때 상품을 처음부터 다시 담을 필요가 없어졌다.</b>"
+          },
+          {
+            "title": "GLP-1 이용자가 구매하고 싶은 단백질 음료, 어떻게 만들 수 있을까?",
+            "url": "https://blog.opensurvey.co.kr/article/glp-1-2026-1/",
+            "source": "오픈서베이",
+            "pubDate": "2026-12-06",
+            "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/26_thumbnail_article_14.png",
+            "insight": "오픈서베이가 GLP-1 이용자를 겨냥한 단백질 음료 컨셉을 제안했다. 트렌드 리포트에서 GLP-1 현재 이용자의 40.2%, 중단자의 41.6%가 식사 대용 음료를 택한 반면 미경험자는 28.3%에 그쳤다. <b>합성 페르소나 평가에서는 210mL·2,900원·단백질 12g을 표시한 플레인 요거트 컨셉이 주목받았지만, 가격 부담과 산미·텁텁함, 좁은 입구 용기는 보완이 필요하다는 의견이 나왔다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "윤디자인, 네모틀을 채운 굵은 획에 사선을 넣은 제목체 '윤 썬더' 출시",
+            "url": "https://designcompass.org/2026/12/08/yoon-thunder-hangul-display-typeface/",
+            "source": "디자인컴파스",
+            "pubDate": "2026-12-08",
+            "image": "https://designcompass.org/wp-content/uploads/2026/12/Yoon-Thunder-1-web-thumbnail.jpg",
+            "insight": "윤디자인이 제목용 서체 '윤 썬더'를 출시했다. 한글 2,780자와 라틴 문자 95자, KS 특수문자 435자로 구성됐으며, <b>네모난 글자 공간을 굵은 획으로 채우고 곧은 획 사이를 날카로운 사선이 가로지르는 것이 특징이다.</b> 획마다 굵기를 달리해 글자 윤곽과 안쪽 여백의 균형을 조절했다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "\"지난달보다 지출이 늘었네요\"...카카오뱅크, 'AI 소비분석' 출시",
+            "url": "https://www.fnnews.com/news/202612080907114651",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-08",
+            "image": "https://image.fnnews.com/resource/media/image/2026/04/08/202604080927398621_e.jpg",
+            "insight": "카카오뱅크가 체크카드·mini카드 고객이면 누구나 쓸 수 있는 'AI 소비분석' 서비스를 출시했다. <b>카드 사용 내역을 실시간으로 정리해 전월 대비 지출 변화를 분석하고, 또래 평균보다 큰 지출 항목과 지출 속도를 알림으로 알려준다.</b> 복잡한 숫자 대신 쉬운 말로 소비 패턴을 이해하도록 돕는 것이 목적이다."
+          },
+          {
+            "title": "수익보다 손실 먼저… 투자상품 판매 룰 바뀐다",
+            "url": "https://www.fnnews.com/news/202612081813305600",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-08",
+            "image": null,
+            "insight": "금융당국이 투자성 상품 판매 시 예상 수익보다 손실 가능성을 먼저 안내하도록 하는 설명 지침을 발표했다. <b>ELS처럼 구조가 복잡한 상품은 손실 구조를 먼저 설명하고, 손익 그래프에서는 가장 불리한 손실 시나리오부터 제시해야 한다.</b> 은행·보험사는 2027년 3월까지 이를 도입해야 하며, 업계에서는 가입 절차 간소화 정책과 충돌할 수 있다는 우려도 나온다."
+          },
+          {
+            "title": "한화생명, 설계사 전용 AI 비서 도입…상담부터 고객관리까지 지원",
+            "url": "https://www.fnnews.com/news/202612080923224032",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-08",
+            "image": "https://image.fnnews.com/resource/media/image/2026/12/01/202612011650346065_e.jpg",
+            "insight": "한화생명이 보험설계사를 위한 AI 서비스 'FP AI 비서'를 도입했다. <b>설계사가 일상적인 말투로 물으면 보험계약과 약관을 바탕으로 고객의 보장 여부, 예상 보험금, 적용 특약을 안내하고, 계약 이력을 분석해 추가 관리가 필요한 고객까지 찾아준다.</b> 고객 맞춤형 안내 문구 초안도 만들어 설계사가 검토·수정 후 발송할 수 있다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "한국인이 미국에서 창업해 일본 증시에 상장한 AI 기업.. 올거나이즈의 9년",
+            "url": "https://outstanding.kr/allganize20261208/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-08",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/12/ACCELERATOR-48.png",
+            "insight": "한국인이 2017년 미국 실리콘밸리에서 창업한 AI 기업 올거나이즈가 창업 9년 만인 11월 4일 도쿄증권거래소 그로스 마켓에 상장했다. <b>한국인 창업 기업이 일본 증시에 상장한 것은 2011년 넥슨, 2016년 라인 이후 처음이라는 평가가 나온다.</b> 올거나이즈는 2021년 본사를 도쿄로 옮기며 일본 시장 공략을 본격화했고, 스톤브릿지벤처스와 KB인베스트먼트의 투자를 받았다."
+          },
+          {
+            "title": "비즈넵, 환급 조회 데이터로 본 2026년 자영업…숙박·음식점업 사업 정리 비중 37%",
+            "url": "https://www.venturesquare.net/1135141/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-08",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/BIZ-2.png",
+            "insight": "비즈넵이 2026년 1~11월 종합소득세 환급 조회 데이터를 분석한 결과, 폐업 사업자의 조회가 31만8629건으로 전년 동기보다 50.3% 늘었고 전체 조회 중 비중도 18.5%에서 26.2%로 높아졌다. <b>숙박·음식점업은 폐업 사업자 비중이 25.5%에서 37.0%로 11.5%p 올라 16개 업종 중 상승폭이 가장 컸다.</b> 반면 영업 중인 사업자의 조회는 4.0% 줄었다."
+          },
+          {
+            "title": "카카오 영업이익 1000억 빠지나…카카오모빌리티 연결 대상서 제외 전망",
+            "url": "https://byline.network/2026/12/08_291828873/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-08",
+            "image": null,
+            "insight": "카카오모빌리티가 수익창출전략위원회를 설치하면서 K-IFRS상 '실질적 지배력' 판단 기준이 달라져, 카카오의 연결대상 종속회사에서 관계기업으로 재분류될 것으로 예상된다. <b>카카오모빌리티의 지난해 연결 영업이익(1,155억원)은 카카오 전체 영업이익의 15.8%에 해당해, 연결에서 빠지면 카카오의 연결 영업이익과 매출이 줄어드는 효과가 생긴다.</b> 다만 카카오의 지분율과 최대주주 지위는 유지된다."
+          }
+        ]
+      }
+    ]
+  }
+}
