@@ -1,0 +1,294 @@
+{
+  "intl": {
+    "date": "2026-12-11",
+    "dateLabel": "2026년 12월 11일 금요일",
+    "region": "해외",
+    "takeawayHtml": "엔비디아가 분기 보고서의 위험요인을 3개에서 11개로 늘려 공시하고 애플은 결제를 미루면 아이폰 앱을 잠그는 금융 상품을 내놓으면서, <b>AI 산업의 성장통과 소비자 신뢰 비용이 동시에 수면 위로 드러나고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "오픈AI, 챗GPT 한 번 질문에 드는 전력·물 사용량 직접 공개",
+            "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+            "source": "OpenAI",
+            "pubDate": "2026-12-09",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+            "insight": "오픈AI가 2026년 7월 한 달간의 실제 요청 기록을 토대로 챗GPT·코덱스 질문 1건당 자원 사용량을 처음 공개했다. 전력은 중앙값 0.33Wh(평균 2.9Wh), 데이터센터 직접 물 사용량은 중앙값 0.002mL(평균 0.97mL)로, 생수 500mL 한 병을 소비하려면 평균 질문 약 25만 건이 필요한 수준이다. <b>3월에서 7월 사이 질문당 평균 전력 사용량은 27%, 물 사용량은 49% 줄었는데, 이는 토큰 사용량이 늘었음에도 소프트웨어 효율화만으로 이뤄낸 감소폭이다.</b>"
+          },
+          {
+            "title": "엔비디아, 분기보고서에 위험요인 3개→11개로 늘려 공시",
+            "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-09",
+            "image": null,
+            "insight": "엔비디아가 지연 제출한 10-Q 분기보고서에서 위험요인을 전분기 3개에서 11개로 늘렸고, 서술 어조도 '발생 가능성'에서 '이미 벌어진 문제'로 바뀌었다. 네오클라우드 파트너사들의 자금 조달·전력 확보 차질에 대비해 이미 1,180억 달러 규모의 구매 보증을 약정했고, H200의 중국 판매가 11월부터 전면 금지되며 4억 달러의 재고 손실을 반영했다. <b>허깅페이스 129.3억 달러 인수에 대해서도 오픈소스 반대 세력의 로비로 거래가 틀어질 수 있다고 처음으로 경고했다.</b>"
+          },
+          {
+            "title": "가트너, 2030년까지 기업 70%가 AI 개발을 '사전 검증 환경'에서 돌릴 것으로 전망",
+            "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-identifies-the-top-strategic-technology-trends-in-software-engineering-for-2026-and-beyond",
+            "source": "Gartner",
+            "pubDate": "2026-11-18",
+            "image": null,
+            "insight": "가트너가 소프트웨어 엔지니어링 분야의 6대 전략 기술 트렌드를 발표하며, 'AI를 개발 과정에 적용하기'와 'AI를 위한 개발 과정 구축하기'라는 두 축을 제시했다. <b>2030년까지 전체 기업의 70%가 에이전틱 개발 워크플로를 프리프로덕션 환경에서 미리 격리·검증(샌드박싱)할 것으로 전망했는데, 이는 2026년 10%에서 7배 늘어난 수치다.</b> AI 코딩 에이전트가 빠르게 늘면서, 검증되지 않은 자동 생성 코드를 그대로 운영 환경에 반영하는 위험을 줄이려는 흐름으로 풀이된다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "스매싱 매거진, 디자인시스템 리더십을 다루는 신간 '성숙한 디자인 시스템' 출간",
+            "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+            "source": "Smashing Magazine",
+            "pubDate": "2026-12-09",
+            "image": "https://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+            "insight": "디자인 시스템 커뮤니티 '레드우즈' 설립자 벤 캘러한이 토큰 네이밍이나 피그마 라이브러리 구조 같은 기술적 주제 대신, 예산·문화·리더십 같은 조직 운영의 관점에서 디자인 시스템을 다루는 책을 냈다. 책은 4단계 성숙도 모델(v1 구축, 도입 확산, '사춘기' 시기, 안정적 운영)을 제시해 팀이 자신의 위치와 다음 단계를 진단하도록 돕는다. <b>기술 문서보다 조직 문화와 변화 관리를 디자인 시스템의 성패를 가르는 핵심 변수로 짚은 점이 눈에 띈다.</b>"
+          },
+          {
+            "title": "NN/g, AI 에이전트가 '행위자'로 등장하면서 달라지는 고객여정지도 작성법 제시",
+            "url": "https://www.nngroup.com/articles/journey-mapping-101/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-11-13",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Journey_Mapping_101.png",
+            "insight": "NN/g는 고객여정지도의 다섯 가지 구성요소(행위자·시나리오·여정 단계·행동 및 감정·개선 기회)를 정리하며, AI 에이전트가 사람을 대신해 서비스에 접속하는 상황을 어떻게 지도에 반영할지를 새로 다뤘다. 에이전트를 사람의 여정 안에 배치해 승인·개입 지점만 표시하는 방법과, 에이전트 자체를 주된 행위자로 놓고 감정 요소는 생략하는 방법 두 가지를 제안한다. <b>AI가 지도 초안을 빠르게 만들어줄 수는 있지만, 인용문과 감정 해석을 원 데이터와 대조 검증하지 않으면 지도가 틀어질 수 있다고 경고한다.</b>"
+          },
+          {
+            "title": "NN/g, AI 시대에도 사용성 테스트는 참가자 5명이 기본값이라고 재확인",
+            "url": "https://www.nngroup.com/articles/usability-testing-101/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-11-27",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Usability_Testing_101.png",
+            "insight": "NN/g가 사용성 테스트의 기본 요소(진행자·과업·참가자·디자인)와 정성·정량, 원격·대면 방식을 정리하며 AI 활용 범위를 짚었다. AI는 세션 녹취와 하이라이트 영상 제작, 분석 보조에는 유용하지만, 단순한 연구를 넘어서는 조사에서 AI 진행자가 상호작용을 제대로 포착하지 못하거나 적절한 추가 질문을 던지지 못할 수 있다고 지적한다. <b>정성 조사는 여전히 사용자 그룹당 약 5명이면 충분하다는 '디스카운트' 원칙이 AI 시대에도 그대로 유지된다는 점을 강조했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "AI가 못 읽는 서체 '산스 AI', 스크립트 작가를 위해 등장",
+            "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-10",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_2.jpg",
+            "insight": "타입 디자인 스튜디오 퍼블릭 레터스가 RMIT와 함께 사람에게는 정상적으로 보이지만 AI가 스크래핑하면 의미 없는 '토푸' 블록으로 깨지는 서체 '산스 AI'를 내놓았다. 글자 폭을 시나리오 표준 서체 커리어와 맞춰 페이지 수와 '1분=1페이지' 관행을 그대로 유지하도록 설계했고, 전용 크롬 플러그인으로만 원래 글자가 복원된다. <b>디자이너 코울은 “봇에게 덜 읽히게 만드는 동시에 사람에게도 덜 읽히게 만드는 역설”이라며, 스크린리더 사용자에게는 접근성이 떨어지는 trade-off를 인정했다.</b>"
+          },
+          {
+            "title": "Nothing, 브루탈리즘과 워크맨에서 착안한 첫 AI 녹음 이어버드 공개",
+            "url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-09",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_hero.jpg",
+            "insight": "Nothing이 각진 알루미늄 케이스에 마이크를 더한 'Ear (note)'를 선보이며, 브루탈리즘 조형과 워크맨의 녹음·재생 버튼 촉감을 그대로 가져왔다. 11mm 다이내믹 드라이버와 4mm 평면형 유닛을 탑재했고, 케이스는 최대 5m 거리의 음성을 잡아내는 녹음기로도 쓰이며 ElevenLabs Scribe v3로 받아쓰기한다. <b>CEO 칼 페이는 “AI는 그것에 쥐어지는 맥락만큼만 유용한데, 삶의 맥락 대부분은 말로 이뤄졌다가 사라진다”며 매일 쓰는 물건에 AI를 심은 이유를 설명했다.</b>"
+          },
+          {
+            "title": "피그마, '지속되는 AI 도입'은 도구 보급이 아니라 조직 습관의 문제라고 진단",
+            "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+            "source": "Figma",
+            "pubDate": "2026-12-09",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/f44ff3cd9eb138fc9a01612c5043ea26473ec1fc-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마 AI 모델 디자인 디렉터 에밀리 캠벨은 'AI 도입 자체를 목표로 삼는 것'이 잘못된 설계라고 지적하며, 모델이 모든 상황을 커버할 수 없다는 것을 인정하고 사람이 직접 제어해야 할 지점을 구분하는 것이 리더의 역할이라고 말한다. <b>그는 “속도는 이제 기본 조건일 뿐이고, 승리하는 팀은 더 적게 틀리면서 더 빨리 가는 팀”이라며, 틀린 방향으로 빠르게 만드는 것은 의미가 없다고 짚었다.</b> 디자인 시스템과 지속적 고객 탐구가 AI 도입 이후에도 방향을 바로잡는 안전장치 역할을 한다고 덧붙였다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "골드만삭스, 클로드 기반 자동화 확대하면서도 '주니어의 직관'은 지키려 고심",
+            "url": "https://tearsheet.co/banking/goldman-sachs-is-automating-parts-of-banking-while-trying-to-protect-the-human-judgment-banking-runs-on/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-10",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/03/pexels-nic-scrollstoppingphotos-6432056-scaled.jpg",
+            "insight": "골드만삭스는 앤트로픽의 클로드를 기반으로 거래·거래내역 정산, 고객 실사, 온보딩 업무에 자율 에이전트를 투입했고, CIO 마르코 아르젠티는 이를 '복잡하고 과정이 많은 업무에 드는 시간을 줄이기 위한 것'이라고 설명했다. 반면 마켓플레이스 부문장 크리스 처치먼은 사내 팟캐스트에서 주니어 트레이더가 선배와 문제를 함께 풀며 얻는 '암묵적·직관적 지식'을 AI가 대신하면서 사라질 위험을 경고했다. <b>자동화 대상이 되는 업무가 곧 신입이 판단력을 기르는 훈련장이라는 점이 은행의 핵심 고민으로 떠올랐다.</b>"
+          },
+          {
+            "title": "딜로이트, 2027년 미국 은행 '견고한 출발' 전망하며 AI는 ROI 증명 단계로",
+            "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-launches-2027-financial-services-industry-outlooks.html",
+            "source": "Deloitte",
+            "pubDate": "2026-11-12",
+            "image": "https://media.deloitte.com/is/image/deloitte/pr-universal-1920x880-promo-banner:1200-x-627",
+            "insight": "딜로이트가 2027년 금융서비스 산업 전망을 내며, 미국 은행권이 GDP 성장률 2.1% 전망에 힘입어 견고하게 출발할 것으로 봤다. 다만 높은 금리와 완만한 소비자 대출로 순이자이익 성장은 제한적일 것으로 예상했고, 토큰화 예금과 스테이블코인 등 새 금융 인프라가 자금 이동 방식을 바꿀 핵심 변수로 꼽혔다. <b>일부 은행이 소프트웨어 엔지니어링·KYC·이상거래 탐지에서 이미 AI 효과를 체감하고 있지만, 2027년 핵심 과제는 AI 투자수익률을 측정 가능한 수치로 증명하는 일이 될 것이라고 전망했다.</b>"
+          },
+          {
+            "title": "美 하원의원 워터스, 금융당국에 'AI 에이전트 무단 계정접근' 우선 대응 촉구",
+            "url": "https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-09",
+            "image": "https://imgproxy.divecdn.com/MMtGdZ69Qn9GrPw-LMJuh4wB8ayl5jSb17CYwc4sSWw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTM1OTY3Nzg5LmpwZw==.webp",
+            "insight": "하원 금융서비스위원회 민주당 간사 맥신 워터스 의원이 FSOC(금융안정감독위원회) 분기 회의를 앞두고 규제당국에 서한을 보내, AI 에이전트가 동의 없이 고객 계정에 접근하는 위험에 우선 대응하라고 요구했다. 서한은 마이크로소프트 플랫폼 이틀간 장애, JPMorgan 등 대형은행의 거래 지연·오류, 재무부 산하 FinCEN의 무단접근 조사를 구체적 사례로 들었다. <b>워터스 의원은 “이 시스템들이 안을 수 있는 위험에 대한 공개 분석이나 규제가 놀라울 정도로 부족하다”며, 12월 22일까지 기관별 대응 현황을 의회에 보고하라고 요구했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "애플, 결제 연체하면 아이폰 앱을 잠그는 '매니지드 파이낸싱' 시작",
+            "url": "https://www.macworld.com/article/3307667/apples-new-finance-plan-cripples-your-iphone-if-you-miss-a-payment.html",
+            "source": "Macworld",
+            "pubDate": "2026-12-07",
+            "image": "https://www.macworld.com/wp-content/uploads/2026/11/3258735-0-02409500-1794399706-iphone-duo-and-iphone-18-pro.jpg?quality=50&strip=all&w=1024",
+            "insight": "애플이 할부 결제 프로그램 '매니지드 파이낸싱'을 남아프리카공화국에서 먼저 시작했는데, 결제를 놓치면 대출기관이 앱 접근을 제한하는 '제한 모드'가 적용된다. 제한 모드에서는 앱 스토어·전화·메시지·설정·지갑 등 일부 기본 앱만 쓸 수 있고, 삭제할 수 없는 대출기관 전용 앱이 계약 기간 내내 깔려 있다. <b>아이폰 15 이상·iOS 27.2 이상에서 적용되며, 애플 고유의 '애플 업그레이드' 리스 프로그램에는 이 제한 모드가 쓰이지 않는다고 애플은 선을 그었다.</b>"
+          },
+          {
+            "title": "구글, 범용 커머스 프로토콜로 유튜브 광고에서 바로 결제까지 연결",
+            "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "구글이 쇼피파이·아마존·세일즈포스·마이크로소프트 등과 함께 만든 개방형 표준 UCP(Universal Commerce Protocol)를 업데이트해, 모바일과 TV의 유튜브 광고에서 구글페이로 몇 단계 만에 결제를 마칠 수 있게 했다. 중소상공인을 위해 빅커머스·페이팔·세일즈포스·쇼피파이·스트라이프·우커머스 연동도 추가했다. <b>다만 결제사 Adyen 집계에 따르면 블랙프라이데이·사이버먼데이 기간 AI 에이전트가 처리한 온라인 거래는 전체의 0.5%도 되지 않아, 상품 탐색은 AI에 맡기되 결제는 직접 하려는 소비자의 조심스러운 태도가 여전히 뚜렷했다.</b>"
+          },
+          {
+            "title": "보안연구자, '바이브 코딩'된 각국 이민시스템서 수백만 명 여권정보 노출 확인",
+            "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "보안연구자 이튼 즈베어가 나이지리아·에티오피아·피지·가나·스리랑카·잠비아의 이민·비자 시스템에서 로그인 화면 코드의 결함을 찾아내, 계정 없이도 비자 승인·거부와 여권 정보, 요주의 인물 목록에 접근할 수 있었다고 블랙햇 유럽 2026에서 발표했다. 노출 대상에는 오픈AI CEO 샘 올트먼의 여권(2023년 나이지리아 방문 당시 신청분)과 북한 국적자 1,200명분의 잠비아 비자 신청 기록도 포함됐다. <b>즈베어는 “국경 통제권을 손에 쥔 것과 같았다”며, “새로 하나의 바이브 코딩된 시스템만 나와도 다음 사고로 이어질 수 있다”고 경고했다.</b>"
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-11",
+    "dateLabel": "2026년 12월 11일 금요일",
+    "region": "국내",
+    "takeawayHtml": "수십억을 들인 AI 전환이 성과로 이어지지 못하는 사례가 속출하는 가운데, <b>정부는 AI 기반 사이버 위협 탐지를 국가전략에 담고 핀테크는 공공 지원 연계로 돌파구를 찾고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "\"AX에 수십억 썼는데 성과는 그대로\"…데이원컴퍼니가 밝힌 실패 원인과 해법",
+            "url": "https://zdnet.co.kr/view/?no=20261210182524",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-10",
+            "image": "https://image.zdnet.co.kr/2026/12/10/8ad3718340c564d4de159fd781119ac0.jpg",
+            "insight": "데이원컴퍼니가 'AX FAILURE CON'에서 공개한 사례에 따르면, 외부 업체에만 맡긴 온톨로지는 4월 이후 업데이트가 멈춰 있었고, 사내에서 실무자 주도로 만들어진 AI 에이전트 수백~수천 개는 방치되거나 중복되는 경우가 많았다. 데이원컴퍼니 자체 외국어 교육 서비스는 월 적자 1.5억 원 상태에서 5개월간 매일 점검해도 변화가 없었지만, 기획·개발명세 작성을 AI로 자동화하자 개발 인력이 13명에서 4명으로 줄면서도 배포 주기는 빨라졌다. <b>단기 ROI만 보고 접근하면 실패하기 쉽고, 경영진이 조직 전체의 업무 구조를 다시 설계해야 한다는 것이 핵심 결론이다.</b>"
+          },
+          {
+            "title": "정부, '국가 사이버안보 전략' 발표…AI 위협탐지 자동화 국가전략에 담아",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218309",
+            "source": "AI타임스",
+            "pubDate": "2026-12-10",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218309_222860_2923.png",
+            "insight": "국가안보실이 국정원·과기정통부·외교부·국방부 등과 합동으로 마련한 '국가 사이버안보 전략'은 위협 대응·기반시설 보호·생태계 역량·국제협력을 4대 목표로 제시했다. 이 가운데 AI 관련 전략으로 AI 기반 위협 탐지·분석·대응의 자동화, 국가 차원의 사이버보안 AI 모델 개발, AI 시스템 전 수명주기에 대한 보안 내재화가 명시됐다. <b>AI를 활용한 사이버 방어와 AI 자체의 보안을 함께 국가전략 차원에서 다루겠다고 밝힌 점이 특징이다.</b>"
+          },
+          {
+            "title": "이모션웨이브, 브라질 캐릭터·교육 기업과 생성형 AI 기술 실증 추진",
+            "url": "https://zdnet.co.kr/view/?no=20261210182018",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-10",
+            "image": "https://image.zdnet.co.kr/2026/12/10/8ad22724cff555d03a77662eb11435d2.png",
+            "insight": "이모션웨이브가 자체 AI 인프라 플랫폼 '에임플'을 기반으로 브라질 캐릭터 IP 기업 테사키, 교육 콘텐츠 기업 인피니툰과 생성형 AI 콘텐츠 제작·다국어 현지화·교육 서비스 고도화 실증(PoC)을 추진한다. 앞서 칠레 산티아고 K콘텐츠 행사에서 브라질 독립 미디어그룹 박스브라질과 전략적 업무협약을 맺으며 남미 진출의 발판을 마련했다. <b>국내 중소 AI 기업이 콘텐츠 현지화라는 구체적 과제를 들고 신흥시장에 직접 실증 사업을 거는 사례라는 점에서 눈에 띈다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "토스, 경력·포트폴리오 없이 과제 하나로 디자이너 뽑은 600개의 기록",
+            "url": "https://toss.tech/article/challenge2026",
+            "source": "토스 테크",
+            "pubDate": "2026-12-10",
+            "image": "https://static.toss.im/disposables/contents/2026-pd-challenge-cover-2.png",
+            "insight": "토스 디자인 챕터가 연 'Product Designer Challenge 2026'은 일정 조율 캘린더를 만들어 제출하는 단일 과제로 디자이너를 선발했고, 600개의 결과물 중 94%가 실제로 작동하는 웹사이트나 프로토타입이었다. AI로 먼저 과제를 풀어본 결과 모든 조건을 빠짐없이 보여주려다 정보가 과잉됐는데, 바로 이 지점에서 '무엇을 덜어낼지'를 판단하는 지원자의 해석 능력이 드러났다. <b>좋은 답과 아쉬운 답을 가른 것은 AI를 얼마나 잘 쓰느냐가 아니라 문제를 어떻게 정의했느냐였다는 것이 토스의 결론이다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "플러스엑스, '눈'이라는 이름에서 출발해 렌즈 굴절 효과를 입힌 '아이즈' 리브랜딩",
+            "url": "https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/",
+            "source": "디자인컴파스",
+            "pubDate": "2026-12-10",
+            "image": "https://designcompass.org/wp-content/uploads/2026/12/Eyes-in-Focus-1-web-thumbnail.jpg",
+            "insight": "플러스엑스가 패션·라이프스타일 매거진에서 출발한 브랜드 '아이즈'의 로고와 전용 서체, 앱 화면까지 새로 설계했다. 콘텐츠 카드와 탭에 유리 같은 투명 레이어를 얹어 뒤쪽 이미지가 굴절돼 비치게 했고, 기사를 읽을 때는 흐림 효과가 차례로 풀리며 현재 문단에 초점을 맞추는 인터랙션을 넣었다. <b>한글·영문을 함께 설계한 전용 서체 '아이즈 산스'를 앱·웹·인쇄물에 모두 동일하게 적용해, 매체가 달라져도 같은 브랜드 경험을 유지하도록 했다.</b>"
+          },
+          {
+            "title": "서울시·팬톤·이케아가 고른 2027년 컬러, 키워드는 '회복'과 '취향'",
+            "url": "https://design.co.kr/article/184693/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-10",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/10102309/20261210012308-Pantone_Aqua_Splash_Hero_1200x628.jpg",
+            "insight": "서울시는 시민 2,321명 조사에서 잠들기 전 스마트폰을 본다는 응답이 88%, 디지털 피로 언급량이 전년 대비 124% 늘어난 점을 근거로 '따뜻한 연결'을 뜻하는 색 '블룸레드'를 올해의 색으로 정했다. 팬톤은 바닷물을 닮은 청록색 '아쿠아 스플래시'를 변화 대응력의 상징으로 제시했고, 이케아는 보랏빛 '와일드 피그'와 함께 '컴포트맥싱' 등 네 가지 주거 트렌드를 발표했다. <b>세 기관 모두 거창한 담론보다 디지털 피로를 줄이고 개인의 취향을 존중하는 흐름에서 색을 끌어왔다는 공통점이 있다.</b>"
+          },
+          {
+            "title": "개발자 1명이 만든 오픈소스 노드형 프로토타이핑 툴 '탱고', AI 에이전트와 함께 쓴다",
+            "url": "https://designcompass.org/2026/12/09/tango-node-based-interface-design/",
+            "source": "디자인컴파스",
+            "pubDate": "2026-12-09",
+            "image": "https://designcompass.org/wp-content/uploads/2026/12/Tango-Web-Poster.jpg",
+            "insight": "애덤 프레슨이 공개한 맥용 오픈소스 도구 '탱고'는 카드·버튼·애니메이션 같은 동작을 '패치' 단위로 나눠 선으로 연결하는 방식으로 인터페이스를 프로토타이핑한다. 말로 변경을 요청해 AI 에이전트와 여러 시안을 만들고 캔버스에서 직접 다듬을 수 있으며, 클로드 코드·코덱스와 MCP로 연동해 실행 중인 프로토타입을 바로 테스트할 수 있다. <b>아이폰 실기기와 맥을 연결하면 수정 내용이 실시간으로 반영돼, 화면 동작을 코드 없이도 실제 기기에서 바로 확인할 수 있다는 점이 특징이다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "자본시장연구원, 스테이블코인 기반 토큰증권 결제의 '사전 유동성' 문제 짚어",
+            "url": "https://www.kcmi.re.kr/publications/pub_detail_view?syear=2026&zcd=002001016&zno=1950&cno=6893",
+            "source": "자본시장연구원",
+            "pubDate": "2026-11-30",
+            "image": "https://www.kcmi.re.kr/kcmifile/CapitalMarketFocus/1950/webzinepic_1950.jpg",
+            "insight": "자본시장연구원은 해외 토큰증권이 스테이블코인으로 상환될 때, 블록체인 결제는 중앙은행의 최종 유동성 지원이 없는 단일 계층 구조라 발행사가 상환액만큼 스테이블코인을 미리 확보해야 즉시 결제가 가능하다고 짚었다. 2025년 3월 Circle의 유동성 공급이 23시간 제한되면서 BUIDL 상품의 즉시 상환에 차질이 생긴 사례를 구체적 위험으로 제시했다. <b>보고서는 발행사에 예비 유동성 이중화를, 당국에는 공급 경로·버퍼 규모에 대한 공시 기준과 점검 체계 마련을 제언했다.</b>"
+          },
+          {
+            "title": "핀테크 5개사, 서민금융진흥원과 손잡고 공공지원 전달 창구로",
+            "url": "https://www.fnnews.com/news/202612101050541086",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-10",
+            "image": "https://image.fnnews.com/resource/media/image/2026/12/10/202612101051035466_e.jpg",
+            "insight": "토스·네이버페이·카카오뱅크·카카오페이·핀다 등 핀테크 5개사가 서민금융진흥원과 '비금융서비스 협력 활성화' 업무협약을 맺고, 민간 플랫폼을 정책서민금융·고용·복지 지원제도의 전달 창구로 넓히기로 했다. 토스는 휴면예금 통합 조회·신청 서비스로 올해 6월부터 11월까지 약 6개월간 33억 3천만 원을 이용자에게 돌려줬고, 50만 원 이하는 토스페이머니로 즉시 지급하는 방식도 도입했다. <b>정보 격차와 복잡한 절차 때문에 지원을 놓치던 금융취약계층에게 민간 앱이 공공 전달 채널 역할을 하는 구조로 확장되고 있다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "컬리, 내부 평가 3.2조원으로 넥스트키친 완전자회사 편입",
+            "url": "https://outstanding.kr/nextkitchen20261210/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-10",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/12/kurly-next-kitchen-600x315.png",
+            "insight": "컬리가 간편식 자회사 넥스트키친의 잔여 지분 53.6%를 주식교환으로 확보해 완전자회사로 편입했으며, 이 과정에서 컬리 주식을 주당 7만 4천 원으로 평가해 전체 기업가치를 약 3조 2,103억 원으로 산정했다. 이는 외부 투자자의 신규 자금 유입으로 매겨진 시장가가 아니라 합병 비율 산정을 위한 내부 평가로, 과거 네이버 투자 당시 1조원대였던 기업가치와 비교해도 해석에 주의가 필요하다. <b>컬리는 이번 편입으로 간편식 기획부터 유통까지 한 조직 안에서 통합해, 상품마케팅총괄(CCO)을 새 대표로 앉히며 사업 내재화에 속도를 낸다.</b>"
+          },
+          {
+            "title": "같은 축산물 유통인데 정육각은 파산, 미트박스는 흑자…갈림길은 B2C와 B2B",
+            "url": "https://outstanding.kr/meatboxglobal20261209/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-09",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/12/IMAGE-1.jpg",
+            "insight": "소비자 대상(B2C) 정육 커머스로 몸을 키우던 정육각은 2022년 초록마을을 900억 원에 인수하는 등 외형 확장에 나섰지만 2021~2023년 누적 영업손실이 828억 원에 달했고, 결국 올해 10월 서울회생법원에서 파산 선고를 받았다. 반면 사업자 대상(B2B) 축산물 유통 플랫폼 미트박스글로벌은 2026년 상반기 매출 797억 원(전년 대비 33% 증가)에 영업이익 24억 6천만 원을 기록하며 흑자 기조를 이어갔다. <b>소비자 커머스 모델의 재고·고정비 부담과, 산업 공급망을 디지털화하는 플랫폼 모델의 구조적 차이가 두 회사의 운명을 갈랐다는 평가다.</b>"
+          },
+          {
+            "title": "네이버, AI 쇼핑 시대 대비해 물류에 1조원…2030년 전국 당일배송 목표",
+            "url": "https://byline.network/2026/12/10_naver/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "네이버가 2030년까지 물류센터 임대·설비에 1조 원을 투입해 2만~3만 평 규모의 대형 풀필먼트센터 10여 곳을 확보하고, 2027년 말 서울 인근 첫 센터를 가동해 서울 전역 당일배송을 시작한다. 센터 운영과 배송은 파트너사가 맡고 네이버는 창고관리시스템(WMS)·창고실행시스템(WES)을 직접 개발해 자동화·로봇·AI 도입의 제어권을 확보하는 구조다. <b>AI가 상품을 추천하고 구매까지 돕더라도 빠른 배송이 뒷받침되지 않으면 좋은 경험으로 이어지기 어렵다는 판단이 투자의 핵심 배경이다.</b>"
+          }
+        ]
+      }
+    ]
+  }
+}
