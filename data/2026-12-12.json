@@ -1,0 +1,286 @@
+{
+  "intl": {
+    "date": "2026-12-12",
+    "dateLabel": "2026년 12월 12일 토요일",
+    "region": "해외",
+    "takeawayHtml": "엔비디아가 클라우드 사업자의 칩 소유권을 직접 쥐는 쪽으로 정책을 바꾸는 사이, <b>모질라는 AI 에이전트로 3주 만에 파이어폭스 버그 146건을 찾아내며 보안 작업의 속도 자체가 달라지고 있음을 보여줬다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "모질라, 오픈AI 'GPT-6 사이버'로 파이어폭스 버그 146건 찾아내",
+            "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+            "source": "OpenAI",
+            "pubDate": "2026-12-11",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+            "insight": "모질라가 오픈AI의 에이전트형 보안 모델 GPT-6 사이버를 약 3주간 테스트해 파이어폭스 버그 146건을 발견했고, 이 중 17건은 심각도가 높은 취약점이었다. 에이전트가 코드를 점검하고 퍼징 도구로 취약점을 검증해 재현 가능한 테스트 케이스와 패치안을 만들면 엔지니어가 최종 검토를 맡는 방식으로, <b>모질라의 보안 프로그램은 2026년 한 해 동안 2025년보다 약 8배 많은 버그를 찾아 수정했다</b>. 모질라의 브라이언 그린스트리드는 \"고치는 취약점 하나하나가 사용자를 더 안전하게 만든다\"고 말했다."
+          },
+          {
+            "title": "젠슨 황, 엔비디아 칩 밀반출 막을 '소유권 유지' 모델 공개",
+            "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "엔비디아가 클라우드 사업자에게 부품이 아닌 완성된 컴퓨터 시스템을 공급하고 소유권은 계속 보유하는 '엔드투엔드 컴플라이언스' 모델을 도입하기로 했다. 클라우드 사업자는 최종 사용자를 모두 엔비디아에 공개하고 필요 시 미 상무부 라이선스를 받아야 하며, <b>젠슨 황 CEO는 이 조치가 있었다면 Megaspeed를 통한 칩 전용을 막을 수 있었을 것이라고 말했다</b>. 다만 상원의원 마크 워너는 황 CEO가 칩 전용 사실을 얼마나 알고 있었는지 의문을 제기하며 내년 1월 재청문을 예고했다."
+          },
+          {
+            "title": "스페이스X 출신들이 만든 히트펌프 스타트업, 데이터센터 냉각으로 3억 2000만 달러 유치",
+            "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-12",
+            "image": null,
+            "insight": "데이터센터 냉각 시장으로 방향을 튼 스타트업 카만 인더스트리스가 시리즈 B에서 3억 2000만 달러를 조달해 기업가치 16억 달러를 인정받았다. <b>이 회사의 열처리장치(HPU)는 10메가와트의 열을 옮기면서 기존 칠러 5대를 대체할 수 있고, 전력 소비는 10%, 설치 공간은 80% 더 적다</b>. 물 대신 이산화탄소를 냉매로 쓰는 이 장치는 로스앤젤레스 인근 공장에서 2027년 여름 첫 상업 생산을 시작할 계획이다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "제품을 보려면 사용자를 관찰하라",
+            "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+            "source": "Sidebar",
+            "pubDate": "2026-12-11",
+            "image": "https://jan.miksovsky.com/previews/2026/11-23-observing-users.png",
+            "insight": "저자는 제품을 개선하려면 실제 사용자가 제품을 쓰는 모습을 직접 지켜봐야 한다고 말한다. <b>사용자를 관찰하는 일은 불편하고 자존심이 상할 수 있지만, 소규모로도 충분히 시도할 수 있으며 이는 사용자가 아니라 제품을 테스트하는 것</b>이라고 강조한다. 문제를 발견하는 것을 두려워하는 태도가 결국 나쁜 제품으로 이어진다고 그는 지적한다."
+          },
+          {
+            "title": "AI 평가에 디자이너의 인간 중심적 시각이 필요한 이유",
+            "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+            "source": "Sidebar",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "사용자를 가장 잘 아는 디자이너가 AI 시스템의 신뢰성을 평가하는 작업에도 목소리를 낼 수 있어야 한다는 주장이 나왔다. <b>디자이너가 쌓아온 인간 중심적 관점이 AI 평가 기준을 세우는 데 기여할 수 있다</b>는 것이 이 글의 핵심이다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "플랫 디자인을 넘어 인터랙티브 경험으로",
+            "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+            "source": "Smashing Magazine",
+            "pubDate": "2026-12-11",
+            "image": "https://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+            "insight": "이 글은 스큐어모피즘과 플랫 디자인, 뉴모피즘, 글래스모피즘을 거쳐 애플의 리퀴드 글래스로 이어지는 UI 디자인 흐름을 정리한다. <b>2019년 피자헛 앱이 기기를 기울여 토핑을 추가하는 기능을 넣었다가 사용자 혼란을 겪었고, 뉴모피즘은 낮은 대비로 접근성 문제가 지적된 사례</b>가 제시된다. 저자는 어떤 스타일이 절대적으로 우월하다고 보지 않으며, 트렌드보다 상호작용성과 접근성, 명확성, 성능을 우선해야 한다고 강조한다."
+          },
+          {
+            "title": "'적당히 좋은' 디자인은 공짜, 훌륭한 디자인은 더 비싸진다",
+            "url": "https://www.fastcompany.com/91655227/good-enough-design-is-free-now-great-design-is-worth-more-than-ever",
+            "source": "Fast Company",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "창업자가 오후 한나절이면 AI로 제품 UI를 뽑아낼 수 있는 시대, <b>'그럼 왜 디자이너가 필요한가'라는 질문이 자연스럽게 나온다</b>. 저자는 디자인이 기술 변화 때마다 '죽음'을 선고받았지만 그때마다 살아남았다는 점을 짚으며 이번 흐름을 되짚는다."
+          },
+          {
+            "title": "제품 디자이너를 위한 나노 바나나 3",
+            "url": "https://uxplanet.org/nano-banana-3-for-product-designers-a50332d9f43a",
+            "source": "UX Planet",
+            "pubDate": "2026-12-09",
+            "image": null,
+            "insight": "구글이 2026년 12월 8일 이미지 생성 모델 나노 바나나 3를 출시했다. <b>그동안 나온 나노 바나나 업그레이드 가운데 제품 디자이너에게 가장 유용한 버전이라는 평가</b>가 나온다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "구독 해지에 화면 15번... 로켓머니, FTC와 2750만 달러 합의",
+            "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "로켓머니(옛 트루빌)가 FTC와 플로리다·메릴랜드·노스캐롤라이나·펜실베이니아·유타 등 5개 주의 소송을 해결하기 위해 2750만 달러를 지불하기로 합의했다. 회사는 구독 해지로 연간 700달러 이상을 절약할 수 있다고 광고했지만 내부 데이터는 실제 절감액이 훨씬 적거나 거의 없었음을 보여줬고, <b>프리미엄 구독 해지 절차는 최대 15개 화면을 거쳐야 할 만큼 복잡했다</b>. 이 합의는 아직 법원 승인을 기다리고 있다."
+          },
+          {
+            "title": "은행·보험사의 에이전트 AI, '만들까 살까'보다 중요한 질문",
+            "url": "https://tearsheet.co/ai-innovation/build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-09",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/04/milad-fakurian-58Z17lnVS4U-unsplash-scaled.jpg",
+            "insight": "은행과 보험사의 AI 에이전트 도입 논의가 '직접 구축할지 구매할지'에 쏠려 있지만, 저자는 에이전트 운영 후 누가 책임지고 정책을 바꿀 것인지가 더 중요한 문제라고 주장한다. 모든 정책 변경을 IT 티켓으로 처리하면 대응이 수주~수개월 늦어지므로 대출 한도 같은 고유 정책은 자체 설계하고 거버넌스·테스트는 공유 인프라를 쓰라고 제안하며, <b>맥킨지는 AI 토큰 비용이 은행 인건비의 20%에 이를 수 있다고 전망했다</b>."
+          },
+          {
+            "title": "\"은행이 지연으로 돈 번다\"... N3XT가 내놓은 예금 토큰",
+            "url": "https://tearsheet.co/podcasts/n3xts-scott-shay-payments-are-broken-because-the-banks-like-it-broken/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-09",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/12/Tearsheet-N3XT.png",
+            "insight": "N3XT 창업자 스콧 셰이는 현재 결제 시스템이 은행이 지연으로 이익을 얻는 구조라 '고장 나 있다'고 주장한다. N3XT는 모든 예금을 현금이나 단기 국채로만 보유하는 완전준비금 은행으로 이더리움 기반 예금 토큰을 운영하는데, <b>미국 은행의 약 3분의 2가 기업 고객용 토큰화 예금을 제공하거나 개발 중이라는 American Banker 조사 결과</b>를 근거로 대형 은행도 결국 예금 토큰으로 옮겨갈 것이라 전망했다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "스레드, 인스타그램 '친한 친구'와 비슷한 비공개 공유 기능 도입",
+            "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-12",
+            "image": null,
+            "insight": "메타가 스레드에 인스타그램의 '친한 친구'와 비슷한 '스레드 프렌즈' 기능을 추가했다. <b>이 기능으로 쓴 게시물은 최대 50명까지 추가할 수 있는 친구 목록의 사용자만 볼 수 있으며, 초록색 별 표시로 친구 전용 게시물임을 나타낸다</b>. 메타는 이를 암호화된 다이렉트 메시지와는 다른, 공개 범위를 좁힌 비공개 기능으로 설명했다."
+          },
+          {
+            "title": "넷플릭스, 다음 두 번의 남자 월드컵 중계권에 최대 40억 달러 베팅",
+            "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+            "source": "The Verge",
+            "pubDate": "2026-12-12",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308381214.jpg?quality=90&strip=all&crop=0%2C12.686294697949%2C100%2C74.627410604102&w=1200",
+            "insight": "넷플릭스가 폭스, 아마존 등 경쟁자를 제치고 앞으로 열릴 두 번의 FIFA 남자 월드컵 중계권을 가져갔다고 블룸버그가 보도했다. <b>계약 규모는 35억~40억 달러 사이로 알려졌다</b>."
+          },
+          {
+            "title": "런레이어, 아이코닉 주도 투자에서 9000만 달러 유치...사티아 나델라도 참여",
+            "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "AI 에이전트 보안 스타트업 런레이어가 아이코닉이 주도한 시리즈 B에서 9000만 달러를 유치해 기업가치 8억 5000만 달러를 인정받았다. <b>AI 에이전트가 앱과 데이터에 접근하는 통로인 MCP 서버에 보안·거버넌스 계층을 더해 에이전트별 신원 부여, 권한 제한, 행동 기록, 임의로 설치된 '섀도 에이전트' 탐지 기능을 제공</b>한다. 이번 투자에는 사티아 나델라와 무스타파 술레이만 등 마이크로소프트 출신 엔젤 투자자도 참여했으며, 누적 투자금은 1억 3200만 달러다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-12",
+    "dateLabel": "2026년 12월 12일 토요일",
+    "region": "국내",
+    "takeawayHtml": "네이버가 개인형 AI 에이전트 '버드'를 다음 주 출시하기로 한 가운데, <b>메타의 '뮤즈'는 국내 출시 첫날 일간 사용자 27만 명을 모아 선두 '피클'을 바짝 뒤쫓았다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "네이버 AI 에이전트 이름은 '버드'...이르면 다음 주 출격",
+            "url": "https://www.etnews.com/20261211000326",
+            "source": "전자신문",
+            "pubDate": "2026-12-11",
+            "image": "https://img.etnews.com/news/article/2026/06/17/news-p.v1.20260617.4a821368f7044b54a772d273117c832a_P1.jpg",
+            "insight": "네이버가 연내 출시할 개인형 AI 에이전트의 이름을 '버드'로 확정하고 이르면 다음 주 정식 출시한다. <b>버드는 검색과 별도 앱으로 나와 쇼핑·플레이스·예약·지도·페이 등 네이버 서비스와 API로 연동하고, 컴퓨터 사용형 에이전트(CUA) 기술로 외부 작업은 격리된 브라우저에서 수행한다</b>. 이미 '피클', '닷츠', '뮤즈' 등이 출시된 가운데 '모두의 AI' 서비스 3종도 15일 공개될 예정이다."
+          },
+          {
+            "title": "메타 뮤즈, 국내 출시 하루 만에 피클 맹추격...27만 일간 사용자 확보",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
+            "source": "AI타임스",
+            "pubDate": "2026-12-12",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218360_222926_5613.jpg",
+            "insight": "메타의 AI 에이전트 앱 '뮤즈'가 10일 국내 정식 출시 첫날 일간 사용자 27만 명, 설치자 40만 명을 기록했다. <b>같은 날 선두 '피클'의 일간 사용자는 98만 명으로, 뮤즈는 출시 첫날부터 피클의 30%에 가까운 사용자를 확보했다</b>. 이 수치는 와이즈앱·리테일의 표본 조사에 기반한 비공식 추정치다."
+          },
+          {
+            "title": "대우건설, 모듈러 데이터센터 사업으로 보폭 확장",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218357",
+            "source": "AI타임스",
+            "pubDate": "2026-12-12",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218357_222922_4959.jpeg",
+            "insight": "대우건설이 데이터센터 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 업무협약을 맺고 표준모델과 전력·냉각 모듈을 공동 개발하기로 했다. <b>대우건설은 이미 40MW급 엠피리온 디지털 AI 캠퍼스를 준공했고 최대 60MW 규모의 장성 파인데이터센터에도 참여하는 등, 올해 1월 총 500MW 규모 AIDC 구축 협약을 맺으며 개발사업자로 영역을 넓혀왔다</b>."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "if(kakao)26 발표를 숏츠로 자동 제작하며 배운 AI 편집과 검토의 경계",
+            "url": "https://tech.kakao.com/posts/852",
+            "source": "카카오 테크",
+            "pubDate": "2026-12-09",
+            "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F59f7663401a200001.png",
+            "insight": "카카오는 if(kakao)26 기술 발표를 숏츠로 자동 제작하는 도구를 만들면서 구간 선택과 화면 생성 기능에 검토·수정, 원본 추적, 업로드 확인 절차를 덧붙였다. <b>AI가 자동으로 만든 결과물이라도 사람이 확인하고 고칠 수 있는 단계를 설계에 포함시킨 것</b>이 이 글이 전하는 핵심이다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "젠틀몬스터와 삼성전자, 구글이 그려가는 아이웨어의 미래",
+            "url": "https://blog.naver.com/designpress2016/224512352411?fromRss=true&trackingCode=rss",
+            "source": "디자인프레스",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "스마트폰 시장의 성장이 둔화되자 기업들이 웨어러블 기기로 눈을 돌리고 있다. 몸에 가까이 착용하는 기기일수록 사용자 데이터를 실시간으로 모아 개인화된 서비스로 이어갈 수 있기 때문이다. <b>이런 흐름 속에서 젠틀몬스터와 삼성전자, 구글이 각각 스마트 아이웨어 시장에 뛰어들며 패션과 기술의 경계를 허물고 있다</b>."
+          },
+          {
+            "title": "유물의 두 번째 생, 지역 국립박물관 뮷즈프로젝트",
+            "url": "https://design.co.kr/article/184735/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-11",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/10174309/20261210084308-20261210_084308.jpg",
+            "insight": "국립박물관문화재단이 지난 9월 전국 13개 지역 국립박물관의 대표 소장품을 바탕으로 총 100종의 문화상품을 개발한 '지역유산 컬렉션'을 선보였다. 국립중앙박물관 유물에 집중됐던 뮷즈의 인기를 지역 유물로 넓히려는 시도로, <b>카바라이프는 25명의 공예가와 협업해 69종의 공예 상품을 개발했다</b>."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "\"환전 수수료 0원, 지갑 열렸다\"...인터넷은행 외화예금의 경쟁력",
+            "url": "https://www.fnnews.com/news/202612101533502078",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-11",
+            "image": "https://image.fnnews.com/resource/media/image/2026/11/17/202611170952571666_e.jpg",
+            "insight": "토스뱅크와 카카오뱅크의 외화예수금이 올해 9월 말 13억 2000만 달러로 1년 전보다 163%(약 2.6배) 늘었다. <b>증가액의 약 90%는 토스뱅크에서 발생했으며, 해외 카드 사용액이 역대 최대를 기록하면서 은행들은 외화통장에 해외결제·송금·달러 적립 기능을 더해 고객 확보 경쟁을 벌이고 있다</b>. 케이뱅크는 아직 외화예금 상품을 취급하지 않는다."
+          },
+          {
+            "title": "매도한 날 바로 매수...농협은행, 퇴직연금 ETF 매매서비스 강화",
+            "url": "https://www.fnnews.com/news/202612111055135968",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-11",
+            "image": "https://image.fnnews.com/resource/media/image/2026/04/15/202604151050452272_e.jpg",
+            "insight": "NH농협은행이 퇴직연금 계좌에서 ETF를 판 당일에 다른 ETF를 바로 살 수 있는 당일매매 서비스를 도입했다. 기존에는 매도 대금 정산이 끝나야 재투자가 가능했지만, <b>이제 개인형퇴직연금(IRP) 가입자는 당일 입금한 돈으로 ETF·정기예금·펀드 등을 즉시 매수할 수 있다</b>. 은행은 연말까지 ETF 상품 수를 올해 초 156종에서 300종으로 늘릴 계획이다."
+          },
+          {
+            "title": "두 달 새 60억원 털린 중소 금융사...AI가 해킹 문턱 낮췄나",
+            "url": "https://byline.network/2026/12/1210-8/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "지난 9월 말부터 중소 금융회사 40곳에서 47건의 침해사고가 신고됐고, 이 중 8건에서 관리자 계정이 탈취돼 총 60억원이 무단 이체됐다. <b>피해 금액은 이나인페이 25억원, 줌펀드 3억 3000만원, 페이허브 2억원 등으로, 현재까지 회수된 금액은 없다</b>. 금융당국은 AI가 여러 기업의 취약점을 빠르게 찾아내면서 보안 인력이 부족한 중소 금융사가 공격에 더 쉽게 노출됐을 가능성을 보고 IP 접속 제한, 관리자 이중인증 도입 등 보안 기준을 강화하기로 했다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "틱톡샵, 내년 3월 한국 출시...영상 보다 앱 안에서 바로 구매",
+            "url": "https://platum.kr/archives/300752",
+            "source": "플래텀",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "틱톡의 쇼핑 서비스 '틱톡샵'이 내년 3월 한국에 정식 출시된다. <b>국내 이용자가 틱톡 영상에서 본 상품을 앱을 벗어나지 않고 바로 살 수 있게 되며</b>, 입점 조건과 수수료, 결제·배송 방식 등 운영 세부 사항은 내년에 따로 발표된다."
+          },
+          {
+            "title": "AI 비서 전화 받은 쪽 피해 38%, 그중 64%는 이용자 지시대로 일하다 발생",
+            "url": "https://platum.kr/archives/300784",
+            "source": "플래텀",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "스타트업 티냅스가 국내 상용 AI 비서 앱 3종으로 모의 통화 실험을 한 결과, 평가 사례 96건 가운데 36건(38%)에서 전화를 받은 상대방이 피해를 봤다. <b>이 중 23건(64%)은 이용자가 맡긴 범위를 벗어나지 않은 통화에서 발생한 피해였다</b>."
+          },
+          {
+            "title": "한국어 자료에 갇힌 성장 지표...해외 투자자 레이더에서 빠지는 한국 스타트업",
+            "url": "https://platum.kr/archives/300830",
+            "source": "플래텀",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "올해 1~9월 투자를 유치한 한국 스타트업 중 글로벌 투자 데이터베이스 크런치베이스에 등록된 곳은 29.1%에 불과하다. <b>크런치베이스 리서치·인사이트 총괄은 한국어로만 공개된 성장 지표가 해외 투자자의 레이더에서 한국 스타트업을 빠지게 만드는 원인이라고 지적했다</b>."
+          }
+        ]
+      }
+    ]
+  }
+}
