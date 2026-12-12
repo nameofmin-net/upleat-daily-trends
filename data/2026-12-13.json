@@ -1,0 +1,268 @@
+{
+  "intl": {
+    "date": "2026-12-13",
+    "dateLabel": "2026년 12월 13일 일요일",
+    "region": "해외",
+    "takeawayHtml": "<b>AI 모델은 하루가 다르게 발전하지만, 안전과 윤리를 둘러싼 내부자들의 경고와 규제 압박도 그만큼 커지고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "OpenAI, 음성·영상 네이티브로 이해하는 신형 'GPT-6.3 아스트라' 공개",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "source": "The Verge",
+            "pubDate": "2026-12-12",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+            "insight": "OpenAI가 새로운 플래그십 모델 'GPT-6.3 아스트라'를 공개했다. 회사 측은 이 모델이 <b>오디오와 영상을 별도의 변환 도구 없이 처음으로 직접 이해할 수 있다</b>고 설명했다."
+          },
+          {
+            "title": "전직 OpenAI·Anthropic 안전팀 직원들, 입법으로 옛 고용주 견제 나서",
+            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-13",
+            "image": null,
+            "insight": "전직 Anthropic 직원 개빈 와인버그와 전직 OpenAI 안전 연구원 재스민 왕이 비영리단체 Encode에 합류해, 최첨단 AI의 컴퓨팅 자원을 제한하고 모델 가중치 변경 후 대기 기간을 두도록 하는 캘리포니아 SB 27 법안을 공동 발의했다. 와인버그는 <b>\"Anthropic은 재귀적 자기 개선을 향해 명백하고 의도적으로 경쟁하고 있다\"</b>고 비판했으며, OpenAI는 리더십이 안전을 이유로 모델 학습을 두 차례 중단한 바 있다고 반박했다."
+          },
+          {
+            "title": "구글 엔지니어, 'AI 개발의 무모한 속도'에 반발하며 14년 만에 사직",
+            "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "구글에서 14년간 일한 엔지니어 제프 클링너가 공개적으로 사직하며 <b>\"회사가 자율 무기용 AI를 개발하지 않겠다던 약속을 어겼다\"</b>고 밝혔다. 그는 구글이 2025년 AI 원칙에서 무기 개발 금지 조항을 삭제하고 올해 펜타곤에 AI를 공급하는 계약을 맺은 점을 지적하며, 내부 AI 안전 모임도 실질적 변화를 만들지 못했다고 덧붙였다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "AI 시대 UX: 6가지 핵심 역량으로 시작하기",
+            "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+            "source": "NN/g",
+            "pubDate": "2026-12-12",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Ai-for-UX_Social.png",
+            "insight": "닐슨노먼그룹은 생성형 AI를 UX 업무의 대체재가 아니라 역량을 보조하는 도구로 봐야 한다고 강조한다. <b>환각과 편향을 경계하며 사람의 판단력을 유지하고, 작은 과제부터 적용해볼 것</b>을 권하며, 맥락을 충분히 제공하고 여러 안을 요청해 반복 수정하는 프롬프트 활용법을 제시한다."
+          },
+          {
+            "title": "비행기는 최악의 상황에 견디도록 설계된다. 당신의 제품은 왜 그렇지 않은가",
+            "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc",
+            "source": "UX Collective",
+            "pubDate": "2026-12-12",
+            "image": null,
+            "insight": "항공 산업은 실패를 가정하고 시스템을 설계하지만 대부분의 디지털 제품은 그렇지 않다. <b>최악의 상황에서도 견디도록 설계된 비행기처럼, 제품도 실패를 전제로 설계해야 한다</b>는 것이 이 글의 제안이다."
+          },
+          {
+            "title": "AI가 만든 엉성한 결과물에도 책임질 사람이 있다",
+            "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058",
+            "source": "UX Collective",
+            "pubDate": "2026-12-10",
+            "image": null,
+            "insight": "AI를 활용한 작업물의 품질이 떨어졌을 때 그 책임을 도구(AI)에 돌릴 수 있는지를 묻는 글이다. <b>결과물이 조잡하다면 그것을 만든 주체는 AI가 아니라 그것을 사용한 사람이라는 점</b>을 짚는다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "어도비와 캔바의 미래가 걱정되는 이유",
+            "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-12",
+            "image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg",
+            "insight": "어도비와 캔바가 챗GPT·클로드·코파일럿 같은 AI 플랫폼에 자사 도구를 연결하고 있다. 코파일럿 연동에서는 배경 변경을 요청하면 AI가 작업을 수행하고 포토샵 방식의 슬라이더로 세부 조정까지 가능해 <b>사용자가 포토샵을 직접 열 필요조차 없어진다</b>. 필자는 이런 흐름이 이어지면 결국 어도비·캔바 같은 도구 자체가 필요 없어질 수 있다고 우려한다."
+          },
+          {
+            "title": "2026년은 왜 이렇게 실망스러운 리브랜딩의 해였나",
+            "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-12",
+            "image": "https://cdn.mos.cms.futurecdn.net/d8sLYvwjiYDkdYwhuycBq9-1920-80.jpg",
+            "insight": "이 기사는 2026년이 브랜드 디자인 측면에서 유난히 조용했던 한 해라고 진단한다. 인스타그램, KFC, 애플 뮤직 정도가 좋은 결과물을 낸 사례로 거론되지만, <b>전반적으로 과감한 리브랜딩 시도 자체가 눈에 띄게 줄었다</b>는 것이 핵심 진단이다."
+          },
+          {
+            "title": "2027년은 많은 이들이 직업을 바꿔야 할 해가 될 수 있다",
+            "url": "https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-12",
+            "image": "https://cdn.mos.cms.futurecdn.net/XEaYgwQExu2himgMi4Diz5-1221-80.jpg",
+            "insight": "이 기사는 AI가 빠르게 발전하면서 2027년에는 많은 창작자가 직업이나 역할을 바꿔야 할 수도 있다고 주장한다. 필자 톰 메이는 <b>\"AI는 매일 나아진다. 당신도 그래야 한다\"</b>는 메시지를 통해, 도구가 발전하는 만큼 창작자도 기술을 꾸준히 갈고닦아야 한다고 강조한다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "씨티·앨리·찰스 슈왑은 AI 투자에서 어떻게 가치를 얻고 있나",
+            "url": "https://www.bankingdive.com/news/citi-ally-charles-schwab-gain-value-ai-investments/877063/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-11",
+            "image": "https://imgproxy.divecdn.com/BV7tWC7jxCUD3pJWjAcLkN5v0fa3oImEYg17CitbTzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzk3Ml9IWVlwNjE3LmpwZw==.webp",
+            "insight": "액센츄어 조사에 따르면 은행 리더 중 AI에서 광범위하고 지속적인 가치를 얻고 있다고 답한 비율은 20%에 그친다. 그중 앨리는 <b>엔지니어링 팀 전원에게 에이전트형 코딩 도구를 제공</b>하며 10%가 아닌 10배 개선을 노리고, 찰스 슈왑은 AI 비서 '찰리(Charley)'를 출시하며 고객 신뢰를 최우선으로 두고 있다."
+          },
+          {
+            "title": "BNPL 기업 어펌, FDIC 은행 설립 인가 획득",
+            "url": "https://www.bankingdive.com/news/affirm-fdic-bank-charter-approval-nevada/877102/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-12",
+            "image": "https://imgproxy.divecdn.com/GeY07W5Uwtm9_I51bhIT-IbH1MGZg3sE46uoyJRSfL4/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjgxMTc4MTg2LmpwZw==.webp",
+            "insight": "FDIC가 후불결제(BNPL) 기업 어펌의 예금보험 신청을 승인해, 어펌이 직접 예금을 받고 대출을 실행하는 자회사 은행을 설립할 길이 열렸다. <b>최소 레버리지 비율 15% 유지 등 조건이 붙었고 승인은 12개월 내 만료</b>되며, 네바다주 인가가 남은 가운데 2027년 중반 개점을 목표로 한다."
+          },
+          {
+            "title": "FDIC, 예산·인력 줄이면서 스테이블코인 규정은 최종 확정",
+            "url": "https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-12",
+            "image": "https://imgproxy.divecdn.com/PtXZANO7rUFHDraQBA_2LMq1qcIty2eXdu2hY6-_Im8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90cmF2aXNfaGlsbC5qcGc=.webp",
+            "insight": "FDIC가 스테이블코인 발행사 규정을 최종 확정했다. <b>발행사는 핵심 발행·상환 업무로 제한되고 보유자에게 이자나 수익을 지급하는 것이 금지되며, 준비금은 발행 잔액의 100%를 보유</b>해야 한다. 이 규정은 내년 1월 18일부터 시행되며, FDIC는 같은 시기 대형 은행 감독 기능 통합 등으로 예산 5%·인력 243명을 줄인다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "앤트로픽 공동창업자, 미국 아이들에게 회사 지분을 나눠준다",
+            "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-12",
+            "image": null,
+            "insight": "앤트로픽 공동창업자 톰 브라운과 아내 미셸이 개인 보유 지분 일부를 2022~2026년 출생 미국 아동 약 2000만 명에게 '트럼프 계좌'를 통해 나눠주기로 했다. <b>이 선물은 발표 시점 주가 기준 약 24억 달러로, 브라운이 상장 후 보유한 주식의 약 8%</b>에 해당하며, 아이들은 5년 또는 17세가 되는 시점까지 주식을 보유해야 한다."
+          },
+          {
+            "title": "레저, 탭루트 사용자에게 자금 이동 권고…비트코인 지갑 취약점 확인",
+            "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+            "source": "The Verge",
+            "pubDate": "2026-12-13",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "insight": "비트코인 지갑 제조사 레저가 구버전 비트코인 앱에서 탭루트(Taproot) 주소를 사용하는 이용자에게 취약점이 있었다고 확인했다. 레저는 X(트위터)를 통해 <b>탭루트 주소(bc1p로 시작)를 쓰는 이용자는 자금을 다른 주소로 옮기라고 권고</b>했다."
+          },
+          {
+            "title": "주쿡스 공동창업자의 새 프로젝트는 변신하는 배달 로봇",
+            "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-12",
+            "image": null,
+            "insight": "주쿡스 공동창업자가 설립한 하이프랩스(Hyprlabs)가 변신형 배달 로봇 '루봇(Roobot)'을 공개했다. 최대 시속 40km로 달리며 음성 명령으로 직립형에서 바퀴형 '컴팩트 모드'로 바뀌고, 최대 10kg 이상을 싣고 10시간 동작한다. <b>고객에게는 배달비를 받지 않고 식당에 10% 정액 플랫폼 수수료만 받으며, 배달 1건당 회사 비용은 약 20센트</b>라고 밝혔다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-13",
+    "dateLabel": "2026년 12월 13일 일요일",
+    "region": "국내",
+    "takeawayHtml": "<b>개인 AI 에이전트 경쟁이 한국에서 본격화됐지만, 결제망 해킹과 창업자 낙관론 하락은 그 이면의 숙제를 보여준다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+            "source": "AI타임스",
+            "pubDate": "2026-12-13",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218342_222954_5946.png",
+            "insight": "제조업 AI 전환(AX)에는 세 가지 역설이 있다는 분석이다. 기술 기반은 공통 모듈로 표준화해야 확장 비용이 줄고, AI는 데이터는 읽어도 숙련자의 암묵지는 알지 못해 이를 별도로 확보해야 하며, AI 자율성이 높아질수록 오히려 더 정교한 통제 체계가 필요하다는 것이다. <b>한국경영자총협회 조사에서는 100인 이상 기업 395곳 중 41.8%가 AI 결과물의 신뢰성·정확성을 우려</b>했고, 캡제미니 조사에서는 경영진 500명 중 5명 중 3명이 AI 지출이 예산을 크게 초과했다고 답했다."
+          },
+          {
+            "title": "손 안의 에이전트 전쟁, 누가 승자일까",
+            "url": "https://zdnet.co.kr/view/?no=20261212212202",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-12",
+            "image": "https://image.zdnet.co.kr/2026/03/14/f00e490ce89f2d91fe9ab28013ce9cf9.jpg",
+            "insight": "이번 주 한국에는 메타 '뮤즈', 앤트로픽 '클로드 듀엣', 과기정통부·SKT·KT·카카오 컨소시엄의 '모두의 AI', 네이버 '버드' 등 개인 AI 에이전트가 한꺼번에 몰렸다. 여기에 피클·부이·키링 같은 국내 서비스와 오픈AI 닷츠, 그록 봇 등 해외 서비스까지 더해져 경쟁이 격화됐다. <b>이 경쟁의 승부는 모델 성능보다 기존 쇼핑·예약·메신저 서비스와의 연결에서 먼저 갈리고, 이익은 플랫폼과 데이터센터를 가진 통신사 쪽에 먼저 쌓인다</b>는 분석이다."
+          },
+          {
+            "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+            "url": "https://zdnet.co.kr/view/?no=20261211172924",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-12",
+            "image": "https://image.zdnet.co.kr/2026/10/06/abff96645d2e450e66ecda625024c38a.jpg",
+            "insight": "AI 에이전트는 하나의 업무에 모델을 반복 호출해 비용과 효율이 중요해지면서 국산 AI 모델에 기회가 생기고 있다. 오픈라우터 보고서에 따르면 최근 8주간 오픈웨이트 모델 사용량의 87%를 중국 기업이 차지했고, 에이전트 요청의 토큰 사용량은 사람 중심 요청의 24배에 달했다. <b>업스테이지 '솔라 미니 4.5'는 GPU 한 장으로 알리바바 큐원4-35B와 대등한 성능을 냈고, LG AI연구원 'K-엑사원 2.5'는 에이전트 평가에서 77.3점으로 딥시크 V4.1 플래시(75.8점)를 앞섰다</b>."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": []
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": []
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "나이스정보통신 정보 유출…대형 PG사 또 해킹",
+            "url": "https://www.etnews.com/20261212000034",
+            "source": "전자신문",
+            "pubDate": "2026-12-12",
+            "image": "https://img.etnews.com/news/article/2026/12/12/news-p.v1.20261212.472b964f986e4594924624a72f7024e3_P1.jpg",
+            "insight": "나이스정보통신의 '머니플러스' 서비스가 해킹당해 가맹점 정보가 유출됐고, 추가 공격을 막는 과정에서 2차 유출 정황까지 발견됐다. 회사는 머니플러스 API 등 일부 서비스의 외부 접속을 임시 차단하고 금융위원회·금융감독원에 신고했다. <b>지난달 NHN KCP, 웰컴페이먼츠, KIS정보통신에 이어 한 달여 사이 네 번째 PG사 해킹</b>으로, 금융위가 주요 PG사에 보안 점검을 주문한 지 3주도 안 돼 벌어져 결제업권 전반의 보안 우려가 커지고 있다."
+          },
+          {
+            "title": "엔·달러 쌀 때 쟁여둔다…여행카드 환전 3조 돌파",
+            "url": "https://www.mk.co.kr/news/economy/12232258",
+            "source": "매일경제",
+            "pubDate": "2026-12-12",
+            "image": null,
+            "insight": "한국인의 환전 방식이 바뀌고 있다. 과거에는 출국 일정에 맞춰 환전했다면, 최근에는 스스로 정한 목표 환율 아래로 떨어지면 미리 외화를 사두는 방식이 자리 잡고 있다. <b>여행카드를 통한 환전액이 3조원을 넘어섰다</b>는 것이 이런 변화를 보여준다."
+          },
+          {
+            "title": "저축은행 공동전산망 바꾼다…보안관제도 직접",
+            "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226648",
+            "source": "대한금융신문",
+            "pubDate": "2026-12-11",
+            "image": "https://cdn.kbanker.co.kr/news/thumbnail/202612/226648_73476_033_v150.jpg",
+            "insight": "저축은행중앙회가 67개 저축은행이 쓰는 공동전산망을 1400억원 규모의 차세대 시스템으로 바꾸면서, 기존에 코스콤에 맡겼던 보안관제를 직접 운영하기로 했다. <b>시스템을 24시간 직접 모니터링해 침해사고 대응 속도를 높이고, 단계적으로 공통 AI 플랫폼도 구축</b>하며 모바일뱅킹 'SB톡톡+'의 비대면 거래·인증 절차도 함께 개편한다. 2028년 1월 말 개통을 목표로 현재 분석 단계가 진행 중이다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "AI는 일하는 방식을 바꿨지만 창업자의 낙관론은 줄었다…2026년 스타트업 생태계 결산",
+            "url": "https://www.venturesquare.net/1136722/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-12",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-2026-12-10T172434.008-789x444.jpg",
+            "insight": "「스타트업 트렌드 리포트 2026」에 따르면 창업자들의 생태계 평가는 100점 만점에 57.1점으로 3년 연속 완만히 올랐지만, 향후 1년이 좋아질 것이라는 긍정 전망은 25.0%로 전년보다 18.7%p 떨어졌다. <b>AI를 도입한 창업자의 77.0%가 회사 차원에서 활용했고, 그중 97.4%가 생산성 향상을 체감</b>했다. 다만 투자 편중과 인재 확보난은 여전했고, 정부에는 자금 지원보다 규제 완화를 우선 과제로 꼽는 창업자가 늘었다."
+          },
+          {
+            "title": "현대차 협력사 미래차 전환에 5년간 8.5조 원, 스타트업 육성 펀드도 조성",
+            "url": "https://platum.kr/archives/300904",
+            "source": "플래텀",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "현대자동차그룹이 2030년까지 5년간 협력사의 미래차 전환과 경영 안정에 8조5000억원을 투입한다. <b>가장 많은 자금은 납품대금을 앞당겨 주는 유동성 지원에 쓰이며</b>, 금융·기술개발 지원도 함께 늘어난다. 정부도 미래차 스타트업 육성 펀드를 조성해 부품기업의 로봇·방산 등 신사업 전환을 뒷받침한다."
+          },
+          {
+            "title": "일반상장 택한 AI 기업 제논, 공모가 8,000원에 이달 코스닥행",
+            "url": "https://platum.kr/archives/300913",
+            "source": "플래텀",
+            "pubDate": "2026-12-11",
+            "image": null,
+            "insight": "기업용 생성형 AI 솔루션 기업 제논이 코스닥 상장을 앞두고 공모가를 주당 8000원으로 확정했다. <b>기관투자자 수요예측에 국내외 431곳이 참여해 경쟁률 65.5대 1을 기록</b>했으며, 총 공모금액은 약 140억8000만원, 상장 후 예상 시가총액은 약 1111억8000만원이다."
+          }
+        ]
+      }
+    ]
+  }
+}
