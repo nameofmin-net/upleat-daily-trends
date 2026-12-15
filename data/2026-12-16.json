@@ -1,0 +1,286 @@
+{
+  "intl": {
+    "date": "2026-12-16",
+    "dateLabel": "2026년 12월 16일 수요일",
+    "region": "해외",
+    "takeawayHtml": "AI 에이전트가 화면을 직접 조작하고 결제까지 수행하기 시작했지만, <b>AI를 잘 쓰는 기업과 그렇지 못한 기업의 격차는 8배 넘게 벌어지고 있다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "구글, 6천만 건의 AI 대화 분석…AI 확산의 장벽은 수요가 아닌 인터넷 접근성",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+            "source": "Google AI",
+            "pubDate": "2026-12-15",
+            "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.width-1300.png",
+            "insight": "구글이 Gemini 앱과 검색의 AI 모드 등에서 수집한 6천만 건의 익명 상호작용을 151개국 데이터로 분석한 결과, 전 세계 고용의 90% 이상에 해당하는 직업군에서 이미 AI가 쓰이고 있으며 <b>AI 확산을 가로막는 주된 장벽은 사용자 수요가 아니라 인터넷 접근성 자체</b>인 것으로 나타났다. 18~34세는 45~64세보다 최대 세 배 빠르게 AI를 채택하고 있고, 상위·하위 국가 간 격차도 인터넷 활성 사용자 기준으로 보면 26배에서 7배로 좁혀진다. 대화의 90%는 업무가 아닌 일상 주제이며, 의료·법률·금융 상담의 약 60%가 평일 업무시간 외에 이뤄져 AI가 생활 깊숙이 스며들고 있음을 보여준다."
+          },
+          {
+            "title": "OpenAI \"2027년은 '에이전트 기업'의 해\"…상위 기업과 격차 8배로 벌어져",
+            "url": "https://openai.com/index/enterprise-ai-in-2027",
+            "source": "OpenAI",
+            "pubDate": "2026-12-15",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+            "insight": "OpenAI가 자사 기업 고객 데이터를 분석해 2026년 AI 에이전트가 전 산업·직군의 주류로 자리잡았다고 밝혔다. 전체 출력 토큰 중 에이전트 제품이 차지하는 비중은 1년 전 3%에서 11월 기준 76%로 치솟았고, <b>상위 10% '프론티어' 기업과 중간 기업 간 AI 활용 격차는 5월 4.9배에서 11월 8.1배로 벌어졌다</b>. Asana는 에이전트 병렬 활용으로 5년 걸릴 작업을 2주 만에, BNY는 공급업체 계약 검토 시간을 75% 줄이는 등 선도 기업의 생산성 격차가 가시화되고 있다."
+          },
+          {
+            "title": "OpenAI, 음성으로 컴퓨터를 조작하는 '스카이다이브' 공개…기존보다 최대 26배 빨라",
+            "url": "https://openai.com/index/meet-skydive",
+            "source": "OpenAI",
+            "pubDate": "2026-12-15",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+            "insight": "OpenAI가 화면을 보고 클릭·타이핑을 수행하는 컴퓨터 사용 에이전트 '스카이다이브'를 macOS용 ChatGPT에 출시했다. 스크린샷을 반복 전송하는 대신 데스크톱 화면과 음성을 실시간 연속으로 모델에 전달하는 방식으로 바뀌면서, <b>기존 컴퓨터 사용 기능 대비 응답 속도가 최고 티어 기준 26배 빨라졌고 작업당 평균 소요 시간은 11분에서 2분으로 줄었다</b>. 메시지 전송이나 파일 영구 삭제처럼 위험한 동작 전에는 검토를 요청하는 안전장치도 포함됐다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "Baymard, B2B 이커머스 구매자 1천여 명 조사…94%가 수작업 우회 사용",
+            "url": "https://baymard.com/research-articles/b2b-quantitative-ux-insights-2026",
+            "source": "Baymard Institute",
+            "pubDate": "2026-12-15",
+            "image": "https://baymard.com/api/og/article/b2b-quantitative-ux-insights-2026",
+            "insight": "Baymard Institute가 미국 B2B 온라인 구매자 1,061명을 조사한 결과, 공급업체를 바꾸는 이유로 가격(26%)과 재고(23%)에 이어 웹사이트 경험(21%)이 3위를 차지해 B2B에서도 UX가 핵심 이탈 요인임이 드러났다. <b>응답자의 94%가 주문 과정에서 이메일 문의, 스크린샷, 별도 스프레드시트 같은 수작업 우회 방법을 썼다</b>. 완전 셀프서비스와 '셀프서비스+필요시 상담원'을 합쳐 58%가 셀프서비스를 선호해, 기본값은 셀프서비스로 두되 필요할 때만 상담을 노출하는 설계가 유효함을 시사한다."
+          },
+          {
+            "title": "NN/g, \"AI 시대에도 디자인 시스템은 AI가 읽을 수 있게 문서화해야\"",
+            "url": "https://www.nngroup.com/articles/design-systems-101/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-12-05",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Design_Systems_101.png",
+            "insight": "NN/g가 디자인 시스템을 토큰·컴포넌트·패턴·가이드라인으로 구성된 '살아있는 자산 모음'으로 재정의하며, <b>이제 디자인 시스템의 독자는 사람뿐 아니라 AI 도구도 포함되므로 토큰 이름과 가이드라인을 AI가 읽고 활용할 수 있는 형태로 문서화해야 한다</b>고 제안했다. 컴포넌트 개수보다 지속적인 유지보수와 명확한 거버넌스가 시스템의 성패를 가른다는 점도 강조했다."
+          },
+          {
+            "title": "NN/g 2026년 인기 UX 가이드 톱10…3개가 AI 주제",
+            "url": "https://www.nngroup.com/articles/top-guides-2026/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-12-12",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Glossaries_2026_sfPaCy6.png",
+            "insight": "NN/g가 집계한 2026년 가장 많이 찾은 UX 스터디 가이드·용어집 10개 중 'UX 업무에 AI 활용하기', 'AI 제품·기능 설계', 'AI의 작동 방식과 사용자 인식' 등 <b>3개가 AI 관련 주제로, 실무자들이 새로운 AI 과제와 전통적인 UX 기본기를 동시에 다지고 있음</b>을 보여준다. UI 요소 용어집과 정보 아키텍처 등 전통적 UX 주제에 대한 수요도 여전히 높게 유지됐다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "피그마, ChatGPT 안에서 캔버스 편집·실시간 협업 지원하는 플러그인 출시",
+            "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+            "source": "Figma",
+            "pubDate": "2026-12-16",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/a3132270e9106e9ca55c12ce3d52628e2b5290a7-3262x1836.png?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마가 ChatGPT 전용 플러그인을 출시해 대화 안에서 Figma 캔버스를 함께 편집할 수 있게 됐다. <b>ChatGPT가 선택한 디자인 요소를 바탕으로 목표·인터페이스 세부사항·구현 고려사항을 담은 Spec을 캔버스에 직접 작성해주고, 이를 코드 구현에 연결</b>할 수 있다. FigJam 다이어그램과 Figma Slides 프레젠테이션 제작까지 대화형으로 이어지며, 디자인 도구와 AI 어시스턴트 간 경계가 한층 옅어지고 있다."
+          },
+          {
+            "title": "ECB, 2002년 이후 첫 유로화 전면 리디자인 공개…AI 대신 손그림 콜라주로 완성",
+            "url": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-15",
+            "image": "https://static-2026.dezeen.com/uploads/2026/12/euro-banknotes-2026_dezeen_2364_col_6.jpg",
+            "insight": "유럽중앙은행이 1천만 건 이상의 시민 설문을 거쳐 독일 스튜디오 Atelier Goppel-Toperngpong의 '강과 새: 생물다양성의 회복력' 디자인을 새 유로 지폐로 선정했다. <b>디자이너들은 손으로 그린 스케치와 수채화를 최대 80개 레이어로 디지털 콜라주해 완성했으며 AI는 전혀 사용하지 않았다고 강조</b>했다. 액면가가 커질수록 물이 산에서 바다로 이어지는 서사 구조를 담았고, 2030년대 초 유통을 목표로 한다."
+          },
+          {
+            "title": "피그마, 디자이너가 실제 프로덕션 코드를 직접 다루는 샌드박스 인프라 공개",
+            "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+            "source": "Figma",
+            "pubDate": "2026-12-16",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마가 프롬프트 기반 프로토타이핑 도구 'Figma Make'의 한계를 넘기 위해 브라우저 빌드를 리눅스 샌드박스로 옮기고, S3 기반 무상태 Git 서버 'µgit'을 구축했다고 밝혔다. <b>이로써 디자이너가 사내 방화벽 안의 디자인 시스템 패키지까지 설치해 개발자와 동일한 환경에서 실제 프로덕션 코드를 직접 수정</b>할 수 있게 됐다. 피그마는 플랫폼 전환 시 '마이그레이션을 플랫폼 변경과 함께 설계해야 한다'는 교훈을 공유했다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "\"카드 대체재 아닌 보완재\"…계좌 간 결제(A2A) 레일이 확산하는 이유",
+            "url": "https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-16",
+            "image": "https://imgproxy.divecdn.com/pBMQPG8FJrVPyHVZSvgwMOHvwZDbjZ3Z4ausRYwmuGI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODI0MTU5MzA1LmpwZw==.webp",
+            "insight": "Payments Dive 칼럼은 ACH·RTP·FedNow 같은 계좌 간(A2A) 결제가 카드를 대체하기보다, 공급업체 대금 지급이나 환불처럼 <b>카드가 애초에 설계되지 않은 결제 수요를 메우는 보완재로 자리잡고 있다</b>고 분석했다. 관건은 어떤 레일이 우월한가가 아니라, 플랫폼이 사기 방지·정산 방식이 제각각인 레일 간 복잡성을 얼마나 매끄럽게 숨겨 기업이 거래별로 적절한 수단을 고르게 하느냐에 달려 있다고 짚었다."
+          },
+          {
+            "title": "아멕스 \"연회비 895달러로 올려도 고객 99% 유지\"…플래티넘 카드 개편 1년 성적표",
+            "url": "https://www.paymentsdive.com/news/amex-gleans-card-reset-lessons/885919/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-16",
+            "image": "https://imgproxy.divecdn.com/2muzfccYR1YgqoneLtfp4FJ69cDw6gn5TFCZm2dEzNE/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQyOTE4ODA3LmpwZw==.webp",
+            "insight": "아메리칸익스프레스가 지난해 연회비를 895달러로 올리고 혜택을 강화한 플래티넘 카드를 개편한 결과, <b>수수료 인상 이후에도 카드 사용액의 약 99%, 카드 보유 고객의 약 99%가 그대로 유지</b>됐다고 CEO가 밝혔다. 밀레니얼·Z세대는 디지털 경험과 리테일에, X세대·베이비붐 세대는 여행에 더 소비하는 세대별 차이가 확인되면서, 이는 향후 카드 혜택 설계에 참고할 지표로 꼽혔다."
+          },
+          {
+            "title": "美 은행 Fifth Third, 앱 안에서 세금 신고까지…AI 기반 무료 신고 서비스 도입",
+            "url": "https://www.bankingdive.com/news/fifth-third-adds-free-tax-filing-april/877315/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-15",
+            "image": "https://imgproxy.divecdn.com/pBNDl_oILES2-8X-HGR343GeNMng7Yt2AXX2n6uJhkg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8ySkJHTVdYLmpwZw==.webp",
+            "insight": "Fifth Third 은행이 임베디드 세금 플랫폼 April과 손잡고 모바일 앱·온라인 뱅킹 안에서 연방·주 세금 신고를 무료로 할 수 있는 기능을 다음 달 출시한다. <b>서류를 사진으로 올리면 AI가 내용을 읽어 최단 20분 만에 신고를 끝낼 수 있으며</b>, 이는 그동안 은행 관계 밖에 있던 '세금'이라는 접점을 은행 앱 안으로 끌어들여 범용화된 은행 상품을 차별화하려는 시도다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "엔비디아, 중국向 AI 칩 출하 돌연 중단…수출 허용된 제품까지 포함",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-16",
+            "image": null,
+            "insight": "로이터 보도에 따르면 엔비디아가 L20, RTX Pro 5000 등 미국 수출통제상 판매가 허용된 AI 칩까지 중국向 출하를 중단했다. <b>바이트댄스·알리바바·텐센트는 이 칩들을 위해 합산 350억 달러 이상을 준비해둔 것으로 알려졌으며</b>, 젠슨 황 CEO가 더 강력한 칩을 중국에 우회 공급했다는 의혹으로 조사를 받는 상황과 맞물려 있다."
+          },
+          {
+            "title": "英 CMA, 메타에 \"왓츠앱서 경쟁 AI 에이전트 막지 말라\" 명령",
+            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-15",
+            "image": null,
+            "insight": "영국 경쟁시장청(CMA)이 메타의 왓츠앱이 개인 AI 비서 'Instinct' 등 제3자 AI 에이전트의 접속을 막은 데 대해 경쟁 제한 우려를 제기하며 시정을 명령했다. <b>메타는 범용 챗봇의 왓츠앱 비즈니스 API 사용을 금지하면서도 자사 AI '뮤즈'는 같은 제약 없이 운영</b>해온 것으로 드러나, AI 에이전트 플랫폼 경쟁이 빅테크 규제의 새로운 전선이 되고 있음을 보여준다."
+          },
+          {
+            "title": "애플, 앱스토어에 '그룹 구매' 도입…최대 100명 좌석을 한 번에 결제",
+            "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-15",
+            "image": null,
+            "insight": "애플이 앱스토어에서 개인 구독 중심이던 구조를 넘어, 한 번의 인앱결제로 최대 100개 좌석을 구매하고 팀원 교체 시 좌석을 재배정할 수 있는 '그룹 구매' 기능을 도입했다. <b>서비스 매출 성장 둔화와 외부 결제 허용 판결 이후, 소비자 앱을 넘어 팀·기업 고객까지 앱스토어의 매출원으로 끌어들이려는 전략</b>으로 해석된다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-16",
+    "dateLabel": "2026년 12월 16일 수요일",
+    "region": "국내",
+    "takeawayHtml": "전 국민 무료 AI '모두의 AI'가 문을 연 날, <b>AI 에이전트의 결제·보안 인프라를 선점하려는 경쟁도 함께 시작됐다</b>.",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "전 국민 무료 AI '모두의 AI' 출범…SKT·KT·카카오, 전화·TV·카톡으로 승부",
+            "url": "https://byline.network/2026/12/14_ai/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-14",
+            "image": null,
+            "insight": "과학기술정보통신부가 추진한 전 국민 생활형 AI 서비스 '모두의 AI'가 12월 15일 문을 열었다. <b>SKT는 전화·문자로도 쓸 수 있는 '에이닷올'로 79종의 공공 증명서 발급을, KT는 지니TV·포털 다음 연동 '이음큐브'를, 카카오는 별도 앱 설치가 필요 없는 카카오톡 내 '톡톡박사'를 내세웠다</b>. 세 서비스 모두 전화, TV, 메신저 등 기존 대중 접점을 그대로 AI 진입점으로 쓴 점이 눈에 띈다."
+          },
+          {
+            "title": "정부, 사이버보안 특화 AI에 내년 1200억 투입…외산 모델은 지원 제외",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+            "source": "AI타임스",
+            "pubDate": "2026-12-16",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218482_223122_481.jpg",
+            "insight": "과기정통부와 KISA가 '사이버보안 특화 파운데이션 모델' 개발을 뒷받침하기 위해 내년 1,200억 원을 투입한다. <b>보안 데이터 확보에 450억 원, 국산 AI·클라우드 기반 보안서비스(AI-SECaaS) 보급에 500억 원이 배정됐으며, 고도화·실증 지원 사업에서는 외산 AI 모델 탑재 솔루션이 제외</b>된다. AI 악용 사이버공격이 고도화되는 가운데 국산 보안 AI 역량 확보에 방점을 찍었다."
+          },
+          {
+            "title": "삼성전자, AI 기지국 로봇으로 조선소 정밀 용접·공장 위험 감지 실증",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218446",
+            "source": "AI타임스",
+            "pubDate": "2026-12-16",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218446_223070_3721.jpg",
+            "insight": "삼성전자가 SK텔레콤·KT와 AI-RAN 기반 5G 통신망을 구축해, SK인천석유화학에서는 사족보행 순찰로봇이 위험 징후를 감지해 출동하고 <b>HD현대삼호 조선소에서는 사람이 접근하기 어려운 선박 내부 좁은 공간을 스스로 이동하며 정밀 용접을 수행하는 로봇을 시험</b>했다. 영상 분석을 현장 AI 기지국에서 처리해 민감한 산업 데이터를 외부로 보내지 않는 구조가 특징이다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "오픈서베이, AI 합성소비자로 신제품 아이디어 1,840개 구매 가능성 예측",
+            "url": "https://blog.opensurvey.co.kr/ai/2027-food-new-product-ai-synthetic-panel/",
+            "source": "오픈서베이",
+            "pubDate": "2026-12-15",
+            "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/Frame-2147239974.png",
+            "insight": "서울대 푸드비즈니스랩 연구진이 사흘간 만든 신제품 아이디어 1,840개를, 실제 소비자의 식생활 데이터로 구축한 'AI 합성소비자'가 평가해 유망 후보를 추렸다. <b>최근 취식이 늘어난 '냉제육' 컨셉은 구매 가능성 92%로 평균보다 23%p 높게 나타났고, 합성소비자와의 대화를 통해 구매를 망설이는 구체적 이유까지 확인</b>했다. 다만 이는 후보를 좁히는 근거일 뿐 실제 소비자 조사로 검증이 필요하다고 덧붙였다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "한국영화박물관, 극장 건축의 시간과 기억을 되짚는 기획전 개최",
+            "url": "https://design.co.kr/article/184864/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-14",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/14102710/20261214012709-resize_HAM03113-Enhanced-NR.jpg",
+            "insight": "한국영상자료원과 건축 큐레이팅 그룹 CAC가 공동 기획한 〈온 스크린, 오프 스크린〉전이 19세기 말부터 현재까지 한국 극장 건축의 변화를 다룬다. <b>전시장 중앙의 '블랙박스'는 객석에 앉으면 상영관이, 벽의 구멍을 들여다보면 영사실이 되는 체험으로 상영관과 영사실의 관계를 직접 느끼게 한다</b>. 멀티플렉스가 문을 닫는 시대에 극장이라는 공간 경험 자체를 성찰하는 전시다."
+          },
+          {
+            "title": "서울시 건축상 대상에 '서서울미술관'…지역 보행 동선을 품은 열린 공공건축",
+            "url": "https://design.co.kr/article/184879/",
+            "source": "월간 디자인",
+            "pubDate": "2026-12-14",
+            "image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/14183850/20261214093848-20261214_093848.jpg",
+            "insight": "2026년 서울시 건축상 대상으로 더시스템랩건축사사무소가 설계한 서울시립 서서울미술관이 선정됐다. <b>금천구 독산동에 위치한 이 미술관은 지역 주민의 보행 동선을 건물 안으로 끌어들여, 작품 감상 공간을 넘어 지역사회와 소통하는 열린 공공 공간으로 구현한 점에서 높은 평가</b>를 받았다. 같은 시상에서 프리츠커상, 브릭 어워드 등 해외 수상작도 함께 소개됐다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "카카오페이, 메타 AI 에이전트 '뮤즈'의 국내 유일 결제 파트너로",
+            "url": "https://www.etnews.com/20261215000399",
+            "source": "전자신문",
+            "pubDate": "2026-12-15",
+            "image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+            "insight": "지난 10일 국내 서비스를 시작한 메타의 개인용 AI 에이전트 '뮤즈'에 카카오페이가 결제 기능을 연동했다. <b>이용자가 뮤즈 앱 안에서 대화로 상품을 고른 뒤 외부 결제 앱으로 이동하지 않고 바로 카카오페이로 결제할 수 있으며, 국내 결제 서비스 중 뮤즈의 공식 결제수단으로 연동된 곳은 카카오페이가 유일</b>하다. 소비자가 쇼핑몰에 직접 접속하지 않고 AI 에이전트를 거쳐 구매하는 흐름이 결제사의 새 경쟁 지점으로 떠오르고 있다."
+          },
+          {
+            "title": "\"자동화 요건 때문에 AI 도입을 꺼린다\"…인터넷은행 규제의 역설",
+            "url": "https://www.fnnews.com/news/202612151402099262",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-15",
+            "image": "https://image.fnnews.com/resource/media/image/2026/12/15/202612151454467284_e.jpg",
+            "insight": "인터넷전문은행은 전자금융거래법상 비대면·자동화를 영업 요건으로 갖춰야 하지만, 금융 AI 가이드라인은 AI를 보조수단으로만 쓰고 최종 판단은 사람이 책임지도록 규정해 <b>AI를 쓸수록 사람이 개입해야 하는데 사람이 개입하면 자동화 요건을 못 채우는 역설이 생긴다</b>는 전문가 지적이 나왔다. 개별 거래 개입과 시스템 설계 감독을 구분해 규율하는 방식이 대안으로 제시됐다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "구글, 인천공항에 제미나이 체험 부스…여행객 대상 생성형 AI 홍보",
+            "url": "https://www.venturesquare.net/1137514/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-15",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image005-5.jpg",
+            "insight": "구글코리아가 인천국제공항공사와 공동마케팅으로 12월 14일부터 27일까지 제1·2터미널에 제미나이 체험 팝업을 운영한다. <b>음성 대화형 '제미나이 라이브'로 여행 정보를 안내받고, 질문 몇 개로 맞춤 여행 코스를 지도로 받아보며, 여행 사진을 스티커·3D 스노우볼 디자인으로 만들어주는 세 가지 체험을 무료로 제공</b>한다. 공항이라는 대중 접점에서 생성형 AI 사용 습관을 직접 체험시키려는 시도다."
+          },
+          {
+            "title": "로그프레소, '자율 방어' 보안관제 2027년 목표…AI가 놓친 공격 스스로 찾는다",
+            "url": "https://byline.network/2026/12/15-691/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-15",
+            "image": null,
+            "insight": "보안기업 로그프레소가 여러 보안 제품을 한곳에서 관리하는 오픈 XDR과, AI 에이전트가 경보를 분석·대응하는 에이전틱 SOC를 결합한 '에이전틱 XDR'을 2027년까지 완성한다는 목표를 밝혔다. <b>AI가 모의해킹 기록과 탐지 기록을 대조해 놓친 공격을 찾아내고, 탐지 규칙을 스스로 보완한 뒤 같은 공격을 재현해 경보 여부를 재검증하는 '퍼플 티밍'까지 자동화</b>할 계획이다. 계정 잠금 등 최종 조치는 여전히 보안 담당자가 승인하는 구조를 유지한다."
+          },
+          {
+            "title": "차봇모빌리티, 대화형 AI로 신차 구매조건 비교하는 'AI 카파인더' 출시",
+            "url": "https://www.venturesquare.net/1137463/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-15",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/cha-3.png",
+            "insight": "차봇모빌리티가 앱 리뉴얼과 함께 차량 추천부터 견적, 구매 상담까지 하나의 대화창에서 처리하는 'AI 카파인더'를 선보였다. <b>할부·리스·장기렌트를 보험료·자동차세까지 더한 '월 비교 금액'으로 환산해 보여주고, 조건을 바꾸면 즉시 재계산해주며 금융사 이해관계가 추천 순서에 영향을 주지 않도록 설계</b>했다고 밝혔다. 차종을 정하지 못한 소비자도 예산과 목적만 입력하면 적합한 트림을 추천받을 수 있다."
+          }
+        ]
+      }
+    ]
+  }
+}
