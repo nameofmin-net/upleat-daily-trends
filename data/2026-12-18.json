@@ -1,0 +1,236 @@
+{
+  "intl": {
+    "date": "2026-12-18",
+    "dateLabel": "2026년 12월 18일 금요일",
+    "region": "해외",
+    "takeawayHtml": "<b>인터넷 트래픽의 60%를 봇이 차지하고 어도비는 AI를 끌 수 있는 버튼까지 내놓으면서, AI가 깊이 스며들수록 그에 대한 피로와 통제 요구도 함께 커지고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "인터넷 트래픽의 60%, 이제 사람이 아닌 봇의 몫이다",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+            "source": "MIT Technology Review",
+            "pubDate": "2026-12-16",
+            "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+            "insight": "클라우드플레어의 연례 인터넷 리뷰에 따르면 2026년 HTTP 요청의 약 60%가 봇에서 발생해 처음으로 사람 트래픽 비중을 넘어섰다. 구글 크롤러의 비중은 1월 37%에서 11월 26%로 줄어든 반면 오픈AI와 애플의 봇 트래픽은 크게 늘었다. <b>앤트로픽의 클로드는 9월 챗GPT를 앞지르며 4분기 AI 에이전트 요청의 평균 절반가량을 차지했다.</b> 다만 같은 기간 사람의 트래픽도 함께 늘었다는 점에서, 봇의 증가가 곧 사람의 대체를 뜻하지는 않는다."
+          },
+          {
+            "title": "구글 플로우, 채팅창 하나로 완성하는 60초 멀티샷 영상 에이전트",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+            "source": "Google AI",
+            "pubDate": "2026-12-16",
+            "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+            "insight": "구글이 Flow의 크리에이티브 에이전트를 전면 개편해, 참고 이미지와 스토리라인만으로 최대 60초 분량의 멀티샷 영상을 기획부터 내레이션·배경음악·편집까지 하나의 채팅창에서 처리하도록 했다. <b>로고나 참고 이미지를 올리면 웹 검색과 지도 정보로 맥락을 보강해 장면을 구성하고, 완성 후에도 특정 샷이나 타이밍만 골라 수정할 수 있다.</b> 현재는 AI Ultra 구독자 대상 데스크톱 웹 얼리 액세스로 제공되며 2027년 초 확대될 예정이다."
+          },
+          {
+            "title": "AI 에이전트의 행동을 감시하는 보안 스타트업 Cyera, 1조 원 조달",
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-17",
+            "image": null,
+            "insight": "이스라엘 정보기관 8200부대 출신들이 설립한 사이버보안 스타트업 Cyera가 10억 달러를 조달하며 기업가치 200억 달러를 인정받았다. 2026년 6월 120억 달러였던 평가액에서 크게 뛴 수치다. <b>주력 제품 'Omni'와 신규 기능 'Agent Guardian'은 AI 에이전트가 어떤 데이터에 접근해 어떤 행동을 하는지 실시간으로 감시하고 승인하는 역할을 한다.</b> 에이전트가 권한을 넘어 행동할 위험이 커지면서, 이를 통제하는 인프라 자체가 새로운 투자처로 떠오르고 있다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "원본 사용자 코멘트보다 정리된 리서치 결과가 AI 디자인을 더 낫게 만든다",
+            "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/",
+            "source": "NN/g",
+            "pubDate": "2026-11-21",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Can_AI_Card.png",
+            "insight": "NN/g가 AI에게 같은 사용자 코멘트 100여 개를 주되, 한쪽은 원본 그대로, 다른 쪽은 연구자가 정리한 발견과 권장사항으로 제공해 디자인 품질을 비교했다. <b>정리된 맥락으로 만든 디자인은 평가 기준의 77.9%를 충족한 반면 원본 코멘트 기반은 69.5%에 그쳐, 8.4%포인트의 유의미한 차이를 보였다.</b> 항공편 재예약 과제에서는 원본 기반 디자인이 마일리지 영향 정보를 아예 누락한 반면, 정리된 맥락 기반 디자인은 모두 이를 포함해 차이가 두드러졌다."
+          },
+          {
+            "title": "'바이브 코딩'이 쌓아올리는 접근성 부채",
+            "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+            "source": "Smashing Magazine",
+            "pubDate": "2026-12-17",
+            "image": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
+            "insight": "AI가 기반을 만들고 사람이 직관으로 다듬는 '바이브 코딩'이 속도를 높이는 대신 접근성 부채를 쌓고 있다. WebAIM Million 조사에 따르면 홈페이지의 95.9%에서 WCAG 2 실패 항목이 자동 감지됐고, 2026년 초에만 약 130만 개의 바이브 코딩 앱이 앱스토어에 등록됐다. <b>한 쇼핑몰은 AI 접근성 위젯이 문제를 자동으로 해결해준다고 광고했지만 실제로는 해결되지 않아 집단소송으로 번졌다.</b> 자동 검사 도구는 전체 문제의 최대 40%만 찾아내는 데 그쳐, 결국 키보드 테스트 같은 사람의 검토가 함께 필요하다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "피그마 에이전트, 메모리·영상 이해·모델 선택 등 9가지로 진화",
+            "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+            "source": "Figma",
+            "pubDate": "2026-12-16",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마가 에이전트에 파일별 선호도와 디자인 시스템 규칙을 기억하는 메모리 기능과, 기능 시연 영상의 화면·오디오를 함께 이해하는 영상 첨부 기능을 추가했다. <b>작업 종류에 따라 빠른 모델과 고성능 모델(OpenAI·Anthropic)을 골라 쓰며 AI 크레딧 사용량까지 조절할 수 있는 모델 선택기도 새로 생겼다.</b> 댓글에서 에이전트를 직접 호출해 여러 시안을 캔버스에 펼치거나, Codex에서 만든 스킬을 피그마로 가져와 워크플로를 이어갈 수도 있다."
+          },
+          {
+            "title": "오레오, 2001년 이후 첫 로고 교체 예고에 엇갈린 반응",
+            "url": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-17",
+            "image": "https://cdn.mos.cms.futurecdn.net/vr8KtMjNdMyTChPbfKS9Ye-1920-80.jpg",
+            "insight": "오레오가 2027년 공개를 목표로 2001년부터 써온 3D 질감의 로고를 더 평평하고 절제된 레트로풍 워드마크로 바꾼다. 두꺼운 파란 테두리는 유지하되 그라데이션과 그림자를 걷어낸 디자인이다. <b>X(트위터)에서는 \"아무도 원하지 않은 지루한 변화\"라는 비판이 나왔지만, 평론가들은 25년 된 기존 디자인이 이미 낡았다며 본격 적용 이후에는 논란이 가라앉을 것으로 내다봤다.</b>"
+          },
+          {
+            "title": "어도비, 포토샵·라이트룸에 'AI 끄기' 옵션 도입",
+            "url": "https://www.creativebloq.com/news/adobes-new-ai-off-button-is-a-welcome-response-to-frustrated-users",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-16",
+            "image": "https://cdn.mos.cms.futurecdn.net/qT3fRg3MWeAM78M73tExt3-1920-80.jpg",
+            "insight": "어도비가 포토샵과 라이트룸에 생성형 AI 기능을 끌 수 있는 설정을 추가하고, 1월 일러스트레이터·인디자인, 봄에는 프리미어·애프터 이펙트까지 순차 확대한다. 저작권 우려와 결과물 품질 관리, '사람이 만든 작업이 더 가치있다'는 인식 등이 반발의 배경으로 꼽혔다. <b>경쟁사 캔바가 지난달 모든 AI 도구를 끌 수 있는 기능을 먼저 내놓으며 어도비에도 비슷한 압박이 있었다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "아멕스·US뱅크, AI가 짠 코드도 '블랙박스'로 두지 않는다",
+            "url": "https://www.bankingdive.com/news/american-express-us-bank-ai-engineers/885955/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-16",
+            "image": "https://imgproxy.divecdn.com/cM-gmhSNozfzrz1UShE20IUlrzwgzn-z8IcMGqem7rQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzk5NS5qcGc=.webp",
+            "insight": "아메리칸 익스프레스는 약 11,000명의 엔지니어가 AI 코딩 도구를 쓰며 코딩 시간을 30% 이상 줄였지만, 금융정보·결제·고객정보를 다루는 업무에는 아직 AI가 직접 코드를 실행하도록 맡기지 않는다. <b>에이전트가 작성한 단 50줄의 코드라도 엔지니어가 내용을 이해하고 있어야 하며, 문제가 생기면 무엇이 왜 깨졌는지 설명할 수 있어야 한다는 원칙을 지킨다.</b> US뱅크 역시 에이전트의 작업을 사람이 쉽게 되돌릴 수 있는지를 기준으로 삼아, 되돌릴 수 없는 결정은 사람의 몫으로 남겨둔다."
+          },
+          {
+            "title": "퀵북스 데이터로 설계한 인튜이트의 비즈니스카드, 심사에 3분",
+            "url": "https://tearsheet.co/awards/how-intuit-is-using-quickbooks-data-to-make-its-business-credit-card-work-harder-for-small-businesses/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-17",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/07/clay-banks-yWla5dgcdMY-unsplash-scaled.jpg",
+            "insight": "인튜이트가 약 1,000만 개 사업체의 데이터를 바탕으로 만든 비즈니스 신용카드는 신용평가기관 점수 대신 매출 추세와 현금흐름 패턴 등 사업체당 약 62만 5천 개의 실시간 데이터 속성으로 한도를 심사해, 신청부터 사용까지 약 3분이 걸린다. 카드 결제는 퀵북스 장부에 바로 기록·분류되고 영수증 사진은 AI가 자동으로 거래와 매칭한다. <b>이 자동화 덕분에 고객은 월평균 약 13시간을 절약하고 수작업이 30% 줄었으며, 약 60%는 현금흐름을 더 빨리 파악하게 됐다고 답했다.</b>"
+          },
+          {
+            "title": "클라나, '전액 환불 보장' 과장 광고로 FTC에 1,600만 달러",
+            "url": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-16",
+            "image": "https://imgproxy.divecdn.com/Eh0KCnlYPl2tECI89vx1T2O_23B6MVjhy6dLK0_tDRc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNDU5My5qcGc=.webp",
+            "insight": "클라나가 모든 구매에 구매자 보호를 제공한다고 광고했지만, 실제로는 콘서트 티켓이나 항공편 같은 서비스 구매와 앱 내 일회용 가상카드 결제는 보호 대상에서 제외됐다. FTC는 이런 예외 조항이 하이퍼링크 뒤나 중첩된 메뉴 안에 숨겨져 있었고, 수천 명의 소비자가 수백~수천 달러의 손해를 보고도 환불받지 못했다고 밝혔다. <b>클라나는 혐의를 인정하지도 부인하지도 않은 채 1,600만 달러를 지급하고 향후 10년간 준수 보고서를 제출하기로 합의했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "틱톡, '중독 설계'로 EU에서 역대급 벌금",
+            "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "EU는 틱톡의 무한 스크롤과 자동재생, 고도로 개인화된 추천 알고리즘이 디지털서비스법(DSA)을 위반하는 중독성 설계라고 결론짓고 대규모 벌금을 부과했다. 앞서 EU 집행위원회는 화면 사용시간 관리 도구나 부모 통제 기능이 틱톡의 중독성 위험을 실질적으로 줄이지 못한다고 지적한 바 있다. <b>틱톡은 이번 결정에 근거가 없다며 반발하고 있어, 플랫폼의 핵심 설계 요소 자체를 규제로 바꿔야 하는 선례가 될지 주목된다.</b>"
+          },
+          {
+            "title": "테슬라, 로봇에 밀려 조용히 멀어지는 자동차 사업",
+            "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+            "source": "The Verge",
+            "pubDate": "2026-12-17",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "insight": "테슬라는 2026년 초 모델 S와 모델 X 생산을 중단하고 프리몬트 공장을 인간형 로봇 '옵티머스' 생산기지로 전환하겠다고 밝혔으며, 사이버트럭도 2027년 중반 생산을 종료해 그 자리를 자율주행 택시 '사이버캡'에 내줄 계획이다. 일론 머스크는 사이버캡 판매량이 테슬라의 다른 모든 차종을 합친 것보다 몇 배 많아질 것이라 전망했다. <b>전기차 사업이 한때 매출 800억 달러, 이익 150억 달러를 냈던 점을 고려하면, 아직 수익을 내지 못하는 로봇·자율주행에 회사의 미래를 거는 전환은 그만큼 위험 부담이 크다는 비판도 나온다.</b>"
+          },
+          {
+            "title": "포켓, 디바이스 60만 대 판매하고 업무 자동화 에이전트로 확장",
+            "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "음성 기반 AI 디바이스 스타트업 포켓이 60만 대 판매를 기록했다고 밝히며, 다음 단계로 업무를 대신 처리하는 자동화 에이전트 출시를 준비하고 있다. <b>하드웨어로 축적한 사용자 기반을 발판 삼아 소비자용 기기에서 기업 업무 자동화로 영역을 넓히려는 전략이다.</b>"
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-18",
+    "dateLabel": "2026년 12월 18일 금요일",
+    "region": "국내",
+    "takeawayHtml": "<b>토스는 종이 서류와 약관처럼 보이지 않던 곳까지 UX로 다시 설계하고, 카카오는 사진과 음성을 함께 이해하는 온디바이스 AI 모델을 내놓으며 서로 다른 지점에서 사용자 경험을 파고들고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "카카오, 텍스트·이미지·음성을 한 번에 이해하는 온디바이스 AI 모델 공개",
+            "url": "https://www.kakaocorp.com/page/detail/12224",
+            "source": "카카오 공식 뉴스룸",
+            "pubDate": "2026-12-11",
+            "image": "https://t1.kakaocdn.net/kakaocorp/kakaocorp/admin/news/625e3f9101a200001.png?type=thumb&opt=C800x400",
+            "insight": "카카오가 사진과 음성을 함께 해석해 안내문을 보여주며 음성으로 질문하는 식의 복합 요청까지 처리하는 온디바이스 옴니모달 모델 'Kanana-2-o-1.3b'를 오픈소스로 공개했다. 10월 비전 인코더, 12월 초 오디오 인코더에 이어 이를 하나로 통합한 결과물로, 모든 추론을 기기 안에서 수행해 사진이나 음성 데이터를 서버로 보내지 않는다. <b>52개 벤치마크를 비교한 결과 한국어 이미지·오디오 영역에서 네이버·크래프톤의 경쟁 모델보다 각각 13.1점, 0.3점 앞섰다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "토스뱅크, 인터넷은행에 들어오는 종이 서류를 없애는 법",
+            "url": "https://toss.tech/article/paper-zero-1",
+            "source": "토스 테크",
+            "pubDate": "2026-12-17",
+            "image": "https://static.toss.im/disposables/contents/paper-zero-1.png",
+            "insight": "토스뱅크가 법원 등 외부 기관이 보내는 종이 서류까지 시스템이 받아 처리하고 사람은 마지막 확인만 하도록 바꾸는 '페이퍼제로' 작업을 시작했다. 고객이 직접 제출하는 서류는 앱 입력으로 대체하고, 기관이 종이로 보내거나 고객이 방문해 낸 서류는 들어오는 즉시 파일로 바꿔 채널·수신수단·OCR·업무시스템의 동일한 흐름을 타게 한다. <b>OCR이 추출한 값은 업무 화면에 미리 채워지지만 직원이 원본과 대조해 확인한 뒤에야 업무에 반영되는 구조로, 자동화 이후에도 최종 판단은 사람이 쥐고 있다.</b>"
+          },
+          {
+            "title": "토스뱅크, 전환율 90%였지만 아무도 안 읽던 약관을 다시 디자인하다",
+            "url": "https://toss.tech/article/terms",
+            "source": "토스 테크",
+            "pubDate": "2026-12-04",
+            "image": "https://static.toss.im/disposables/contents/techblog-onseolmu-thumbnail.png",
+            "insight": "토스뱅크의 기존 약관 동의 화면은 전환율이 90%에 달했지만, 사용성 테스트에서는 사용자 대부분이 금리 인상·신용점수 하락 같은 불이익 조항을 건너뛰고 버튼만 누르는 것으로 나타났다. 법정 문구는 바꿀 수 없다는 제약 속에서, 은행 창구의 2단 서류 레이아웃을 그대로 옮기고 화면을 넘기는 대신 읽는 위치만 이동시키는 방식으로 약관 전체를 유지하면서도 핵심 문장을 형광펜으로 강조했다. <b>그 결과 탭 단계는 4번에서 8번으로 늘었는데도 전환율은 오히려 4.6%포인트 올라, '더 길지만 납득되는 동의'가 가능하다는 것을 보여줬다.</b>"
+          },
+          {
+            "title": "토스, 포트폴리오 없이 과제 하나로 디자이너를 뽑다",
+            "url": "https://toss.tech/article/challenge2026",
+            "source": "토스 테크",
+            "pubDate": "2026-12-10",
+            "image": "https://static.toss.im/disposables/contents/2026-pd-challenge-cover-2.png",
+            "insight": "토스 디자인 챕터가 경력이나 포트폴리오 대신 '여러 사람의 일정을 조율하는 캘린더'라는 단일 과제로만 디자이너를 선발하는 챌린지를 열어 600개의 결과물을 받았다. 과제를 URL로 제출받아 면접관이 직접 써보며 평가했고, 지원자의 94%가 실제로 동작하는 결과물을 냈다. <b>AI가 화면을 대신 그려주는 시대이기에, 좋은 답과 아쉬운 답을 가른 기준은 AI를 얼마나 잘 썼는지가 아니라 사회적 부담처럼 눈에 띄지 않는 불편함을 스스로 정의했는지였다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": []
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "자본시장연구원, 임베디드 금융의 규제 공백을 짚다",
+            "url": "https://www.kcmi.re.kr/publications/pub_detail_view?syear=2026&zcd=002001016&zno=1950&cno=6896",
+            "source": "자본시장연구원",
+            "pubDate": "2026-12-03",
+            "image": "https://www.kcmi.re.kr/kcmifile/CapitalMarketFocus/1950/webzinepic_1950.jpg",
+            "insight": "자본시장연구원이 비금융기업이 자사 플랫폼에 금융 기능을 직접 넣는 '임베디드 금융'의 국내 규제 현황을 짚은 보고서를 냈다. 2006년 전자금융거래법 제정 이후 새 금융 기능이 등장할 때마다 법률이 개별적으로 추가되면서, 광고와 중개의 경계·책임 귀속·판매대금 정산 등에서 규제 공백이 생겼다고 지적했다. <b>보고서는 PG 정산자금의 외부 관리 등 개별 보완에 그치지 않고, 흩어진 규율을 하나의 체계로 정비하는 「디지털금융안전법」 제정 방향으로 가야 한다고 제언했다.</b>"
+          },
+          {
+            "title": "KB국민은행, AI에게 말하면 필요한 업무를 찾아주는 상담 시범 운영",
+            "url": "https://www.fnnews.com/news/202611261504447443",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-11-26",
+            "image": "https://image.fnnews.com/resource/media/image/2026/11/26/202611261554138144_e.jpg",
+            "insight": "KB국민은행이 KB스타뱅킹에서 AI 검색·상담 서비스를 시범 운영하며, 상속·대출 서류 제출·퇴직연금처럼 영업점 방문이 필요했던 업무를 비대면으로 전환해 처리 범위를 넓히려 한다. <b>손철원 스타뱅킹영업부장은 고객이 원하는 바를 말하면 AI가 필요한 서비스를 찾아 연결하는 방식으로 바뀌고, 기술이 더 발전하면 실제 금융거래까지 이어질 수 있다고 내다봤다.</b> 은행은 별도 태스크포스를 운영하며 MAU·DAU와 내부 관리회계 지표로 플랫폼 성과를 점검하고 있다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": []
+      }
+    ]
+  }
+}
