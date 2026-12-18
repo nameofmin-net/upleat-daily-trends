@@ -1,0 +1,278 @@
+{
+  "intl": {
+    "date": "2026-12-19",
+    "dateLabel": "2026년 12월 19일 토요일",
+    "region": "해외",
+    "takeawayHtml": "오픈AI와 미스트랄이 음성·영상까지 다루는 AI 모델 경쟁을 가속하는 동안, 금융권은 <b>AI가 만든 효율의 대가로 치솟는 보안 비용과 사이버 위협 대응에 분주하다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "오픈AI, 음성·영상 동시 처리하는 전이중 모델 'GPT-Live-1.2' 공개",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "source": "OpenAI",
+            "pubDate": "2026-12-18",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+            "insight": "오픈AI가 음성뿐 아니라 영상까지 동시에 주고받는 전이중(full-duplex) 음성모델 GPT-Live-1.2를 공개했다. <b>HubSpot 테스트에서는 음성 요청 80건 중 79건을 정확히 CRM 작업으로 위임했고, Sable은 가상 클릭 타이밍 정확도가 94%에 달했다고 보고했다.</b> ChatGPT Plus·Pro·Business·Enterprise 사용자의 기본 음성 모델로 전환되며, 음성 선택지도 41종으로 늘었다."
+          },
+          {
+            "title": "미스트랄, 중국 오픈소스 AI 겨냥해 소형·경량 모델 2종 동시 공개",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-17",
+            "image": null,
+            "insight": "미스트랄이 초소형 모델 Nano와 422B 규모의 Flash 5를 동시에 내놓으며 중국 오픈소스 AI에 맞섰다. <b>Nano는 프론티어 모델의 10분의 1 크기로, 씽킹머신즈의 Inkling 2 Small보다 파라미터가 6배 적은데도 성능이 앞선다고 회사는 주장했다.</b> VP of Science 피에르 스톡은 \"The level of intelligence you get is unprecedented for the size of the models\"라며, 유럽 기업이 더 이상 중국 오픈모델을 쓸 이유가 없다고 강조했다."
+          },
+          {
+            "title": "오픈AI, 답변마다 맞춤 화면을 즉석에서 만드는 '인텔리전트 UI' 공개",
+            "url": "https://openai.com/index/how-we-built-intelligent-ui",
+            "source": "OpenAI",
+            "pubDate": "2026-12-18",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+            "insight": "오픈AI가 ChatGPT 응답마다 모델이 직접 맞춤형 인터페이스를 만들어내는 'Intelligent UI'를 선보였다. 마크다운과 HTML/JS 방식의 한계를 넘어 모델이 JavaScript 프로그램을 생성하고 샌드박스에서 실행하는 구조다. <b>초기 부하 테스트에서 서버 CPU 사용량이 두 배 이상 늘었지만, Codex 에이전트를 활용한 최적화로 증가분을 한 자릿수 퍼센트대로 낮췄다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "AI를 UX 업무에 제대로 쓰려면 필요한 6가지 역량",
+            "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-12-12",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png",
+            "insight": "닐슨노먼그룹은 AI를 UX 업무에 제대로 활용하려면 사용 빈도가 아니라 여섯 가지 역량이 필요하다고 짚었다. <b>자주 반복되지만 정밀도가 낮은 작업을 골라 에이전트에 위임하더라도, 결과물을 검증하는 책임은 여전히 사람에게 있다는 점을 강조했다.</b> AI의 오류는 확신에 찬 어조로 나타나기 쉬운 만큼, 정밀도가 높은 작업일수록 꼼꼼한 검증이 필요하다고 조언한다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "디자인 매체 Dezeen이 꼽은 2026년 가장 인상적인 디자인 11선",
+            "url": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/",
+            "source": "Dezeen",
+            "pubDate": "2026-12-17",
+            "image": "https://static-2026.dezeen.com/uploads/2026/04/ikea-inflatable-chair-milan-design-week-ps-collection_dezeen_2364_col_4.jpg",
+            "insight": "디자인 매체 Dezeen이 폼 없는 공기주입식 의자부터 레고의 사그라다 파밀리아 세트까지 2026년 가장 인상적인 디자인 11점을 선정했다. <b>살아있는 균사체로 만들어 구멍이 나면 스스로 복구되는 '자가 수복 드레스'처럼, 소재 자체가 기능이 되는 작업들이 눈에 띄었다.</b> 재활용 자재로 만든 조명, 재난 지역 아동을 위한 조립식 놀이터 등 지속가능성과 사회적 디자인도 비중 있게 다뤄졌다."
+          },
+          {
+            "title": "시스코 CPO 지투 파텔이 말하는, AI 시대에도 제품 완성도를 지키는 원칙",
+            "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+            "source": "Figma",
+            "pubDate": "2026-12-18",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/1e583a6f04e97538a00ae46f6ce3972aff39ef09-1200x630.png?w=1200&q=70&fit=max&auto=format",
+            "insight": "시스코 CPO 지투 파텔이 Figma CEO 딜런 필드와의 대담에서 AI 시대에도 제품 완성도를 지키는 원칙을 제시했다. <b>그는 \"AI 도구가 생산을 가속할수록 좋은 취향과 판단력이 병목이 된다\"며, 디자이너의 역할을 줄이는 대신 조직 전체로 확산시켜야 한다고 강조했다.</b> 여러 디자인 언어가 난립하던 상황을 하나로 통합해 인수 제품까지 같은 브랜드처럼 보이게 만든 경험도 공유했다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "BofA CEO \"AI 방어 비용에만 지출 3분의 1 투입\"...보안 비용 급증 토로",
+            "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-18",
+            "image": "https://imgproxy.divecdn.com/PpPMQcF2AFgiG_Qn1pXWISoVZdWJF6HaTRV4g5B_Zd0/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS85MmM0YTJlMS03ZTE5LTRhZmEtODMyZi01NTlkNDk0MzUxMWIuamZpZg==.webp",
+            "insight": "뱅크오브아메리카 브라이언 모이니핸 CEO가 AI 투자 효과는 분명하지만 방어 비용이 지나치게 크다고 토로했다. <b>그는 \"spending about $1 on every three defending ourselves\"라며 이를 \"not the greatest business model\"이라고 평가했다.</b> BofA는 내년 AI 예산을 두 배로 늘리는 동시에, 올해 내부적으로 1만4000명을 재배치하고 1만6000명을 신규 채용하면서도 전체 인원은 약 3000명 줄였다."
+          },
+          {
+            "title": "美 연휴 쇼핑, 카드 지출 늘었지만 후불결제(BNPL) 확산이 더 가팔라",
+            "url": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-16",
+            "image": "https://imgproxy.divecdn.com/myvJtX36nr308IVSX8I39d5HXItmguNX-0jVrTdUGRw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib2xpZGF5X3Nob3BwaW5nLmpwZw==.webp",
+            "insight": "뱅크오브아메리카 분석에 따르면 미국 연휴 기간 카드 지출 증가율보다 후불결제(BNPL) 확산 속도가 더 두드러졌다. <b>11월 BofA 고객의 BNPL 이용률은 8.7%였고, 저소득층은 2022년 7%대에서 11%까지 늘어 중간·고소득층보다 가파르게 증가했다.</b> 같은 기간 평균 신용카드 잔액 증가율(6.2%)이 연간 물가상승률(3.7%)을 앞질러 소비자 부채 부담이 커지고 있다는 점도 확인됐다."
+          },
+          {
+            "title": "연준 보먼 부의장 \"AI發 사이버공격, 은행권 최우선 과제\"",
+            "url": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
+            "source": "Banking Dive",
+            "pubDate": "2026-12-18",
+            "image": "https://imgproxy.divecdn.com/x4FMQO_w4MSmyEmz3qomoagqcBU_tT4KQF-lhnuFPL4/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp",
+            "insight": "연준 부의장 미셸 보먼이 예일 CEO 서밋에서 AI를 활용한 사이버 공격 대응이 연준의 최우선 과제라고 밝혔다. <b>그는 \"This is an ongoing event and likely will continue to emerge going forward\"라며, 일회성이 아닌 지속적 위협으로 규정했다.</b> 그는 전날 상원 은행위 증언에 이어, 규제당국이 입수한 위협 정보를 은행과 공유해 회복력 계획을 강화하고 있다고 설명했다."
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "테슬라 로보택시 '사이버캡', 텍사스서 무탑승 사고...해당 지역 운행 중단",
+            "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-17",
+            "image": null,
+            "insight": "무탑승 상태로 운행 중이던 테슬라의 로보택시 '사이버캡'이 텍사스 라운드록에서 장벽과 충돌하는 사고를 냈다. <b>경찰에 따르면 차량은 잠재적 충돌을 피하려는 회피 조작 이후 사고가 났으며, 사고 이후 해당 지역의 로보택시 운행은 중단된 것으로 보인다.</b> 사고는 테슬라가 12월 초 서비스 지역을 확장한 직후 발생해, 무인 자율주행 확장 속도에 대한 우려를 키우고 있다."
+          },
+          {
+            "title": "美 상원, 엔비디아 이사회에 '칩 밀반출' 공개 증언 요구",
+            "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-17",
+            "image": null,
+            "insight": "미 상원 은행위원회가 엔비디아 이사회 의장 하비 존스 등에게 내년 1월 칩 밀반출 관련 공개 청문회 출석을 요구했다. <b>응하지 않으면 소환장을 발부하겠다는 입장이며, 법률 총책임자 팀 테터의 하원 면담 내용이 젠슨 황 CEO의 공개 발언과 일부 상충한다는 점도 쟁점이 됐다.</b> 이사회는 황 CEO의 사임을 일단 수락했다가 일주일 뒤 트럼프 행정부의 보증을 받아 복귀시킨 바 있다."
+          },
+          {
+            "title": "의료 소프트웨어 AdvancedMD, 보안 이슈로 이틀째 먹통...6만5000명 의료진 차질",
+            "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "클라우드 의료 소프트웨어 기업 AdvancedMD가 '보안 이슈' 조사를 이유로 이틀째 전체 시스템을 중단했다. <b>약 1만4000개 의료기관과 6만5000명의 의료인이 쓰는 전자건강기록(EHR)과 전자처방, 원격진료, 환자포털이 모두 먹통이 됐다.</b> 데이터 통합 플랫폼 Redox는 예방 차원에서 연결을 끊어, 복구 이후에도 일부 제3자 연동 기능은 한동안 막힐 전망이다."
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-19",
+    "dateLabel": "2026년 12월 19일 토요일",
+    "region": "국내",
+    "takeawayHtml": "'모두의 AI'가 사흘 만에 이용자 200만을 넘기며 흥행했지만, 정부는 <b>AI기본법 개선안과 에이전트 실증사업으로 신뢰·안전 장치부터 다지고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+            "source": "AI타임스",
+            "pubDate": "2026-12-19",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218621_223299_3653.png",
+            "insight": "과기정통부가 SKT·KT·카카오 3개 컨소시엄이 선보인 국민 AI 서비스 '모두의 AI'의 출시 사흘간 성과를 공개했다. <b>하루 평균 전체 이용자 203만3000명, 누적 다운로드 120만1000건을 기록했지만 연산·논리 추론과 한국 역사·문화 질문에서 부정확한 답변도 지적됐다.</b> 정부는 내년 예산 2500억원 중 1700억원을 서비스 실적에 따라 컨소시엄에 차등 지급하기로 했다."
+          },
+          {
+            "title": "과기정통부, 2027년 AI 에이전트 쇼핑·결제 실증사업 추진",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+            "source": "AI타임스",
+            "pubDate": "2026-12-19",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218625_223303_469.jpg",
+            "insight": "과기정통부가 2027년 쇼핑·결제 전 과정을 AI 에이전트가 수행하는 서비스를 실제 환경에서 검증하는 실증 사업을 추진한다. <b>금융회사·AI 안전기술기업·커머스 기업이 함께 참여해 에이전트의 신원 확인, 권한 위임, 결제 안전성, 거래 이력 추적 체계를 점검한다.</b> 2027년부터는 기업이 에이전트 위험을 자체 진단할 수 있는 샌드박스 환경인 'AI 에이전트 오픈랩'도 운영된다."
+          },
+          {
+            "title": "대출·채용에 AI 쓰면 알려야…'AI기본법' 제도개선안 공개",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
+            "source": "AI타임스",
+            "pubDate": "2026-12-19",
+            "image": "https://cdn.aitimes.com/news/photo/202612/218615_223293_5918.png",
+            "insight": "과기정통부가 전문가 49명이 7개월간 논의한 AI기본법 제도개선안을 공청회에서 공개했다. <b>의료·대출·채용처럼 기본권에 중대한 영향을 미치는 '고영향 AI'를 쓰는 병원·은행·기업은 'AI 운용자'로 규정돼, 당사자에게 AI 활용 사실을 알려야 할 의무가 새로 생긴다.</b> 딥페이크 생성물에는 기계가 읽을 수 있고 쉽게 지울 수 없는 표시를 의무화하는 방안도 담겼다."
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "카카오, AI 에이전트와 만든 'if(kakao)26 디지털카드'로 행사 경험 전체를 보관",
+            "url": "https://tech.kakao.com/posts/856",
+            "source": "카카오 테크",
+            "pubDate": "2026-12-17",
+            "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F8255829f01a200001.png",
+            "insight": "카카오는 if(kakao)26 행사에서 입장권부터 세션 참석, 네트워킹, 경품 교환까지 모든 참여 기록이 카카오톡 지갑에 남는 디지털카드를 AI 에이전트와 함께 만들었다. <b>지난해 if(kakao)25에서 현장 체크인용 1회성 카드였던 것이, 올해는 행사 전체의 경험을 누적해 보여주는 방식으로 확장됐다.</b>"
+          },
+          {
+            "title": "토스뱅크, 개발 없이 접수 화면 만드는 '고객접수메이커' 도입",
+            "url": "https://toss.tech/article/paper-zero-2",
+            "source": "토스 테크",
+            "pubDate": "2026-12-18",
+            "image": "https://static.toss.im/disposables/contents/paper-zero-2-thumbnail.png",
+            "insight": "토스뱅크가 접수 화면을 개발 없이 만드는 노코드 도구 '고객접수메이커'를 선보였다. 미리 개발된 블록을 조합해 담당자가 직접 접수 흐름을 만들고, 발행 전 구문·참조·흐름을 자동 검사해 실수를 차단한다. <b>도입 후 카드 부정사용 접수의 고객 직접 접수 비중이 45%에서 84%로 오르고, 상담 후처리 시간은 73% 줄었다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "디자이너 '담아', 일러스트레이터에서 문구 바로 고치는 AI 패키지 디자인 도구 공개",
+            "url": "https://designcompass.org/2026/12/18/dama-editable-vector-packaging/",
+            "source": "디자인컴파스",
+            "pubDate": "2026-12-18",
+            "image": "https://designcompass.org/wp-content/uploads/2026/12/DC1218-Dama-1-web-thumbnail.jpg",
+            "insight": "국내 디자이너 '담아'가 전개도 속 문구를 일러스트레이터에서 직접 고칠 수 있는 개인용 AI 패키지 디자인 도구를 공개했다. <b>스틱형 유자 비타민과 건강기능식품 패키지 시안을 통해, 문구를 자체 도구와 일러스트레이터 양쪽에서 수정할 수 있다는 점을 보여줬다.</b> 다만 AI가 서체까지 새로 만들어내는 점은 한계로 지적돼, 기존 서체를 쓰도록 개선할 계획이다."
+          },
+          {
+            "title": "피그마, 디자인 시스템 가이드라인을 에디터에서 직접 수정하는 기능 출시",
+            "url": "https://designcompass.org/2026/12/18/figma-design-system-guidelines/",
+            "source": "디자인컴파스",
+            "pubDate": "2026-12-18",
+            "image": "https://designcompass.org/wp-content/uploads/2026/12/DC1218-Figma-1-web-thumbnail.jpg",
+            "insight": "피그마가 디자인 작업 화면에서 디자인 시스템 가이드라인을 직접 읽고 수정하는 기능을 출시했다. <b>피그마 에이전트에게 '빈 상태 화면 예시를 추가해달라'고 요청하면, 기존 가이드라인을 찾아 표시 조건·제목·설명·다음 행동 네 항목으로 정리해준다.</b> 피그마 MCP를 연결하면 외부 AI 도구에서도 가이드라인을 추가·수정·삭제할 수 있다."
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "AI 비서발 전화 폭증에 은행권 'AI 상담원'으로 맞대응",
+            "url": "https://www.mk.co.kr/news/economy/12238042",
+            "source": "매일경제",
+            "pubDate": "2026-12-19",
+            "image": null,
+            "insight": "은행 콜센터에 AI 비서가 대신 거는 전화가 쏟아지자 금융당국이 은행권 실태조사에 나섰다. <b>통화량 급증에 대응해 은행들은 AI 상담원을 배치하는 방식으로 맞서고 있다.</b>"
+          },
+          {
+            "title": "뱅크샐러드, 마이데이터 기반 '2026 머니리포트' 공개",
+            "url": "https://corp.banksalad.com/blog/news/bs1506/",
+            "source": "뱅크샐러드",
+            "pubDate": "2026-12-18",
+            "image": "https://corp.banksalad.com/blog/assets/bs1506/money_report_3x2-b2qk.png",
+            "insight": "뱅크샐러드가 마이데이터를 기반으로 올해 자산·부채·소비 흐름을 보여주는 '2026 머니리포트'를 공개했다. <b>월별 순자산 변화와 또래 대비 위치를 보여주는 동시에, 연말정산 공제나 안 쓰는 구독 점검처럼 놓친 금융 혜택을 최대 3건 제안한다.</b> 1년간의 금융 생활을 회사에 비유해 총 65가지 유형 중 하나로 보여주는 방식도 도입했다."
+          },
+          {
+            "title": "토스뱅크, 애플페이 첫 결제 캐시백 프로모션 실시",
+            "url": "https://www.fnnews.com/news/202612181515207674",
+            "source": "파이낸셜뉴스",
+            "pubDate": "2026-12-18",
+            "image": "https://image.fnnews.com/resource/media/image/2023/03/31/202303311637127968_e.png",
+            "insight": "토스뱅크가 12월 3일 체크카드에 애플페이를 처음 도입한 데 이어, 첫 결제 고객에게 캐시백을 주는 프로모션을 시작했다. <b>신규 발급 고객은 3000원, 기존 카드 보유 고객은 1500원을 받을 수 있으며 해외 결제도 원화 환산 1만원 이상이면 대상이 된다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "기업가치 3.6조에서 310억으로...트릿지, 2년 연속 실적 공개 지연 이유는",
+            "url": "https://outstanding.kr/tridgerisk20261218/",
+            "source": "아웃스탠딩",
+            "pubDate": "2026-12-18",
+            "image": "https://cdn.outstanding.kr/wp-content/uploads/2026/12/Tridgeth_20261218_074625996.jpg",
+            "insight": "농산물 커머스 유니콘 트릿지의 기업가치가 3.6조원에서 310억원으로 급락한 것으로 알려지며, 2년 연속 실적 공개가 지연된 배경에 관심이 쏠렸다. <b>회사 내부에서는 \"올해 입사했는데 8월부터 12월 현재까지 월급이 밀리고 있다\"는 직원들의 토로가 나오는 상황이다.</b>"
+          },
+          {
+            "title": "카카오비즈니스 \"이제 AI가 다 해드립니다\"...사업자 교육 대신 자동화로 전환",
+            "url": "https://byline.network/2026/12/18_29182773-2/",
+            "source": "바이라인네트워크",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "카카오비즈니스가 사업자에게 서비스 사용법을 교육하던 방식에서 AI가 대신 처리해주는 방식으로 전략을 바꾸고 있다. <b>황준연 카카오비즈니스 도메인 리더는 \"이제는 아무것도 몰라도 AI가 다 해드리는 형태로 바꾸려고 한다\"고 밝혔다.</b> 소비자 쪽과 사업자 쪽 AI 에이전트가 만나는 공간을 계속 카카오톡으로 유지하는 것이 핵심 전략이다."
+          },
+          {
+            "title": "크래프톤 '인조이', 모드 다운로드 1억회 돌파...Mac 지원까지 확장",
+            "url": "https://www.venturesquare.net/1138467/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-18",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/CRA-5.jpg",
+            "insight": "크래프톤의 인생 시뮬레이션 게임 '인조이'가 엔터테인먼트 산업을 다룬 신규 DLC와 Mac 모드 지원을 더하며 창작 생태계를 키우고 있다. <b>모드 플랫폼 커스포지에 등록된 인조이 관련 모드는 7400개를 넘었고, 누적 다운로드는 1억 회를 돌파했다.</b> 스팀 겨울 세일 기간에는 본편을 20% 할인하며 이용자 확대에도 나섰다."
+          }
+        ]
+      }
+    ]
+  }
+}
