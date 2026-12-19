@@ -1,0 +1,286 @@
+{
+  "intl": {
+    "date": "2026-12-20",
+    "dateLabel": "2026년 12월 20일 일요일",
+    "region": "해외",
+    "takeawayHtml": "씽킹 머신스와 미스트랄이 실시간·경량 AI 모델 경쟁에 속도를 내는 사이, <b>앤트로픽의 자발적 속도 조절 선언과 월가의 가속 베팅이 정면으로 충돌하며 AI 산업의 다음 쟁점을 예고했다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "씽킹 머신스, 실시간 AI 모델 '잉클링 인터랙션' 제한적 프리뷰 공개",
+            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-17",
+            "image": null,
+            "insight": "미라 무라티의 씽킹 머신스가 실시간 음성·영상 AI 모델 '잉클링 인터랙션'의 제한적 프리뷰를 공개했다. 이 모델은 약 4,100억 파라미터로 5월 발표 당시보다 커졌고, 음성 대 음성 응답 품질 지표에서 86.9점을 기록해 구글 Gemini 4 Live(86.6점)를 근소하게 앞섰다고 회사는 밝혔다. 다만 응답 시작 속도는 0.55초로 Gemini(0.41초)보다 느려, <b>실시간성과 응답 정확도 사이의 트레이드오프가 이번 세대 AI 비서 경쟁의 핵심 변수로 떠올랐다.</b>"
+          },
+          {
+            "title": "미스트랄, 중국 오픈소스 AI 우위에 도전하는 신규 모델 2종 공개",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-17",
+            "image": null,
+            "insight": "미스트랄이 오픈 웨이트 모델 '나노'와 '플래시 5' 2종을 엔비디아와 공동 개발해 공개했다. 나노는 범용 프론티어 모델의 약 10분의 1 크기로 단일 H100 GPU에서 구동되며, 플래시 5(422B)는 DeepSeek V4.1과 동급 성능을 보이면서도 Kimi K3.1보다 파라미터가 7배 작다고 회사는 주장한다. <b>미스트랄은 유럽 기업이 중국 오픈소스 모델을 쓸 이유를 없애겠다며 효율성과 학습 데이터 추적성을 경쟁력으로 내세웠다.</b>"
+          },
+          {
+            "title": "앤트로픽은 속도 조절을 원하지만, 월가는 가속에 베팅한다",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "다리오 아모데이는 프런티어 AI 개발 속도를 제한하는 법률이 필요하다며 차세대 모델의 사전학습을 자발적으로 6주 미뤘다고 밝혔다. 반면 JPMorgan과 Wells Fargo는 2031년 앤트로픽 연매출이 1조 달러를 넘을 수 있다며 매수 의견을 냈고, JPMorgan은 평가기관 METR의 보고서(9월 기준 코드 기여의 90% 이상을 클로드가 작성)를 역량 발전의 근거로 인용했다. <b>안전을 이유로 속도를 늦추겠다는 회사의 메시지와, 그 가속을 수익 근거로 삼는 월가의 베팅이 정면으로 충돌하고 있다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "AI를 다루는 UX 실무자를 위한 6가지 핵심 역량",
+            "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+            "source": "Nielsen Norman Group",
+            "pubDate": "2026-12-12",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png",
+            "insight": "닐슨노먼그룹은 AI 시대 UX 실무자에게 필요한 6가지 역량으로 적합한 작업 선별, 도구 선택, 맥락 설계, 에이전트 위임, 에이전트 환경 설정, 결과물 검증을 꼽았다. <b>핵심 역량이 '프롬프트 엔지니어링에서 맥락 엔지니어링으로 이동했다'</b>는 지적과 함께, AI가 틀린 내용도 자신 있게 내놓기 때문에 정밀도가 중요한 작업일수록 사람의 검증이 필수라고 강조한다."
+          },
+          {
+            "title": "실제 기기에서 모바일 앱 디버깅하기",
+            "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+            "source": "Smashing Magazine",
+            "pubDate": "2026-12-15",
+            "image": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+            "insight": "스매싱 매거진은 에뮬레이터로는 실제 기기의 CPU·배터리 제약, 통신사별 네트워크 전환, 센서 차이를 재현할 수 없다며 실기기 디버깅의 7단계 절차를 제시했다. 기기 단편화와 제조사별 배터리 최적화가 가장 큰 난관으로 꼽혔으며, <b>\"한 기기에서 닫힌 버그를 원래 기기에서 재확인하지 않으면 진짜로 해결된 것이 아니다\"</b>라는 지적이 핵심이다."
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "피그마, AI 에이전트를 위한 데이터 생태계를 구축한 방법",
+            "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+            "source": "Figma",
+            "pubDate": "2026-12-18",
+            "image": "https://cdn.sanity.io/images/599r6htc/regionalized/1b25f8a78689911e6e83babb92fe5d00076a4460-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+            "insight": "피그마는 데이터 과학자들의 AI 에이전트가 공유하는 비즈니스 맥락과 스킬을 관리하는 'Data OS'를 구축했다고 공개했다. 실제 데이터를 복사하지 않고 원본을 가리키는 '포인터'로 중복을 방지하며, 시각화 작업은 결과를 만드는 액터와 품질을 평가하는 크리틱으로 역할을 나눴다. 파일럿 참여자의 약 6할이 맥락 저장에 이를 활용했고, <b>한 데이터 과학자는 시각화 스킬 한 번 사용으로 12시간 넘는 작업 시간을 아꼈다고 밝혔다.</b>"
+          },
+          {
+            "title": "디자이너들이 크리컷을 무시하지 말고 재미있게 써야 하는 이유",
+            "url": "https://www.creativebloq.com/news/designers-should-stop-being-snobby-about-cricut-and-start-having-fun",
+            "source": "Creative Bloq",
+            "pubDate": "2026-12-18",
+            "image": "https://cdn.mos.cms.futurecdn.net/CoecFwm4jquv48Nypw63TS-1152-80.jpg",
+            "insight": "크리에이티브 블록은 디자이너들이 크리컷을 '파티용 기계'로 낮춰보는 이중 잣대를 지적하며, 샌프란시스코의 지속가능 포장 스튜디오 과카몰리 에어플레인이 프로토타입 150~200개를 반복 제작하는 데 이 장비를 쓴다고 소개했다. 349.99파운드의 크리컷 메이커5는 300종 이상의 소재를 3mm 두께까지 정밀하게 잘라낸다. <b>저자는 이 기계가 반복적이고 위험한 수작업을 대신한다는 점에서, 사람들이 AI에 기대했던 역할과 닮았다고 비유한다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "인튜이트, 퀵북스 데이터로 소상공인용 비즈니스 신용카드를 더 똑똑하게 만들다",
+            "url": "https://tearsheet.co/partner/how-intuit-is-using-quickbooks-data-to-make-its-business-credit-card-work-harder-for-small-businesses/",
+            "source": "Tearsheet",
+            "pubDate": "2026-12-17",
+            "image": "https://tearsheet.co/wp-content/uploads/2026/07/clay-banks-yWla5dgcdMY-unsplash-scaled.jpg",
+            "insight": "인튜이트의 비즈니스 신용카드는 개인 신용조회 없이 퀵북스에 쌓인 매출 추이와 현금흐름 패턴만으로 신용 한도를 산정하며, 한도는 사업 성장에 따라 동적으로 조정된다. 카드 거래는 자동으로 장부에 분류되고 영수증은 AI가 거래와 매칭하며, 신청부터 지출까지 약 3분이면 끝난다. <b>퀵북스 자동화 덕분에 고객은 월평균 13시간을 절약했고, 약 60%는 현금흐름을 더 빨리 파악하게 됐다고 답했다.</b>"
+          },
+          {
+            "title": "나카, ACH 사기와 싸우기 위한 규칙 변경 추진",
+            "url": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-16",
+            "image": "https://imgproxy.divecdn.com/bIWgHRciC0s2Trd0_byRHhheR9rkzxLr0O-vneB6ty0/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzkwNjU0OTAyLmpwZw==.webp",
+            "insight": "나카(Nacha)는 승인된 출금을 고객이 허위로 미승인 거래라 신고해 환불받는 '1차 당사자 사기'에 대한 정보 요청에 131건의 업계 응답을 받고, 2027년 6월 18일 시행을 목표로 환불 처리 기한을 명확히 하는 규칙 변경을 제안했다. 은행권은 사기 증가를 우려하면서도 규모 측정이 어렵다고 지적했고, 핀테크협의회는 송금·수신 기관에 균형 잡힌 책임을 요구했다. <b>누가 사기의 비용을 부담할지를 둘러싼 은행과 핀테크의 입장 차가 규칙 제정의 핵심 쟁점이다.</b>"
+          },
+          {
+            "title": "비자와 파이서브, 사이버 위협에 대응하다",
+            "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
+            "source": "Payments Dive",
+            "pubDate": "2026-12-15",
+            "image": "https://imgproxy.divecdn.com/CvGTtK950FxHMSgU78uDnGnZhoQuZDh63m-Z2-qwayw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk5MjEwMDcxLmpwZw==.webp",
+            "insight": "비자와 파이서브는 AI와 양자컴퓨팅이 결제 시스템을 노리는 공격을 더 위협적으로 만들고 있다고 인정했다. 비자는 수십억 달러를 투자해 비대칭 암호를 양자내성 방식으로 전환 중이며, 파이서브는 올해 사이버보안 지출을 1억 달러 늘려 연간 수억 달러 규모로 키웠다. <b>비자 CEO는 \"그 군비 경쟁은 AI와 함께 더욱 가속화됐을 뿐\"이라고 말했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "세쿼이아의 수익률은 견고하지만 다른 VC는 아니다, UC 포트폴리오가 보여주는 것",
+            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "캘리포니아대(UC)의 사모펀드 포트폴리오 공시에 따르면 세쿼이아의 2018·2020년 벤처 펀드는 투자금 1달러당 3.84~5.70달러를 돌려줬지만, 같은 시기 다른 VC 펀드 상당수는 S&P 500 인덱스 수익률(연 14~15%)에도 못 미쳤다. GGV의 2019년 펀드는 연 수익률이 0.4%에 그쳤다. <b>LP들이 저조한 펀드에도 계속 투자하는 이유는 한 번 관계를 끊으면 다시 들어가기 어렵다는 압박 때문이라고 전문가들은 설명한다.</b>"
+          },
+          {
+            "title": "사이버보안 리더들은 지금 괜찮지 않다",
+            "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "테크크런치가 인터뷰한 보안 책임자 약 12명은 사모펀드발 예산 삭감과 인력 감축, AI 기반 자율형 해킹 도구의 확산으로 업무량이 3~4배 늘었다고 토로했다. 한 임원은 \"2~3주 동안 수면제 없이 잠들지 못했다\"고 말했고, 한 CISO는 상황 안정까지 약 5년이 걸릴 것으로 내다봤다. <b>\"우리는 기본적인 사이버 위생 소홀이 한꺼번에 돌아오는 퍼펙트스톰 한가운데 있다\"는 진단이 업계의 위기감을 보여준다.</b>"
+          },
+          {
+            "title": "EFF, 구글에 검색 AI 끄기 기능을 모두에게 허용하라 요구하며 AI 제거 확장 프로그램 출시",
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+            "source": "TechCrunch",
+            "pubDate": "2026-12-18",
+            "image": null,
+            "insight": "EFF는 구글이 FTC와의 10억 달러 합의로 학교에만 제공하기로 한 'AI 끄기' 설정을 모든 사용자에게 확대하라고 요구하며, 구글과 빙의 AI 요약을 차단하는 확장 프로그램 'Just the Links'를 출시했다. 이 확장은 사용자 데이터를 수집하지 않으며 데스크톱과 모바일 주요 브라우저를 지원한다. <b>EFF는 구글을 \"1조 달러 규모의 독점기업\"이라 칭하며, AI와 검색이 \"깊이 통합돼 있어 분리할 수 없다\"던 구글의 기존 논리가 이번 합의로 약해졌다고 지적했다.</b>"
+          }
+        ]
+      }
+    ]
+  },
+  "domestic": {
+    "date": "2026-12-20",
+    "dateLabel": "2026년 12월 20일 일요일",
+    "region": "국내",
+    "takeawayHtml": "AI 비서가 대신 거는 전화가 일상이 되면서, <b>국내 콜센터와 금융권은 이용자 편의와 개인정보 보호 사이에서 새로운 응대 체계를 서둘러 설계하고 있다.</b>",
+    "categories": [
+      {
+        "key": "ai",
+        "label": "AI",
+        "items": [
+          {
+            "title": "메이크봇, AI가 건 전화를 AI가 받는 시대…'에이전트 미러'로 새로운 콜센터 대응 체계 제시한다",
+            "url": "https://www.venturesquare.net/1138521/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-18",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MAKE.jpg",
+            "insight": "메이크봇의 '에이전트 미러'는 전화를 건 상대가 본인인지 AI 비서인지부터 식별해, 운영시간 같은 공개 정보는 AI가 바로 안내하되 예약 변경이나 검사 결과 같은 개인정보가 필요한 업무는 본인 확인을 유도한다. 국민건강보험고객센터 상담사 439명 설문에서 88.8%가 하루 한 건 이상 AI 비서 전화를 받는다고 답했고, 92%는 반복 질문에 답답함을 느낀다고 했다. <b>AI 비서 전화를 무조건 막으면 이용자 편의를 놓치고 그대로 받아들이면 개인정보가 샐 수 있다는 딜레마가 콜센터 설계의 새로운 과제로 떠올랐다.</b>"
+          },
+          {
+            "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",
+            "url": "https://zdnet.co.kr/view/?no=20261219224040",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-19",
+            "image": "https://image.zdnet.co.kr/2025/08/21/a5404f814b7146440f9898f1fe539b1c.png",
+            "insight": "이글루코퍼레이션이 한국인터넷진흥원 지원 과제로 사이버보안 에이전틱 AI 플랫폼 'AiR works' 시제품을 개발했다. 조직이 직접 AI 에이전트를 설계해 보안 경보 해석부터 위험도 판단, 대응 방안 도출까지 단계별로 협업 처리하도록 설계됐으며, 2027년 1분기 정식 출시를 목표로 GS인증을 추진 중이다. <b>개발 책임자는 \"반복하는 경보 분석에서 벗어나 실제 위협 대응에 집중할 수 있는 환경\"이 필요하다고 말했다.</b>"
+          },
+          {
+            "title": "엘젠, 공공분야 AX 컨설팅 참여…개발사업 연결이 강점",
+            "url": "https://zdnet.co.kr/view/?no=20261219214705",
+            "source": "ZDNet Korea",
+            "pubDate": "2026-12-19",
+            "image": "https://image.zdnet.co.kr/2026/12/19/42d546620bedbc922c53c557df304b3c.jpg",
+            "insight": "공공 AI 전환(AX) 컨설팅 기업 엘젠은 설계와 구현을 한 회사가 함께 맡아야 간극이 생기지 않는다는 전략으로, 대구 민원콜 챗봇 '뚜봇'과 경찰청 '폴봇' 고도화 등을 수행해왔다. 자체 경량 언어모델 'HAMACA-X'를 바탕으로 상담 요약과 부서 연결까지 처리하는 에이전트로 사업 범위를 넓히고 있다. <b>대표는 \"AI 전환은 계획서 한 권으로 끝나지 않는다\"며 설계와 구현의 분리가 공공 AX 실패의 원인이라고 짚었다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "ux",
+        "label": "UX",
+        "items": [
+          {
+            "title": "더 많은 시민 의견을 모아, 공연 기획에 활용한 성남문화재단",
+            "url": "https://blog.opensurvey.co.kr/customer-stories/snart/",
+            "source": "오픈서베이",
+            "pubDate": "2026-11-26",
+            "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_cs_06-1400x1400.png",
+            "insight": "성남문화재단은 공연장 QR코드·구글폼 대신 공연 종료 30분 뒤 카카오 알림톡으로 설문을 자동 발송하는 방식으로 바꿔, 연간 응답 수를 2024년 약 2,500건에서 2025년 5,000건 이상으로 2배 늘렸다. 장르별로 공통 문항은 유지하되 특성에 맞는 질문을 추가해 연도·장르 간 비교가 가능해졌고, 주관식 응답을 통해 국악·재즈 같은 소수 장르의 실제 수요도 확인했다. <b>응답 창구를 바꾸는 것만으로 공공기관이 시민 의견을 기획에 반영하는 밀도가 크게 달라질 수 있음을 보여준다.</b>"
+          },
+          {
+            "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+            "url": "https://toss.tech/article/webrtc-video-verification",
+            "source": "토스 테크",
+            "pubDate": "2026-12-16",
+            "image": "https://static.toss.im/disposables/contents/webrtc_thumbnail.png",
+            "insight": "토스뱅크는 전화 상담 중 본인확인이 어려울 때 쓰는 영상 인증 시스템 '헬프밋'을 자체 개발해 하루 200~300건을 처리하고 있다. WebRTC P2P만으로는 서버 녹화가 어려워 오픈소스 LiveKit 기반 SFU 미디어 서버를 도입했고, 최근 30일 기준 영상 인증 약 5,000건 중 99.0%가 정상 연결되며 완료까지 평균 0.7분이 걸렸다. <b>통신사 IPv6 전용 회선 때문에 연결이 안 되는 사례를 찾아내 TURN 포트를 열어 해결하는 등, 보이지 않는 통신 환경 차이가 인증 경험의 성패를 갈랐다.</b>"
+          },
+          {
+            "title": "스페이스뱅크, 카메라 없이 생체신호 감지…장애인 직업훈련시설에 AI 안전관제 구축",
+            "url": "https://www.venturesquare.net/1138641/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-19",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/sb-2.png",
+            "insight": "스페이스뱅크는 한국장애인고용공단 대전직업능력개발원에 카메라 대신 비접촉 레이더로 호흡·심박·움직임을 감지하는 AI 안전관제 솔루션을 구축했다. 낙상이나 장시간 움직임이 없는 상황을 감지해 관리자 대응을 지원하면서도 영상을 촬영하지 않아 사생활 부담을 줄인 것이 특징이다. <b>대표는 \"장애인 직업훈련 시설은 훈련생이 안심하고 역량을 키울 수 있는 안전한 환경 조성이 중요하다\"고 말했다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "label": "DESIGN",
+        "items": [
+          {
+            "title": "믹스폰트, AI 이미지 속 어긋난 글자를 서체로 만든 '슬롭 산스'",
+            "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
+            "source": "디자인컴파스",
+            "pubDate": "2026-12-11",
+            "image": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg",
+            "insight": "믹스폰트는 AI 이미지 생성 도구가 만드는 '어긋난 글자' 특유의 거친 느낌을 사람이 한 글자씩 직접 설계해 재현한 서체 '슬롭 산스'를 공개했다. 영문과 숫자 등 322자를 지원하며 굵기를 200~700 사이에서 조절할 수 있고, SIL 오픈폰트 라이선스로 무료 배포된다. <b>\"AI가 가장 좋아하는 폰트를 이제 사람도 쓸 수 있다\"는 농담 섞인 콘셉트가, AI 생성물의 미학을 역으로 디자인 자산화하는 흐름을 보여준다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "fin",
+        "label": "FINANCE",
+        "items": [
+          {
+            "title": "뱅크샐러드, 대출 비교 서비스 고객에 우대금리 제공…고객 금융 부담 완화",
+            "url": "https://corp.banksalad.com/blog/news/bs1505/",
+            "source": "뱅크샐러드",
+            "pubDate": "2026-12-18",
+            "image": "https://corp.banksalad.com/blog/assets/bs1505/loan_benefit_3x2-zn4a.png",
+            "insight": "뱅크샐러드는 대출 비교 서비스에서 제휴 금융사 상품을 고르면 별도 신청 없이 신용대출 0.2~0.6%p, 주택담보대출 최대 2%p, 자동차담보대출 0.6%p의 우대금리를 자동 적용한다. 올해 8월 시행 이후 고객들의 연간 이자 절감액은 누적 3,524만 원에 달한다. <b>제휴 금융사를 5개로 늘려가는 동안, 비교 서비스 자체가 금리 협상력을 대신해주는 역할로 진화하고 있다.</b>"
+          },
+          {
+            "title": "카카오뱅크, 국내 은행 최초로 애플페이 도입…토스뱅크·케이뱅크도 결제 확장",
+            "url": "https://ceoscoredaily.com/page/view/2026112315453060548",
+            "source": "CEO스코어데일리",
+            "pubDate": "2026-11-23",
+            "image": "https://ceoscoredaily.com/photos/2026/11/23/2026112317292529592_l.jpg",
+            "insight": "카카오뱅크가 11월 16일부터 국내 은행 중 처음으로 애플페이를 도입해, 2023년 현대카드 이후 3년 만에 독점 구도를 깼다. 같은 시기 토스뱅크는 법인카드 시범 운영을 준비하고 케이뱅크는 BC카드와 낸 '히든카드'로 네이버페이·카카오페이·쿠팡페이 이용자 혜택을 늘리는 등 인터넷은행 3사가 결제 영역에서 각자 다른 승부수를 던졌다. <b>국내 간편결제 일평균 거래금액이 2023년 대비 40.1% 늘어난 상황에서, 애플페이 수수료 부담을 결제액 증가로 상쇄할 수 있을지가 관건으로 남는다.</b>"
+          },
+          {
+            "title": "JB금융그룹, GIST와 금융·AI·보안 인재 양성 나선다",
+            "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226703",
+            "source": "대한금융신문",
+            "pubDate": "2026-12-18",
+            "image": "https://cdn.kbanker.co.kr/news/thumbnail/202612/226703_73545_5943_v150.jpg",
+            "insight": "JB금융그룹이 광주과학기술원(GIST)과 금융·기술 융합 산학협력 협약을 맺고, 금융·AI·보안 전문가 육성과 연구 성과의 사업화·벤처투자 연계를 추진한다. 그룹은 이미 AI 전략 투자 펀드로 핀다·업스테이지 등 핀테크 기업에 투자해왔고, 사내 AI경진대회도 운영 중이다. <b>김기홍 회장은 이번 협약이 \"국내 산학협력의 모범 사례가 될 수 있도록 하겠다\"고 밝혔다.</b>"
+          }
+        ]
+      },
+      {
+        "key": "biz",
+        "label": "TECH & BIZ",
+        "items": [
+          {
+            "title": "[리포트+] 정부가 단 하나의 제도만 바꿀 수 있다면?…스타트업 경영진과 재직자 500명에게 물었다",
+            "url": "https://www.venturesquare.net/1138631/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-19",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-12-19-174452.png",
+            "insight": "코리아스타트업포럼이 창업가·경영진 200명과 재직자 300명, 총 500명을 조사한 결과 경영진의 73.0%가 현재 투자 여건을 부정적으로 평가했고, 정부 제도로 사업계획을 바꾸거나 포기한 경험이 있다는 응답도 40.5%에 달했다. 경영진이 가장 먼저 바꾸고 싶은 제도는 정부지원사업 자격·정산 요건(24.0%)이었고, 재직자는 '몰릴 때 더 일하고 보상받는' 유연근무 방식(38.0%)을 가장 선호했다. <b>스톡옵션을 받은 재직자의 52.0%가 그 금전적 가치를 잘 모른다는 응답은, 보상 설계가 현장에서 제대로 전달되지 않고 있음을 보여준다.</b>"
+          },
+          {
+            "title": "오지큐 투자 분쟁, 5년 만에 한고비 넘었다…창업자 개인책임의 사각지대는 여전히 남아",
+            "url": "https://www.venturesquare.net/1138533/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-18",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ogq-1.png",
+            "insight": "오지큐 신철호 대표는 2021년 투자계약의 '이해관계인' 조항으로 개인 지급의무까지 떠안았던 5년 분쟁을, 94억 2,500만원 규모의 종류주식 소각과 투자자 합의로 일단락지었다. 신기술사업투자조합에는 벤처투자조합과 달리 제3자 연대책임을 금지하는 규정이 없어 생긴 사각지대로, 비슷한 처지의 창업자 25명이 그에게 직접 연락해왔다고 한다. <b>그는 \"좋은 관계일수록 계약서에 위험을 어떻게 나눌지 분명히 적어 두어야 한다\"고 강조했다.</b>"
+          },
+          {
+            "title": "씨엔티테크, 제이슨뮤직랩에 투자…AI 음악 생성 넘어 상업용 음원 유통 시장으로",
+            "url": "https://www.venturesquare.net/1138500/",
+            "source": "벤처스퀘어",
+            "pubDate": "2026-12-18",
+            "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/JASON.png",
+            "insight": "액셀러레이터 씨엔티테크가 AI 음악 큐레이션 기업 제이슨뮤직랩에 투자했다. 제이슨뮤직랩의 AI 선별 엔진 '레이나'는 음악감독의 판단 기준을 학습해 상업적 활용이 가능한 음원만 골라내며, 매장음악 구독 서비스 '제이슨 라운지'는 저작권료 부담 없이 월 8,800원에 제공된다. <b>AI 음악 시장의 수익 기회가 생성 자체에서 품질 관리·큐레이션·유통으로 옮겨가고 있음을 보여주는 투자다.</b>"
+          }
+        ]
+      }
+    ]
+  }
+}
